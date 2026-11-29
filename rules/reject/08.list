@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-11-28T00:31:55.948Z
-# Size: 146152
+# Last Updated: 2026-11-28T22:46:27.178Z
+# Size: 146305
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:S43Rd8V2rYpVvKmJbEwrBYJ4PAjh3_rOSANhjy1qUSQ$
+# $content-hash-v1$:eKvQhwffEdB43dox4Ew83toeiA6VR1T-CwKHLDIIZso$
 # 
 # EOF ##################
 .00c8741ed3.com
@@ -59,7 +59,6 @@
 .1ebda33434.com
 .1eusy6.boxoffice.adventuretix.com
 .1hotu9uyll.com
-.1j397opcuw.com
 .1l1.cc
 .1o057bolbb.com
 .1pop.online
@@ -92,6 +91,7 @@
 .4387isns-7647as.nakedbean.com
 .44-trk-srv.com
 .4b.oktium.com
+.4hf2saujov.com
 .4k1x3mkrus.com
 .4lqs5j3ckn.com
 .5b0a1c63v9.com
@@ -118,7 +118,6 @@
 .8147563.your-way.bk.com
 .81bkkx81zd.com
 .88infra-strat.com
-.88r6s1hecp.com
 .8j7tu8vtxx.com
 .8nlv8ih4wm37chqx7o4yc.cfd
 .8wipegw.zfr4j5zfi7m5wuuiwn.cyou
@@ -397,6 +396,7 @@
 .am3ydgq1h.com
 .amazon-adsystem.amazon.com
 .ambiguousanger.com
+.ambryalluded.com
 .amedjvl.dpp-shop.com
 .amesacefoumart.cyou
 .amovedleese.cfd
@@ -641,6 +641,7 @@
 .apiserver.renanferreiragtr.com.br
 .apm-native.xiaohongshu.com
 .apmginternational.matomo.cloud
+.aposiabordel.rest
 .app-dev.onyx.fit
 .app-link.smartvid.io
 .app-test.mywaggle.com
@@ -768,7 +769,6 @@
 .atb.mlb.com
 .atcbju.silvergoldbull.ca
 .athens.toto-tst.nl
-.athyridlidgate.cyou
 .atl-6-ga.com
 .atlas-3ib.com
 .atm.autotorino.it
@@ -958,6 +958,7 @@
 .booejgnliutcd.online
 .book.mechobhoot.com
 .bookbannershop.com
+.bookersclar.com
 .booking.getwaitnot.com
 .bookshelf07.com
 .booktiturel.com
@@ -1113,7 +1114,6 @@
 .carcare.protectplus.ae
 .cardinal.newman.is
 .care5alea.com
-.carefoxcarrussqually.cfd
 .caringmink.com
 .carnouswoodeny.com
 .carp.spotonevent.no
@@ -1134,6 +1134,7 @@
 .ccdesxxb.seo-jungle.com
 .ccgtm.healthycell.com
 .ccjpzjxk.imballoinlegno.it
+.cclqstceqvzja.space
 .ccshew.lazarediamond.jp
 .ccus.futureofccus.com
 .cd.smithrowe.co.uk
@@ -1190,7 +1191,6 @@
 .chidir.com
 .chromatography.mac-mod.com
 .chubbyexemplaryhardiness.com
-.chunniafarfal.cfd
 .chxql.landsend.co.uk
 .cibsi.domondo.pl
 .ciehqtjmixqnz.site
@@ -2394,6 +2394,7 @@
 .fine.indacloud.co
 .fine.uromend.com
 .finebucket.info
+.finetopfeculae.click
 .finwisedatabreach.e.epiqnotification.com
 .fiplvmuzlzprr.space
 .firecatfilms.com
@@ -2477,6 +2478,7 @@
 .ftwo-feedback.autohome.com.cn
 .fullerton-app.hotdoc.com.au
 .fullrestore.net
+.funnelsteemcoerce.cfd
 .furniture.scale-furniture.com
 .furryfork.com
 .fusionads.net
@@ -3210,7 +3212,6 @@
 .hoerenjs.b-cdn.net
 .hola.flyavaay.com
 .holadns.com
-.holdupwakambamonomer.qpon
 .holsteracool.com
 .holuagency.top
 .holyrood.totalpolitics.com
@@ -3628,7 +3629,6 @@
 .kawakaukuleleistrian.cfd
 .kazrlfgd.chopar.no
 .kbx.everestbeds.co.uk
-.kbxdfexjixibs.online
 .kca7afgqg.com
 .kcbd.khedmatcollection.com
 .kcnlbswxseble.online
@@ -4965,6 +4965,7 @@
 .mq82ovaqu.com
 .mqcii.lauragellerbeauty.com
 .mqhlnu.catawiki.es
+.mqnkeznlllxck.site
 .mreulz.imobiliare.ro
 .mrvca.drinkcann.com
 .ms.informaengage.com
@@ -5124,6 +5125,7 @@
 .noacqq.joamom.co.kr
 .nodals.io
 .node7seat.com
+.nofoejkencgbs.online
 .nokca.edgeperformancesports.com
 .nonprofit.aon.com
 .nor.nordley.se
@@ -5287,7 +5289,6 @@
 .oorydeign.rest
 .oouhas.cheapcruises.com
 .oouth.gooddevil.com
-.oowxeugbvqfnr.site
 .opacifyuplinkunspell.qpon
 .open-analytics.hrw.org
 .open.ailo.app
@@ -5312,7 +5313,6 @@
 .orgec.colourpop.com
 .origin.lucene.net.jumia.com.gh
 .orionkeraily.fi
-.orvillehogtie.com
 .oryrebeat.com
 .os.flixster.com
 .osarcotypes.com
@@ -5451,6 +5451,7 @@
 .phvylw.beurer-shop.de
 .pictela.net
 .pig.notion.chat
+.pilauthomistyapocks.cfd
 .pileugh.com
 .pincourse.com
 .pine.clk.click
@@ -5582,7 +5583,6 @@
 .pub.sheknows.com
 .pudseyheimdal.com
 .pufted.com
-.pulikhingleijore.qpon
 .pulse.agence-owa.com
 .pulse.alectohome.nl
 .pulse.duquezzi.com
@@ -5828,6 +5828,7 @@
 .royalreelspartners.com
 .rpbc1.smartblinds.at
 .rpfkgf.rp-online.de
+.rpjrnunwxhqlz.site
 .rpyztjadsbonh.store
 .rqqka.firsttactical.com
 .rrbth.beautycreationscosmetics.com.mx
@@ -5958,6 +5959,7 @@
 .saxysec.com
 .sb.nxtl.at
 .sbkbb.chiccousa.com
+.sbvpsl7wxa.com
 .sc.cmt.com
 .sc.lombard.ie
 .sc.nickelodeonarabia.com
@@ -6618,7 +6620,9 @@
 .softlypacesock.com
 .softscales.com
 .sohiuc.sheego.de
+.soikcqzgvthsg.site
 .solar.sunpowercorp.com
+.solidkettle.com
 .solutions.redwingshoes.com
 .solutions.westrock.com
 .som.cablestogo.co.uk
@@ -7603,7 +7607,6 @@
 .staple.metodointento.com.br
 .starget.airmiles.ca
 .starget.intel.de
-.starkyroamer.qpon
 .start.adelaide.edu.au
 .start.mediware.com
 .stat-ssl.icotto.jp
@@ -8133,6 +8136,7 @@
 .timdmcacsaiuw.website
 .time-and-attendance.insperity.com
 .tinyns.me
+.tippetsindol.click
 .tips.vovici.com
 .tiq.monash.edu
 .titmenmachzor.com
@@ -8801,6 +8805,7 @@
 .wabsgz.studocu.com
 .waghth.democrata.com.br
 .wamusesleapszarnich.cyou
+.wangalamascled.com
 .want7feed.com
 .warbler.resumebuilder.dev
 .warlockstallioniso.com
@@ -8905,6 +8910,7 @@
 .wqfflc.plantopedia.de
 .wqonzyhaudivv.space
 .wrangaltica.com
+.wrawlofftype.rest
 .wrhv.education.gouv.fr
 .writingcalls.com
 .wrkbha.lyst.de
@@ -8961,7 +8967,6 @@
 .x7r3mk6ldr.com
 .x822.mrt.com
 .xaibvoihtalrd.space
-.xbredithhecfl.online
 .xdeiaf.elleshop.jp
 .xdfgxy.savethechildren.it
 .xdltzbmlplnui.site
@@ -8977,6 +8982,7 @@
 .xikprjbbp.com
 .xkhlbg.premium-mall.com
 .xlviirdr.com
+.xml.myadcampaigns.com
 .xml.xtendad.com
 .xmlads.com
 .xmlking.com

@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-11-28T00:31:55.948Z
-# Size: 146152
+# Last Updated: 2026-11-28T22:46:27.178Z
+# Size: 146305
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,12 +21,13 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:S43Rd8V2rYpVvKmJbEwrBYJ4PAjh3_rOSANhjy1qUSQ$
+# $content-hash-v1$:eKvQhwffEdB43dox4Ew83toeiA6VR1T-CwKHLDIIZso$
 # 
 # EOF ##################
 .02e8dff099.com
 .06hkgn0jl3.com
 .07e3965bbd.com
+.0dc4e2d682.com
 .0dy3evz6x.com
 .0eab70c429.a567dda4c2.com
 .0hasprzzu.com
@@ -126,6 +127,7 @@
 .8n2iu6djx6.com
 .8n67t.com
 .8p14q886v2.com
+.8wzbif.u7ntvbrt43cw3k2j7je.cfd
 .8yo772d29.com
 .903jbw7lr6.com
 .93692zubo66936.com
@@ -569,6 +571,7 @@
 .annoyedairport.com
 .anodalbested.com
 .ans.sportsonearth.com
+.anselhazzan.cfd
 .answers.teradata.co.uk
 .answers.teradata.ru
 .answers.teradata.se
@@ -1004,6 +1007,7 @@
 .branding.catalystb2b.com
 .bravantrent.eccocar.com
 .brbez.stevemadden.com
+.brgnarbvnjwsa.online
 .brgroupeollandini.eccocar.com
 .brhxtc.dxl.com
 .bridge.bondsescaperoom.com
@@ -1176,7 +1180,6 @@
 .cgrs.smu.edu.sg
 .ch-ss.cherry.com
 .chaipoodrort.com
-.chalconcintre.cyou
 .chalkdream.com
 .chango.com
 .checkpointcharlie.heizung.de
@@ -1193,9 +1196,7 @@
 .chvfszwf.tilbudstorvet.dk
 .ci.intuit.com
 .ci42.rgp.com
-.cicebrvdvnibmh.com
 .ciimiw.ateliergs.nl
-.ciliarybact.cyou
 .cilvph.smartbuyglasses.com
 .citizenshadowrequires.com
 .citydeal.net
@@ -1263,6 +1264,7 @@
 .cname.nikkei-cnbc.co.jp
 .cname1.shakenkan.co.jp
 .cnt.my
+.cnxquqrhrpoyn.online
 .cnzz.mmstat.com
 .coalkitchen.com
 .coconts.com
@@ -2192,7 +2194,6 @@
 .emea.kollmorgen.com
 .emfokh.discountlens.de
 .emfxux.batinea.com
-.eminentdetail.com
 .eminentend.com
 .emketvuixdgep.space
 .emmz.4him4her.com
@@ -3487,7 +3488,6 @@
 .kbx.furnicomp.co.uk
 .kcbobqjdmyjnx.site
 .kchppo.greatdays.se
-.kctecoeitlrcr.space
 .kdl.kiddothelabel.com
 .kebbyizzyavicula.cyou
 .kebpln.darngoodyarn.com
@@ -4816,7 +4816,6 @@
 .my.weplayvolleyball.pl
 .my.weplayvolleyball.sk
 .mydatascript.bubbleup.com
-.myelomaweaned.com
 .mymix.mixtel.com
 .myshop.everbrandstore.com
 .n.toyotafinancial.com
@@ -4962,7 +4961,6 @@
 .nxwulwcz.koikichi.ch
 .nyafsn.ledakcia.sk
 .nyhdmzoocskr.com
-.nzkkolbh.com
 .o522zsxbgf.com
 .o6z2a2kq8fatj3ch0x5ow6v82ha2gja8x8c7w6pc5gx2ls0zia7bx1n28b5d.com
 .oaeijxfxypspd.online
@@ -5101,6 +5099,7 @@
 .ovpwvioj.fdbmobler.dk
 .ovulemailmen.com
 .owawms.entrereves.co.kr
+.owenistgaiassa.rest
 .owl.gymme.nl
 .owmvwuaeledta.space
 .owp-tw.americanexpress.com
@@ -5192,7 +5191,6 @@
 .pblog-vmap.getpublica.com
 .pcaswessbhwxx.website
 .pcm.symantec.com
-.pcmxcdjbgo.com
 .pczmj.southerntide.com
 .pdmsmrt.cadillac.com
 .pdprocessosage.cyou
@@ -5217,6 +5215,7 @@
 .pgiergxvckyxe.com
 .pgmarketing.smu.edu.sg
 .pgo99.com
+.pgsjrrnudiige.online
 .phcbi-solution.phchd.com
 .phga.peschierahotel.com
 .piano.n7data.fr
@@ -5253,6 +5252,7 @@
 .pjfnn.myaroma360.in
 .pjhcefpy.nzf.org.au
 .pjiec.rejeanne-underwear.com
+.pjiqxloavgohn.online
 .pjqrr.agapexoxo.com
 .pkiawn.konvy.com
 .pkrbmz.xlmoto.no
@@ -5487,6 +5487,7 @@
 .realestate.buyselllet.ae
 .realestate.urbantown.ae
 .rebelswing.com
+.rebounddices.com
 .rechenschieber.transfermarkt.ch
 .recipepile.net
 .record.moonshinepartners.com
@@ -5605,7 +5606,6 @@
 .rt.jizzy.app
 .rtb-eu.prertbdir.com
 .rtb-useast-v4.affinity.net
-.rtb-useast-v4.nasrev.com
 .rtb-useast.prertbdir.com
 .rtb-uswest-v4.prertbdir.com
 .rtb2-apac.affinity.net
@@ -5725,6 +5725,7 @@
 .samt.zkb.ch
 .sandbox-elq.keysight.com.cn
 .sandytaco.com
+.sanghschrononstimes.cyou
 .sanjakschimley.cfd
 .sanmet.originenergy.com.au
 .sapientoctoateanteva.cfd
@@ -6037,6 +6038,7 @@
 .servidor.parentcoachingbrasil.com.br
 .servidor.tasoengenharia.com.br
 .servidor.veteasy.com.br
+.seslpoydichul.space
 .set.fundedfamilyone.com
 .set.galectovid.com
 .set.hiowltra.com
@@ -6294,7 +6296,6 @@
 .skeesstrife.com
 .ski.kesch.com
 .sl-h-statistics-ch-1.storeland.ru
-.slarthmordieu.cfd
 .slaunch.spectrumtherapeutics.com
 .sleechycreta.com
 .slgxvebdqvkohl.com
@@ -6313,7 +6314,6 @@
 .smelt.allenpike.com
 .smetrics-stg.help.hulu.com
 .smetrics1.experian.com
-.smhrkykaujlhe.site
 .smljmp.com
 .smoggysongs.com
 .smon.activate.cz
@@ -7828,6 +7828,7 @@
 .tgnjbpvcdrwfu.website
 .tgvpr.universalcolours.com
 .th4.tohu.ca
+.thankfulfalcon.com
 .thbeq.honestpaws.com
 .thebitmeister.com
 .thedoc.doctronic.ai
@@ -7845,6 +7846,7 @@
 .tidy.intel.co.kr
 .timbalschinookternar.qpon
 .tiq.espritshop.pl
+.tiqckevuqav.in
 .tiredamazingly.com
 .tjn.follower-wave.de
 .tjsbs003.sbs
@@ -8274,6 +8276,7 @@
 .ts.tennis-zone.ro
 .tsapphires.buzz
 .tscprts.com
+.tseateialqkau.space
 .tseja.mv.health
 .tsliat.medme.pl
 .tss.awitec.fr
@@ -8446,6 +8449,7 @@
 .v3ekghfm2l.com
 .valueclick.com
 .vampirebat.tinamrak.com
+.vaozbgrdbmnao.website
 .vast.aimedads.com
 .vau.stagland.hu
 .vault.nqintelligence.com
@@ -8492,6 +8496,7 @@
 .visits.iloveuobgold.com
 .vitting.org
 .vividplume.com
+.vkbbizgcwwidc.online
 .vkbvny.chookjenews.kr
 .vkbvny.gives.co.kr
 .vkthd.splashblanket.co.uk
@@ -8507,6 +8512,7 @@
 .vpfettrd.com
 .vpltf.poplin.co
 .vqbod.modgents.com
+.vqpdzanfbobru.space
 .vqrei.originalgrain.com
 .vrhvyxbebusfn.space
 .vrmpb.brewsterbelt.com
@@ -8646,6 +8652,7 @@
 .wopialxotgryv.online
 .wopuqq.auntbetty.com.au
 .wp.lockmysneaker.com
+.wphhluijxayrx.space
 .wppyub.mygenerator.com.au
 .wpqxya.clarins.jp
 .wprhk.fosteredcollection.com

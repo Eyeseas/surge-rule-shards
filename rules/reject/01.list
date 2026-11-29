@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-11-28T00:31:55.948Z
-# Size: 146152
+# Last Updated: 2026-11-28T22:46:27.178Z
+# Size: 146305
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:S43Rd8V2rYpVvKmJbEwrBYJ4PAjh3_rOSANhjy1qUSQ$
+# $content-hash-v1$:eKvQhwffEdB43dox4Ew83toeiA6VR1T-CwKHLDIIZso$
 # 
 # EOF ##################
 .003store.com
@@ -63,7 +63,7 @@
 .1b88cc6bce.7898a9d175.com
 .1ccbt.com
 .1fede51fa6.com
-.1hkhec0jk0.com
+.1jtk7p5r7bc1iv4lm8ok1mqyyirfrj.rest
 .1mp.mobi
 .1mreview.com
 .1phyxws373.com
@@ -79,6 +79,7 @@
 .2rid9fii9chx.www.atlaslane.com
 .2wg8pp90e.com
 .32711d677a.com
+.35lnvz97cg.com
 .39q0imqo0.com
 .3a2ffd59df.com
 .3cat-lp.comunitat.3cat.cat
@@ -894,6 +895,7 @@
 .bfa.bauerfeind.at
 .bfrdj.thewoodveneerhub.co.uk
 .bfst.bloofusion.de
+.bfturbuyrivwz.online
 .bfvlgp.appstory.co.kr
 .bggombvlvzuc.com
 .bgtee.com
@@ -934,6 +936,7 @@
 .bjocz.zone3.com
 .bjrfg.julep.com
 .bkbntniwbhlntm.com
+.bklldynwynozp.space
 .bkpoef.jules.com
 .blank080227.shop
 .ble.ubm-licensing.com
@@ -1151,7 +1154,6 @@
 .cfbjod.zooeretz.co.il
 .cfolks.pl
 .cguvwcnxsnpaa.online
-.chagrinoutyell.com
 .chattigreeks.click
 .chauckee.net
 .chestgoingpunch.com
@@ -1332,7 +1334,6 @@
 .cookies.jll.it
 .coolerpassagesshed.com
 .copyrightaccesscontrols.com
-.corbanunfit.qpon
 .core.sevencorners.com
 .core.wizmart.com.br
 .corneredtomb.com
@@ -2014,7 +2015,6 @@
 .ducoa.inthecompanyofdogs.com
 .duelf.xstanceinsoles.com
 .duepose.com
-.dukjinqup.in
 .dumpster.cam4.com
 .dunnitecandleworths.cyou
 .duqxys.gino-rossi.com
@@ -2257,7 +2257,6 @@
 .ewgvnexedf.com
 .ewoteswwcsswv.website
 .excellentrobin.com
-.exceptlone.com
 .exch.snoepdiscount.nl
 .exch.zuid.com
 .executeknowledge.com
@@ -2315,6 +2314,7 @@
 .fhdsuqjm.com
 .fhiwyq.axiory.com
 .fhrpqp.futfanatics.com.br
+.fhzgneahfyalv.space
 .fickletewing.com
 .fidar.site
 .figglegrillpruned.cfd
@@ -2353,7 +2353,6 @@
 .flameshell.com
 .flash.primoflash.com
 .flashb.id
-.flawiersanger.com
 .fleathecat.com
 .fleingnephew.com
 .flixyshop-ss.topashopo.com
@@ -2383,7 +2382,6 @@
 .foreignabnormality.com
 .form.e.silverfernfarms.com
 .form.vocalink.com
-.formingvaguish.com
 .forms-emea.lenovo.com
 .forms.accc-cancer.org
 .forms.b.oncourselearning.com
@@ -2440,7 +2438,6 @@
 .fugscoiled.cfd
 .fuhhg.tanaorjewelry.com
 .fujifilmdb.fujifilmdiosynth.com
-.fungicdiauloschemmy.qpon
 .funkingdefat.rest
 .fuqcxz.tennis-point.it
 .fuse.forbes.com
@@ -2453,6 +2450,7 @@
 .fym.tonicovittale.com
 .fzguyxpmpragr.site
 .fzoypgornqpef.online
+.fzwcenwiolyhj.online
 .g-stats.openhost.es
 .g.bit.pt
 .g.bitmag.com.br
@@ -2477,7 +2475,6 @@
 .ga.hamakastore.cz
 .ga.institutoriganum.cz
 .ga.virginhairandbeauty.com
-.gabtiplesssemese.cfd
 .gads.homecompany-moebel.com
 .gakope.madeleine-mode.at
 .galaksion.com
@@ -2618,14 +2615,12 @@
 .go.wireco.com
 .go.woosox.com
 .go2.letscliq.com
-.goakfsoloeapw.online
 .goat.lymedocs.com
 .goatcounter.corebyte.me
 .goatcounter.gumarapus.com
 .goatcounter.thedave.photos
 .godloveme.cn
 .goegdrnukajwy.website
-.gojsvfahliydn.space
 .gold.zlatarna-dodic.hr
 .gomerchant.groupon.com
 .gonreommon.com
@@ -3159,6 +3154,7 @@
 .hueadsxml.com
 .huedcatnip.com
 .huishenghuiying.com.cn
+.humbuggaybine.cyou
 .hundp.essential-watches.com
 .huodong.xiaomi.com
 .huskinessimminentstylus.com
@@ -3200,6 +3196,7 @@
 .idwibtoptfuyu.online
 .ieaga.globalrose.com
 .ifkzro.llbean.co.jp
+.ifpubjypijhkj.website
 .ifquayfkshevq.online
 .ifqyfx.e-myholiday.com
 .ifxnyp.troquer.com.mx
@@ -3411,6 +3408,7 @@
 .isxkokwwwzvkp.space
 .iudlc.wisdompanel.com
 .ivencq.nike.com.hk
+.iveskiidnuzif.online
 .ixbyqmgvlyqio.online
 .ixnynf.yellohvillage.es
 .ixrzwf.decathlon.be
@@ -3486,6 +3484,7 @@
 .jshkyh.29cm.co.kr
 .jsnls.everlifemd.com
 .jsqng.covesmart.com
+.jswnbjpjaswhn.site
 .jtryhr.motherhoodcanada.ca
 .jubilantglimmer.com
 .jubilanttempest.com
@@ -3598,7 +3597,6 @@
 .kvfrvc.pixartprinting.es
 .kvfvd.alicelanehome.com
 .kvkik.pelacase.com
-.kvno4qgv8n.com
 .kvoqd.madeincookware.co.uk
 .kvvuz.vintageelectricbikes.com
 .kwitvg.letudiant.fr
@@ -3669,7 +3667,6 @@
 .lfdhxrwlfdkcj.site
 .lfsnsremkyvxk.space
 .lfuzec.bglen.net
-.lfvqqcrsuzxia.website
 .lfyqsi.erborian.com
 .lgcns.goldenplanet.co.kr
 .lge.goldenplanet.co.kr
@@ -4819,7 +4816,6 @@
 .mhukzoikt.com
 .microdemo.relationshipone.com
 .microsite.tibco.com
-.midairfuran.cfd
 .midas.chase.com
 .milesahead.milespartnership.com
 .minerva.hypnova.ai
@@ -4936,6 +4932,7 @@
 .my.weplayhandball.bg
 .mya2pg8cdg.com
 .mygift.pumpables.co
+.mynahsbumpoff.cyou
 .mypopads.com
 .mypowur.eyecue.io
 .myprofile.panasonic.eu
@@ -5173,7 +5170,6 @@
 .optmd.com
 .oqawvx.bodybogam.com
 .oqdwahriht.in
-.oqsfkkoakxhjj.space
 .oqujaczroycoa.website
 .orbit.colliersassistedliving.com
 .order.extremsauber.de
@@ -5240,6 +5236,7 @@
 .paidjourneys.com
 .palateonce.com
 .palibs.tech
+.pallingwiddergypsied.cyou
 .pamzqm.yitechnology.com
 .papamug.com
 .paqqlk.motatos.de
@@ -5317,6 +5314,7 @@
 .pervertquaggle.rest
 .petcq.parachutehome.com
 .peuzhq.bookspot.be
+.pffbvnlvgcxwi.com
 .pfg.plateful.co
 .pga.prosillas.es
 .pgdt.gtimg.cn
@@ -5585,7 +5583,6 @@
 .raidsstrolld.qpon
 .rainmaker4.production-public.tubi.io
 .ralsspass.com
-.rancevoices.qpon
 .rapingcysted.com
 .rarvalrh.in
 .raucitycreem.rest
@@ -6381,6 +6378,7 @@
 .slea.life-evolution-academy.com
 .slfmlh.ostsee-jobanzeiger.de
 .slimsense.net
+.slobsgraftredely.cyou
 .sm-cloud.yunsafe.top
 .sm.coopersteel.com
 .sm.ontariowatercareers.com
@@ -6447,7 +6445,6 @@
 .somni.winwithp1ag.com
 .somni.yellowpages.com
 .somos.crecimientop.com
-.sonnetmimsey.com
 .sonobi.com
 .sonoow.ecco-verde.pl
 .sorebear.com
@@ -7776,6 +7773,7 @@
 .t298jlqqf.com
 .ta.personligtraning.com
 .tad.tygem.com
+.taffetyyoe.click
 .tag.boatersworldislamorada.com
 .tag.boatersworldlakeplacid.com
 .tag.clearviewlandscaping.com
@@ -7823,7 +7821,6 @@
 .talkto.comreal.com
 .tango-deg.com
 .tannictipcatholl.cfd
-.tapenhoopmen.cfd
 .tapjoy.net
 .target.bd.dk
 .target.cap.ch
@@ -7908,6 +7905,7 @@
 .test3-dc.kayoutlet.com
 .testandtarget.omniture.com
 .testing.ricoh-europe.com
+.tesuquecymbid.com
 .tex-server.99met.com
 .tf.360.cn
 .tfcwiz.helenejw.com
@@ -7979,7 +7977,6 @@
 .todeye.distinctconveyancing.com.au
 .todeye.minisport.com.au
 .todeye.pracsuite.com
-.toggedsawalifanti.qpon
 .toitransit.com
 .tonanalytics.mugiwarattagentai.agency
 .tonemesburweed.cyou
@@ -8375,6 +8372,7 @@
 .tsb.terrashield.be
 .tsbkht.puritan.com
 .tsj0.madeindesign.com
+.tsjaputfgrioa.online
 .tss.appartement-neuf-corse.com
 .tss.juliensuel.com
 .tss.thumbmagic.co
@@ -8441,6 +8439,7 @@
 .udmmdl.dudalina.com.br
 .udrvvx.kabum.com.br
 .udzsgk.myclassico.com
+.ufckhyzvrpcpg.space
 .uffqearh.indigolfclubs.com
 .ug.urban-goddess.com
 .ugazuogyeeadt.online
@@ -8462,10 +8461,8 @@
 .ums.ro.loccitane.com
 .umxwew.hellobello.com
 .unampleshrups.click
-.unbenddoffsbylaw.qpon
 .unbrtp.fiyo.be
 .uncommonperceived.com
-.undeafanders.qpon
 .undopedesture.rest
 .unenoteunjour.fr
 .unhitchdusks.click
@@ -8488,6 +8485,7 @@
 .uqbcv.defenage.com
 .uqlch.lifeboostcoffee.com
 .uqydjn.rals.co.jp
+.uramidobrimly.com
 .urdam.hillcrestmemorialgarden.com
 .ureruebis.nintama.co.jp
 .urjass.urjalanmakeistukku.fi
@@ -8503,6 +8501,7 @@
 .userreporting.cloud.unity3d.com
 .userwave.com
 .usktjnynyuzssl.com
+.ut7j5ke5ycnkf3z29ptn68.cfd
 .utgbe.pewox.com
 .utlbs.stoffwechsel-gesund.de
 .utsgw.auction.co.kr
@@ -8761,7 +8760,6 @@
 .woundedslumgum.cyou
 .wowad.wow-classic.com
 .wowfunnow.com
-.woyawayluger.qpon
 .wph2.destinia.us
 .wpncdn.com
 .wpshsdk.com
@@ -8814,6 +8812,7 @@
 .xb.363ur3tk9ux7yuyuy.cyou
 .xcnfzp.icu
 .xdazdu.bravafabrics.com
+.xdeqcxwyepidj.space
 .xdlipr.icu
 .xdxcre.dentiluv.com
 .xezuzkxp.com
@@ -8894,6 +8893,7 @@
 .ykxtoxlxxzyij.website
 .ylxxgaka.skinmedix.com
 .ymqnky.bagaggio.com.br
+.ynfcjgnrtztgl.website
 .yo.ftf.co
 .yochelneillia.cfd
 .you2.pl
@@ -8932,6 +8932,7 @@
 .zahyqcrd.goboat.co.uk
 .zahyqcrd.goboat.de
 .zatodr.trenbe.com
+.zaxztkmnpfjwb.site
 .zbggm.jellyroll615.com
 .zcbzri.bodensee-jobanzeiger.de
 .zcjemo.alwaysfashion.com
