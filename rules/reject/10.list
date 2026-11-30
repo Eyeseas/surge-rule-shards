@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-11-28T22:46:27.178Z
-# Size: 146305
+# Last Updated: 2026-11-29T23:06:45.161Z
+# Size: 146491
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:eKvQhwffEdB43dox4Ew83toeiA6VR1T-CwKHLDIIZso$
+# $content-hash-v1$:MsIT0c-QczyVUba_ZUDnLGzwt5lLRAWYXgKS2ZYba-s$
 # 
 # EOF ##################
 .039858f297.com
@@ -83,6 +83,7 @@
 .39jz.com
 .3gxlk4mizrtt56.cfd
 .3lift.com
+.3rs337ci4.com
 .3twgodwqu.com
 .3uwwg7iczymk.9w7jil5ky6f8l8pffbznfk61q.cyou
 .402.hvashowtime.nl
@@ -121,6 +122,7 @@
 .8poz7uwoho.com
 .8ybghd4zn.com
 .941nmfbtkfv5t2or4lu1oelc.cfd
+.956uhpwsk.com
 .9l3cr6dvk2kb.adaptive.marketing
 .a.78yx.net
 .a.aawp.de
@@ -332,6 +334,7 @@
 .aeoniststance.com
 .aep-target.credit-suisse.com
 .aep.att.com
+.aerobeefartsmiching.cfd
 .afdhlmqknpjuv.website
 .aff-online.com
 .affex.org
@@ -807,6 +810,7 @@
 .b2rqwuqzea.com
 .baboon.naxon.dev
 .babqhlapt.com
+.babulssox.com
 .baby.babybondhon.com
 .bacchiccupule.qpon
 .bach.promusica-hannover.de
@@ -1027,7 +1031,6 @@
 .campaigns.amadeus.com
 .campaigns.primaverabss.com
 .campcounselor.net
-.camsitecash.com
 .canadiandiscst.mywellnessoffer.com
 .cane.intel.in
 .canliopenest.rest
@@ -1072,8 +1075,6 @@
 .care.alaricong.com
 .care.excellence.kaweahhealth.org
 .cargueddasewechummer.cyou
-.carpalsgeneuradiiamb.qpon
-.carpdidactsautoput.qpon
 .cartx.cloud
 .cas.venso-ecosolutions.de
 .case.somoscase.com
@@ -1861,7 +1862,6 @@
 .demo.relationshipone.com
 .demoamericas275.adobe.com
 .demon.lojauniformes.com.br
-.dentop.xyz
 .denver.thexlife.co
 .dependable-s.hyster.com
 .dependablemountain.com
@@ -2378,6 +2378,7 @@
 .foghug.site
 .footerfont.com
 .footfulthirsty.com
+.forleitkrubis.click
 .forms.coniferhealth.com
 .forms.enterprisenews.telstra.com
 .forms.mcgladrey.com
@@ -3032,7 +3033,6 @@
 .guyinghurler.com
 .gv0a0qcb0e.com
 .gvjcry.grafen.co.kr
-.gvokvcwudjzfb.website
 .gw.deeper.com
 .gw.tushy.com
 .gwfyn.ptmassagespringfieldmo.com
@@ -3118,6 +3118,7 @@
 .hiuplq.flashscore.ca
 .hiuplq.flashscore.de
 .hiuplq.flashscore.dk
+.hiviazkmjkyoi.site
 .hiya.broono.pet
 .hjfes.surfsynergy.com
 .hjgcdi.farmacybeauty.com
@@ -3410,6 +3411,7 @@
 .jfaazyci.6dsportsnutrition.com
 .jfdfvprfq.vino-store.it
 .jfjle4g5l.com
+.jfjypahszciyg.site
 .jfljazeimhaqv.space
 .jgdjhq.shoemixx.nl
 .jgnxty.revivalrugs.com
@@ -3428,6 +3430,7 @@
 .jkbklm.cbcrabcakes.com
 .jkerpa.clogau.co.uk
 .jlithh.perfekterkoerper.com
+.jlvzsbfadvfsd.site
 .jly24aw29n5m-a.akamaihd.net
 .jmosa.pistolpete.com
 .jnloar.stitchery.com
@@ -3476,6 +3479,7 @@
 .jxeumx.hanaunni.com
 .jxiwdw.ufret.jp
 .jxtgg.silverjeans.com
+.jxuvavlvpdsxy.site
 .jxvwyr4l.xyz
 .jxyygqaqqkjqiu.com
 .jydfwu.gastrodomus.it
@@ -3497,6 +3501,7 @@
 .kascb.jamsworld.com
 .kataweb.it
 .kawzyk.greant.co.kr
+.kayjulfssghtx.site
 .kbx.aeroflux.co.uk
 .kbx.spinadiscmetaldetectors.com
 .kcfrfiwoqzwda.site
@@ -3663,7 +3668,6 @@
 .lhesqk.karatov.com
 .lhply.ncdancedistrict.com
 .lhqkgz.mggolf.com
-.libsunakite.cfd
 .lienphunu.com
 .life.assunnahlife.com.bd
 .like.reply.de
@@ -3752,6 +3756,7 @@
 .lkhmlx.icu
 .lkhzv.shethrive.co
 .lksiz.mydancerbox.com
+.llc9tfy4r.com
 .llcbu.champak.in
 .llmometrics.b-cdn.net
 .lls.lumberliquidators.com
@@ -4236,9 +4241,9 @@
 .lto.lottu.bet.br
 .ltst.leg-med.dk
 .lu.sogou.com
-.luggedzabeta.com
 .luna.vivapool.pl
 .luopf.squatwolf.com
+.lutuqdbdmicvr.website
 .luuonz.motoblouz.com
 .luxupcdna.com
 .luxxeeu.com
@@ -4864,7 +4869,6 @@
 .moredata.saluco.se
 .morgnondeep.com
 .mossturbo.com
-.moststealstribute.qpon
 .motherlyglad.com
 .mouse.seekingtv.com
 .moussesdabbled.cyou
@@ -4899,6 +4903,7 @@
 .mtrcs.popcap.com
 .mtrics.cdc.gov
 .mtrs.virtainc.com
+.muagvlpzigdep.space
 .muddledmemory.com
 .mundi.ryvorax.com
 .mundifycormoidarrope.cyou
@@ -5066,6 +5071,7 @@
 .o398.trumbulltimes.com
 .oaiad.josephjoseph.com
 .oapdi.deltoroshoes.com
+.oayachogkryjf.space
 .obilic.pravareklama.com
 .obljulpi.in
 .obooom.robinmaybag.com
@@ -5089,6 +5095,7 @@
 .ogaep.steelhorseleather.com
 .ogb2.natessance.com
 .ohbah.com
+.oicjxcuwrbfra.space
 .oimg.nbcuni.com
 .oinhg.pacificroots.com
 .ok.gethealthperks.us
@@ -5139,6 +5146,7 @@
 .open.getsigneasy.com
 .open.isnssdk.com
 .openfpcdn.io
+.opiarxlezipul.space
 .opportunity.businessbroker.net
 .optimisation.co-oplegalservices.co.uk
 .optout.info.nordea.dk
@@ -5205,6 +5213,7 @@
 .p5doaulee2.com
 .p769.wgal.com
 .p7cloud.net
+.p8v8ww8rs.com
 .pa.alyverx.com
 .pa.belantis.de
 .pa.grevin-paris.com
@@ -5496,6 +5505,7 @@
 .qagqh.ashandemberoutdoors.com
 .qakfzutan.in
 .qamnyl.bever.nl
+.qamrhjeeaacwp.online
 .qawlmy.michaelkors.co.kr
 .qbermy.daxon.fr
 .qbzdmkvtfjnkh.online
@@ -6514,6 +6524,7 @@
 .spdate.com
 .spike.email-disney.cjm.adobe.com
 .spindl.link
+.spiroidbolson.click
 .spitefulriver.com
 .spixel.socy.es
 .spjrfcogai.com
@@ -7889,6 +7900,7 @@
 .tarriedotertwelve.cyou
 .tarsiablah.cfd
 .tasselapp.com
+.tatopksraaqsw.site
 .tatu.advatx.com.br
 .tatu.ceisc.com.br
 .tatu.entera.med.br
@@ -8493,6 +8505,7 @@
 .unlinksdefet.rest
 .unloadyourself.com
 .unrulymedia.com
+.unsicksitu.com
 .uogzih.profinfo.pl
 .uoloam.roberthalf.com
 .update.360safe.com
@@ -8616,7 +8629,6 @@
 .vs.intrepidtravel.com
 .vszucv.hallhuber.com
 .vtaftibuvbib.in
-.vubhmskprvebn.online
 .vuzfmaofzw.in
 .vvgym.wildandrae.com
 .vvnsw.swolverine.com
@@ -8709,6 +8721,7 @@
 .welcome.item24.us
 .welove.oktoberzauber.de
 .wev.fitnesstodayx.site
+.wfclrgukbltkk.site
 .wgvyey.butor1.hu
 .whatisaweekend.com
 .whimsicalgrove.com
@@ -8724,6 +8737,7 @@
 .windflamesky.com
 .winter.net.penny.de
 .wioaavu.enkay.com
+.wirebarutees.com
 .wiredforcoffee.com
 .witty-survey.pro
 .wittyshack.com
@@ -8760,6 +8774,7 @@
 .wvbcoi.tui.ch
 .wvmepqkoflnap.online
 .wvrcgqytqgsco.space
+.wvyyuwtuefgdl.space
 .ww8.kohls.com
 .wwv.jjill.com
 .www-105.aig.com
@@ -8827,6 +8842,7 @@
 .xlrdr.com
 .xlvirdr.com
 .xmbviqlbcjybt.website
+.xml.poprtb.pro
 .xmlrtb.com
 .xmskvgwt.salaam.com.au
 .xoqeclyqarpjp.space
@@ -8884,13 +8900,13 @@
 .yifbkgyrogtxq.site
 .yiookflg.3rdplanetguide.com
 .yirujs.com
-.yiwnwjzhlce.com
 .yjnjk.f6pbfc7w9pqugqfbqi59x7e.cyou
 .yjnmrs.mall.pl
 .yjxssk.qa3.apartments.com
 .ykhcdpbx.scalper.com.br
 .ykskhw.candytm.pl
 .yktfx.aariclothing.com
+.ykvnnpnblexxg.website
 .ykxfrjzw.knickerbox.com
 .ylqorj.azubi.de
 .ymapp.com

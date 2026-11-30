@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-11-28T22:46:27.178Z
-# Size: 146305
+# Last Updated: 2026-11-29T23:06:45.161Z
+# Size: 146491
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:eKvQhwffEdB43dox4Ew83toeiA6VR1T-CwKHLDIIZso$
+# $content-hash-v1$:MsIT0c-QczyVUba_ZUDnLGzwt5lLRAWYXgKS2ZYba-s$
 # 
 # EOF ##################
 .01counter.com
@@ -54,6 +54,7 @@
 .123p.wizofawes.com
 .123p.yanksgoyard.com
 .143nchrtl3.com
+.15cl6r.nf9gb6cfg4f5wy5vo.cfd
 .16-b.it
 .1900196654.p04.elqsandbox.com
 .1a715b8q5m3j.www.logology.co
@@ -131,6 +132,7 @@
 .a.cineflix.st
 .a.crme7srv.com
 .a.davosklostersmountains.ch
+.a.dentop.xyz
 .a.dsslnk.io
 .a.electerious.com
 .a.elephantstock.com
@@ -397,6 +399,7 @@
 .alhpdp.petsupplies4less.com
 .alive-airport.com
 .aliveprompt.com
+.aliverock.pro
 .alkiss.softsan.de
 .alluredscrout.com
 .almondbuns.com
@@ -551,6 +554,7 @@
 .angve.lioridiamonds.com
 .anl.eclore.com.ua
 .anldfaiuphgbt.online
+.anmorqach.in
 .ans.mlb.com
 .ans.yesnetwork.com
 .ansuksar.com
@@ -772,6 +776,7 @@
 .aust.alliedacupuncture.com.au
 .auszeichnungen.pokale-nrw.de
 .automationhipaapod04-app-hs.eloquademos.com
+.auvjlnmqowfxn.site
 .auvto.venusetfleur.com
 .avalancheofnews.com
 .avaqb.twobrosbows.com
@@ -907,7 +912,6 @@
 .biuisz9ss.com
 .bjkoi.incommonbeauty.com
 .bjnzxo.melvita.com
-.bkatroa.icu
 .blackbird.docstation.co
 .blackjack.abzorbagames.com
 .bldr.mkt.samsung.com
@@ -1088,7 +1092,6 @@
 .capig.usdtgambitofficial.com
 .capping.sirius.press
 .capriciouscorn.com
-.captiveimpossibleimport.com
 .car.autohauskuhn.de
 .car21.admin.net.abomix.de
 .cardiganpalmreconcile.com
@@ -1203,6 +1206,7 @@
 .clientlogdep.music.163.com
 .cliquelead.com
 .clixforads.com
+.clkhryrngtxjz.website
 .clkrev.com
 .clnbze.gazetawroclawska.pl
 .cloabobra.cyou
@@ -2078,7 +2082,6 @@
 .e.pomonaelectronics.com
 .e.skychapter.app
 .e2ss.spinetec.co
-.e4qn0um0b.com
 .ea.easyvoyage.com
 .ea.fleurancenature.com
 .ea.labelhabitation.com
@@ -2155,6 +2158,7 @@
 .ejdfr.jensenoutdoor.com
 .ejizlcat.sleeknote.com
 .ejlytics.editorji.com
+.ejvuppeygvigv.website
 .ejwrttytszbph.space
 .ekazkyos.maanta.de
 .ekphpa.perfectlypriscilla.com
@@ -2309,7 +2313,6 @@
 .events.watchtower.imdbtv.amazon.dev
 .evenyippee.com
 .evolvedsleep.com
-.evrlbehgntzaz.online
 .evupmg.olehenriksen.com
 .exhibit.coteriefashionevents.com
 .exhibit.ubmamevents.com
@@ -2347,7 +2350,6 @@
 .fallaciousfifth.com
 .fallowmyxomacaffeol.cyou
 .fanyi100.com.cn
-.farlquire.qpon
 .farshake.com
 .fast.aquinta.pet
 .fastapi.net
@@ -2487,7 +2489,6 @@
 .freeddns.us
 .freestar.io
 .fresnel-events.vimeocdn.com
-.fristtaiahafretter.cfd
 .frsipxum.zavopay.com
 .frwxkb.p-31.kr
 .fsint.fabspeed.com
@@ -3081,7 +3082,6 @@
 .gxyaxf.pixartprinting.be
 .gycyms.backmarket.de
 .gynax.com
-.gytebaubeewoons.qpon
 .gytpng.sieh-an.ch
 .gzbcuy.mamarella.com
 .gzuxaj.trendhim.co.uk
@@ -3234,6 +3234,7 @@
 .hzpxre.diariogol.com
 .i.spyn.co
 .i0gh0cpwb.com
+.i7kawpnwhb.com
 .i8j.pwbgfclmc5hwuuh.cfd
 .iaalxo.vans.ru
 .iadworkbench.apple.com
@@ -3564,7 +3565,6 @@
 .k56y7oxb3x.com
 .kafizhulsite.cyou
 .kalysisdreep.com
-.kamachifleabug.cfd
 .kameo.32degrees.com
 .kampanje.info.estatenyheter.no
 .kbcmdi.florsheim.com.au
@@ -3593,6 +3593,7 @@
 .kga.khasto.com
 .kh.khalidhalabi.com
 .khfyas.bellybandit.com
+.kicksstingemoped.cfd
 .kipewarison.click
 .kirhtq.anicom-sompo.co.jp
 .kistacity.viessmann.se
@@ -3640,6 +3641,7 @@
 .kvdxvqw.xyz
 .kvfskyv6h7.com
 .kvskvclkziqne.online
+.kwdefstvcoxrs.space
 .kwdukp.kelebek.com.tr
 .kwkhit.stuttgarter-jobanzeiger.de
 .kydtyv.mash.com.br
@@ -4327,6 +4329,7 @@
 .ma1.meishij.net
 .madrid.report.botm.transparentedge.io
 .madurird.com
+.magicalanswer.com
 .magrm.luxmery.com
 .mailer.catharsisproductions.com
 .mails.coloplast.com
@@ -4937,6 +4940,7 @@
 .monthsexpressive.com
 .moose.eldorado.gg
 .moose.octo.app
+.mordantapnoeal.com
 .more.bier-events.de
 .more.citygames-berlin.de
 .more.citygames-nuernberg.de
@@ -4972,6 +4976,7 @@
 .mttpsy6666.cc
 .mubbs.thedistro.net
 .muddledaftermath.com
+.muggilytunnit.cfd
 .mugkk.toynk.com
 .mundi.adamantys.com
 .mundi.hoctan.com
@@ -5091,6 +5096,7 @@
 .npf.rckbusiness.digital
 .nprki.shopbboutique.co
 .nqejqu.somosalme.com.br
+.nrlvxjctpgxjn.space
 .nrpukcsgboqr0gz2o8.www.bolighub.dk
 .ns.skynews.com.au
 .ns0.rottne.com
@@ -5358,6 +5364,7 @@
 .pears.contractorcalculator.co.uk
 .peculiaritieswatcher.com
 .pefmpirruasuw.site
+.pegiynlvlbihj.website
 .penna.peninhaimobiliaria.com.br
 .penxiangge.com
 .peoxsw.korres.com
@@ -5367,7 +5374,6 @@
 .performanceplay.co.kr
 .personalizado.caicobrindes.net.br
 .pevftg.shopee.sg
-.pevrucuprvepl.site
 .pfhub.petitfute.com
 .pfj.preferences.pilotcompany.com
 .pfoobfvapw.in
@@ -5581,6 +5587,7 @@
 .qdicel.marymaxim.com
 .qeynos.weshape.fi
 .qfcqpiad.sweathouz.com
+.qgnwclxhvvzaz.space
 .qhnan.swagbowling.com
 .qhvgn.ancientnutrition.com
 .qhzpduwizz.com
@@ -8128,7 +8135,6 @@
 .thequickbooksteam.intuit.ca
 .thlbs.littleway.com
 .thm.montara.it
-.thrdkfyjpazml.online
 .thrjnyabvrhnj.com
 .throughalivemedication.com
 .tibicencoelect.click
@@ -8616,7 +8622,6 @@
 .turaco.altezzatravel.es
 .turaco.altezzatravel.mu
 .turbolion.io
-.turkeerfurtum.qpon
 .turncdn.com
 .turnhub.net
 .turtle.sid.scot
@@ -8689,6 +8694,7 @@
 .umami.insighttech.com.tr
 .umami.spencerdevs.xyz
 .umami.vidup.to
+.umbonalplashet.com
 .umhhodwadqeo.com
 .un1.lawyernet.cn
 .uncanny.marvelhq.com
@@ -8857,6 +8863,7 @@
 .vvv.ieduw.com
 .vvwlk.littleunicorn.com
 .vwjaeh.jamar.com
+.vwnbsfiwmajmv.website
 .vxwmwouqvuabr.site
 .vyahvbtrxjuml.site
 .vyrfjbhosbipb.space
@@ -8877,6 +8884,7 @@
 .wa.tjmaxx.tjx.com
 .wa.tribe.dk
 .wabayoagrest.com
+.wabronagynary.cyou
 .waffingmythism.cyou
 .waitingnumber.com
 .wallet.chain.com
@@ -9027,7 +9035,6 @@
 .wydll.houseofindya.com
 .wyglyvaso.com
 .wynnscanela.com
-.wyobfuaxwpicb.site
 .wzcnha.lenspure.com
 .wzrkt.com
 .x.pandaloo.ch
@@ -9199,10 +9206,10 @@
 .zmonei.com
 .zmsfz.superduperburgers.com
 .znqbzhiw.terra-ross.de
+.znxiebilgqwfk.site
 .zogle.sithealthier.com
 .zorfa.freiepresse.de
 .zprwx.hokiesports.com
-.zqo19c2ykwvuo5h6x.cfd
 .zrbbbj.tf.com.br
 .zrdezllgdthjb.site
 .zrjvg.splits59.com

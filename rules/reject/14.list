@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-11-28T22:46:27.178Z
-# Size: 146305
+# Last Updated: 2026-11-29T23:06:45.161Z
+# Size: 146491
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:eKvQhwffEdB43dox4Ew83toeiA6VR1T-CwKHLDIIZso$
+# $content-hash-v1$:MsIT0c-QczyVUba_ZUDnLGzwt5lLRAWYXgKS2ZYba-s$
 # 
 # EOF ##################
 .006cdb072c.57b7c28578.com
@@ -95,6 +95,7 @@
 .402.assen.supercarmadness.com
 .402.worldofsupercars.nl
 .477d95h3tj.com
+.48r3l2u5l2.com
 .4armn.com
 .4fd0jlybx.com
 .4mhzgizyw28rfr.cfd
@@ -377,6 +378,7 @@
 .afraidlanguage.com
 .aft.bevrijdingsdagenschede.nl
 .agatebrook.info
+.agateisland.mobi
 .agency.elevationservicesllc.com
 .agent.ap1.datadoghq.com
 .agility.tcm.com
@@ -438,6 +440,7 @@
 .amin.aayatcraft.com
 .amlrps.koningaap.be
 .amplitude.thepure.app
+.amusedlamp.com
 .amusinghump.com
 .amydri.jetcost.no
 .an.constantcontact.com
@@ -727,6 +730,7 @@
 .apptest.jow.fr
 .aptrak.meunumero.corleve.com.br
 .apzptquixoyr.com
+.aqmcrqabfegby.space
 .aqstbq.tempio-zen.com
 .ar.allrun.fr
 .ar.lesbianbliss.com
@@ -808,6 +812,7 @@
 .avredpzsensto.online
 .avult.jamesavery.com
 .avylshidkaggoj.com
+.awareroad.info
 .awempire.com
 .axbmfnnfoynqv.online
 .axp.fox21news.com
@@ -835,6 +840,7 @@
 .babsst.buildabear.de
 .backend-sgtm.tugitark.com
 .bakayyflvurcg.online
+.balaraoequinia.cyou
 .balox.xyz
 .balsamicpixels.com
 .banana.nipt-geneplanet.com
@@ -1005,7 +1011,6 @@
 .bslbpb.icu
 .bsosgd.midori-anzen.com
 .bstswa.libri.hu
-.bsurggbhxbm.com
 .btaenrolment.americanexpress.co.uk
 .btmean.cardosystems.com
 .btreelmulq.com
@@ -1047,6 +1052,7 @@
 .caliphdikahawok.cyou
 .calvera-telemetry.polaris.me
 .cambioturkish.com
+.camellia49.top
 .camp.campingkeyeurope.se
 .campaign.bbmbonnier.se
 .campaign.fr.mazda.be
@@ -1285,6 +1291,7 @@
 .collector.t-idr.com
 .collector.xhamster.com
 .collector5.zipy.ai
+.cololaquarry.click
 .colors.chamoji.com
 .colvk.viki.io
 .commet.intker.com
@@ -1475,7 +1482,6 @@
 .d17tqr44y57o31.cloudfront.net
 .d19xf4taj229i8.cloudfront.net
 .d1ap9gbbf77h85.cloudfront.net
-.d1bf1sb7ks8ojo.cloudfront.net
 .d1f05vr3sjsuy7.cloudfront.net
 .d1f5r3d462eit5.cloudfront.net
 .d1gof7ug63b1q4.cloudfront.net
@@ -1951,6 +1957,7 @@
 .distantflame.com
 .distillery.wistia.com
 .dj.distribuidoradejoyas.cl
+.djmkvbxqfhzwq.online
 .dk-psa.com.mirroredgekey.net.easyjet.com
 .dk.contact.alphabet.com
 .dkkm83qokh.com
@@ -2128,6 +2135,7 @@
 .eel.transistor.fm
 .eeoyzzeg.newhollandag.com.br
 .effectivecpmgate.com
+.efficientlilac.com
 .efg.zle.com
 .efji4wl5ouowgv1r.cfd
 .efvcxevyy9lqbf.cfd
@@ -2307,6 +2315,7 @@
 .ewbxjgxq.com
 .eweconciliate.com
 .ewgmavozrcktr.online
+.ewzauamuultcb.site
 .exc.ns.nl
 .excavatenearbywand.com
 .exch.skin-shop.nl
@@ -2520,6 +2529,7 @@
 .ga.hamacagigante.es
 .ga.hangmatgigant.nl
 .ga.thehammock.ie
+.gaffersarieskillock.cfd
 .gaffprismed.com
 .gagysn.floward.com
 .gak.webtoons.com
@@ -2607,7 +2617,6 @@
 .glbgox.djoser.de
 .gleamingcow.com
 .global.cphi-china.cn
-.glsmjzxxqjryc.website
 .gmdcft.vsemayki.ru
 .gmfss.inergytek.com
 .gms.greatschools.org
@@ -3073,7 +3082,6 @@
 .gv.theindependentpharmacy.co.uk
 .gvsxuu.farmasi.sk
 .gw.regalitos.com
-.gw7jpuouik.com
 .gwbaxdwwmlmzm.site
 .gwdkavydmyuf.com
 .gwt.3dzlatnictvo.sk
@@ -3120,6 +3128,7 @@
 .hello.emergeinteractive.com
 .hello.trailblazers.com
 .hellounbox.com
+.hentaitracking.com
 .hermes.jd.com
 .hetadinh.com
 .heuida.shopafrm.com
@@ -3158,6 +3167,7 @@
 .hovnec.biovancia.com
 .hpbs.halfpriceblinds.com.au
 .hpbxrvnentfrre.com
+.hpixuuwaonifa.site
 .hprofits.com
 .hpzplstvlj.com
 .hqeiwwnkce.icu
@@ -3545,6 +3555,7 @@
 .kalwub.mizuho-re.co.jp
 .karma.mdpcdn.com
 .kas.sleepypiglet.co.uk
+.kashgawarning.cfd
 .kattz.nonothing.us
 .kbcpc.edgemesh.com
 .kbfqxb.clicknfunny.com
@@ -3576,6 +3587,7 @@
 .kindlyoutsellunderling.com
 .kit.fyft.sk
 .kitt.tucsonsentinel.com
+.kivtuctzgxnrm.online
 .kjcdqm.noce.pl
 .kjcdr.lullabellz.com
 .kjjfyt.futunatura.it
@@ -3770,6 +3782,7 @@
 .ljline.com
 .ljrgbx.charleselie94.fr
 .lk1vocxv2ctoi7w5hx7cziui.cfd
+.lkchhakmezxiz.online
 .lkgko.joinshemoves.com
 .lkj23jlkajsa.realestate.help
 .lkoutz.winparts.be
@@ -4253,6 +4266,7 @@
 .lwgqskpjqjwqi.website
 .lwnmgacf.bump-enabling-research.org
 .lxsway.modette.se
+.lxumneedyxtta.space
 .lxwffr.callitspring.com
 .lxxdiuzxfvylv.site
 .lybjfx.proffsmagasinet.se
@@ -4806,6 +4820,7 @@
 .mlweb.dmlab.hu
 .mm.melia.com
 .mm6ij.36ynxfq51xpkmc.cfd
+.mmawgksv3.com
 .mmfrn.stellarsleep.com
 .mmmtl.marshallsgarden.com
 .mms.splinternews.com
@@ -4821,7 +4836,6 @@
 .moleculeordered.com
 .mollymae.1000watts.music
 .momijoy.ru
-.monacidcurvy.com
 .monadplug.com
 .monfzx.pioro.co
 .monitoring.iraiser.eu
@@ -4881,6 +4895,7 @@
 .muiiiwbdzkyvc.online
 .mujjrh.stylenanda.com
 .mukbom.paperlanternstore.com
+.mukwyxqfcsllp.online
 .mulchimbiber.com
 .mundi.kiuvix.com
 .mundi.nibapel.com
@@ -5027,7 +5042,6 @@
 .npjgm.petersheppard.com.au
 .npnyn.lindafinegold.com
 .nqfem.babor.com
-.nqkgcjhosjdjl.space
 .nr-data.noelleeming.co.nz
 .nr.noelleeming.co.nz
 .nrjcur.pomelofashion.com
@@ -5168,7 +5182,6 @@
 .oqklt.babyquip.com
 .orange.hathaboards.co.uk
 .orchidgenius.com
-.ordainsmirky.com
 .order.compressionstockingsonline.com.au
 .order.cribofart.com
 .order.flawlessmoissanite.co.uk
@@ -5369,6 +5382,7 @@
 .play.spdfun777.com
 .player-feedback-v1.glomex.com
 .playerhappy.com
+.plsrp.com
 .plt.fairmontreed.co.uk
 .plugin.gartivo-living.de
 .plumuletines.cyou
@@ -5689,6 +5703,7 @@
 .rmspa.designcomfort.co
 .rmwjwj.virginiahayward.com
 .rmzzjmbshnjbo.space
+.rnjdvzznvwulp.space
 .rnpqa.famousdaves.com
 .rnybul.gismeteo.lt
 .rnyhid.pepperfry.com
@@ -5700,7 +5715,6 @@
 .rockspreading.com
 .rofnjd.icu
 .rongtwmtetmhh.site
-.ropkklzxoywtc.space
 .roplochscreve.click
 .rottenray.com
 .roughremove.com
@@ -5725,6 +5739,7 @@
 .rta2.inews.co.uk
 .rtb-apac-v4.rnkclkres.com
 .rtb-eu-v4.admozartexchange.com
+.rtb-uswest.wxadserve.xyz
 .rtb.voltaxam.com
 .rtb2-eu.mobidick.xyz
 .rtb2-useast.voisetech.com
@@ -5880,6 +5895,7 @@
 .sd.sayitfromafrica.com
 .sdata.oleya.ro
 .sdata.synergytherm.com
+.sdaxoohjvvvvn.space
 .sdn.plantwithpurpose.org
 .se.contact.alphabet.com
 .search.ixigua.com
@@ -8072,7 +8088,6 @@
 .tk.france-abonnements.fr
 .tk.illicado.com
 .tk.kotorpharma.com
-.tk71mu9u7.com
 .tkgaws.seokplant.com
 .tkn.kreuzwegerhof-nals.it
 .tkportal.aotter.net
@@ -8080,7 +8095,6 @@
 .tkvied.levi.com.my
 .tkzzfimgjttah.website
 .tlm.tilemerchant.ie
-.tlre4aso7.com
 .tltpyy.saatchiart.com
 .tm.bloischambord.com
 .tm.teammithai.com
@@ -8528,6 +8542,7 @@
 .ucppeo.silux.hr
 .ud.hycopointe.com
 .udbdf-v2.nimo.tv
+.udjdiplicvpjn.space
 .udvjfomfikxim.site
 .udxsuy.helline.fr
 .udzucw.haggar.com
@@ -8565,6 +8580,7 @@
 .un.ubaike.cn
 .uncysiante.com
 .undersurface08.com
+.unfacedrummage.cfd
 .unfortunatelyejectinflected.com
 .unframesiberia.com
 .ungarokitabileewill.cfd
@@ -8649,6 +8665,7 @@
 .vfde-fixed.mno.link
 .vfflllthditxz.online
 .vffpbk.toscane-boutique.fr
+.vfokhxiptwdpx.website
 .vfqqy.iliabeauty.com
 .vfvj.z4zbj6qip2jmlxqeoh67kb96m.cyou
 .vgymhixa.arconayachts.se
@@ -8796,7 +8813,6 @@
 .webtr.regisafe.de
 .webtracking.fe.union-investment.de
 .wecvhi.ekftei2weudt.info
-.wekeahzucvmgn.website
 .welcome.item24.ch
 .welcome.item24.nl
 .welcome.visitthelandmark.com
@@ -8832,6 +8848,7 @@
 .wkupvj.andbag.co.kr
 .wl.bl.frequentvalues.com.au
 .wlct-two.de
+.wlfrlhtjdibif.online
 .wlwtcr.toptoon.com
 .wmced.com
 .wmgroup.us
@@ -8924,9 +8941,9 @@
 .xyz.mijnkindplanner.nl
 .xyz.protechshop.de
 .xz.fbcdn.net
+.xzpottvpuhgom.site
 .xztqfj.dreamvs.jp
 .y-t.topya.com
-.y6ij11oqkbvh2rey3wpvwvcwczfin8rb2.cfd
 .y820.darientimes.com
 .y8hxgv9m.kobetsu.co.jp
 .yami8alea.com
@@ -8954,6 +8971,7 @@
 .ykxmsm.buckle-down.com
 .yldmgrimg.net
 .yllix.com
+.ylvtmrlt6fe7hi5nh.cfd
 .ylx-1.com
 .ymcrvf.myelisa.com
 .ymixqb.nationalgeographic.com
@@ -8969,6 +8987,7 @@
 .yourplanprovisions.com
 .yoxfjudadp.com
 .yoyi.com.cn
+.yqdrqodsptkpq.online
 .yrkuhr.mysoft.hu
 .yrnyvjyd.paradox24.com
 .yrvrso.nutribio.pt
@@ -9021,7 +9040,6 @@
 .zestycrime.com
 .zfhgp.fruits-passion.com
 .zflbj.lowacidcoffee.com
-.zgiathyzfhtyg.space
 .zgsid.spaderma.com
 .zh-tw.siemensplmevents.com
 .zhgcmhqmojdnc.site
