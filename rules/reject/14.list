@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-01T08:33:55.255Z
-# Size: 148901
+# Last Updated: 2026-12-02T14:24:52.915Z
+# Size: 149143
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:NHnCVYjzQ8JxItxxY4_ipJM9XsJeWamWzGiEzUg4svk$
+# $content-hash-v1$:ptaI3PqpW36UYzwwA67QIjNrh9I5pn4GevnaB_qgdos$
 # 
 # EOF ##################
 .006cdb072c.57b7c28578.com
@@ -81,11 +81,11 @@
 .23cox7hu4.com
 .285be011b5.413b3514f8.com
 .2922qj5tf2n.swyftx.com.au
+.2gyn2l3rnfwm8jzl8k.rest
 .2h4els889.com
 .2iiyrxk0.com
 .2xv87n.6ruoo1fjuizfz1xzpmu2m55g.cfd
 .2yh6rubr2nwkyyrx.cfd
-.30p70ar8m.de
 .324zerb3.gaststaettenunterrichtung-bw.de
 .3esm.consubebe.es
 .3f1l3f80xm.com
@@ -128,6 +128,7 @@
 .74.txkwgkz9kh2yqkk6w.cyou
 .75x.k1w3jqep8zpy1kfo.cfd
 .7eehi3vqy3.com
+.7f9w3nz42yck4p.cfd
 .7lzwgj.donaukurier.de
 .7nwt5qq78.com
 .8961.jianbihua.com
@@ -242,6 +243,7 @@
 .acds-events.adobe.io
 .aciysf.destockage-fitness.com
 .ackzany.com
+.acoasmvariermunguba.cyou
 .act-on-marketing.lifesciences.solutions
 .act.boxerproperty.com
 .act.coachmattbull.com
@@ -389,6 +391,7 @@
 .agent.ap1.datadoghq.com
 .agility.tcm.com
 .agmgvp.723hoog.com
+.agralmjko.in
 .agshqfnv.beocca.com
 .ahdpu.sugarmesmooth.com
 .ahjcxebm.primotours.dk
@@ -818,6 +821,7 @@
 .avredpzsensto.online
 .avult.jamesavery.com
 .avylshidkaggoj.com
+.awarebeam.mobi
 .awareroad.info
 .awempire.com
 .axbmfnnfoynqv.online
@@ -941,6 +945,7 @@
 .bleezyrocker.cfd
 .blinks.mindoktor.se
 .blinkstest.mindoktor.se
+.blisterpompey.com
 .blmjbp.casamundo.pl
 .blog.bignewsjournal.com
 .blog.insightledgerjournal.com
@@ -953,7 +958,6 @@
 .bluecollarmuse.com
 .bluepanda.secretaria.es
 .blurbreimbursetrombone.com
-.bm1wk259np.com
 .bmefkyuauinps.space
 .bmjoq.precisiontaxrelief.com
 .bmsinstall.redai.pl
@@ -1946,7 +1950,6 @@
 .dhpjhrud.skisport.be
 .dhrzn.risefestival.com
 .dhvtt.drmartens.com
-.dhykpwtcv.com
 .di.ifolor.net
 .diagnostics.rakam.io
 .dialogue.mazda.eu
@@ -2110,6 +2113,7 @@
 .easyjet.spiritawards-test-com.edgekey.net.easyjet.com
 .easylummos.com
 .eatinglate.com
+.eb5e68dd19.com
 .ebeed.game-patch.com
 .ebis.care-tensyoku.com
 .ebis.ihistory.site
@@ -2261,6 +2265,7 @@
 .eralway.com
 .erb.tremblant.ca
 .erchjueyaymoe.online
+.erovyrdgbckle.website
 .es.lucanet.com
 .espmp-cufr.net
 .essayspin.com
@@ -2618,6 +2623,7 @@
 .ggl.sproclub.com
 .ggl.univers-gant.com
 .ggm.astroedit.co.uk
+.ghhtmtvrmwhkj.site
 .ghl.reussircommetherapeute.com
 .ghnl.goedhoesje.nl
 .ghostwoodalbum.com
@@ -3508,6 +3514,7 @@
 .jbmnge.samsamo.net
 .jbvszzri.avxperten.dk
 .jcphi.com
+.jcyzlyknjdmuz.website
 .jdgtgb.rnz.de
 .jdlog.uu.cc
 .jdzxdlmc3.com
@@ -3527,7 +3534,6 @@
 .jg0c.sfr.fr
 .jgadv.claritymd.co
 .jghkm.clevrblends.com
-.jgwiaotrgeuoi.space
 .jhloeccwchpee.space
 .jhnwr.com
 .jiaoben.ganji.cn
@@ -3821,6 +3827,7 @@
 .live.alljobs.co.il
 .live.comunicaciones.jetstereo.com
 .livesexbar.com
+.lixsogzgsehmu.website
 .ljduh.nutriskin.co
 .ljjhdgyqjsyr.com
 .ljline.com
@@ -4547,6 +4554,7 @@
 .mazu.m.qq.com
 .mb-edge.marmerbutik.com
 .mblctr.sportfood-center.com
+.mbnogpwkpqekc.space
 .mbrigtiyslekh.space
 .mcepadnkovcy.in
 .mcgo2.com
@@ -5101,6 +5109,7 @@
 .ns1p.net
 .ns2.velpa.pl
 .nsma.babygiftbox.be
+.nswyyllpdhmda.site
 .ntdars.fotodevakman.nl
 .nuctok.topten10mall.com
 .nuquds.citizenwatch.com
@@ -5419,6 +5428,7 @@
 .pizzlessclimb.top
 .pjkfjz.juken-net.com
 .pjsao.thegivenget.com
+.pjvxjrzifzjzw.online
 .pkdimy.shoptime.com.br
 .pkxyw.nextmeds.com
 .pl.astro-akatemia.fi
@@ -5553,6 +5563,7 @@
 .pxxhbz.apamanshop.com
 .pylon.micstatic.com
 .pyonbq.rakurakumeisai.jp
+.pywwxjgxdpxef.site
 .pzajdh.guicheweb.com.br
 .q9cu7eok92.com
 .qaaohk.calpaktravel.com
@@ -5577,7 +5588,6 @@
 .qflwqw.opodo.fr
 .qgmpdq.otto.nl
 .qgumjp.pullbbang.com
-.qguzeitrchyce.space
 .qhhxkedlkccyh.website
 .qhidax.care-tensyoku.com
 .qihang168.top
@@ -5798,7 +5808,6 @@
 .rtb-uswest.wxadserve.xyz
 .rtb.voltaxam.com
 .rtb2-eu.mobidick.xyz
-.rtb2-useast.voisetech.com
 .rtbbtr.com
 .rtbserve.io
 .rtk.metodoqu4tro.com
@@ -5878,6 +5887,7 @@
 .s.wematik.de
 .s.wheels.ca
 .s.wrebit.se
+.s038i8oe9r.com
 .s0khf11i8.com
 .s1.databyte.de
 .s1.hanlinzhijia.com
@@ -6510,7 +6520,6 @@
 .showcase.inhaabit.com
 .shp.ivoryaesthetics.com
 .shrillypants.com
-.shrubbyalen.qpon
 .shticksyahuna.com
 .shtrack.kingsoft.jp
 .shuzilm.cn
@@ -6564,7 +6573,6 @@
 .sleepfrankly.com
 .slickerodwyer.com
 .sloggerdels.qpon
-.slrvvtjvdbwuf.space
 .slyimp.1thrive.com
 .sm.antonsegypttours.com
 .sm.atlasasphaltinc.com
@@ -7852,7 +7860,6 @@
 .sucmetrics.unicredit.it
 .sucmetrics.unicreditbanca.it
 .sud.holidayinsider.com
-.suetyslimed.com
 .suezandaqui.rest
 .suljrkzq.com
 .sulkycook.com
@@ -8141,6 +8148,7 @@
 .thegreatesthits.pianoo.de
 .thermometeranalogyincomprehensible.com
 .thouseinfeoff.cfd
+.thristethoxyl.cfd
 .tianji.flowgpt.com
 .tick.builtnoble.dev
 .tidafors.xyz
@@ -8645,6 +8653,7 @@
 .u1055.com
 .u46.pnc.com
 .uac.kyeongin.com
+.uadbtvwvgkudy.com
 .uarjf.rockyboots.com
 .uasmdd.icaniwill.no
 .uatrewards-my.greateasternlife.com
@@ -8681,6 +8690,7 @@
 .uiyoce.glamira.ae
 .ujq1.destinia.is
 .ujygir.effectivebasketball.com
+.ukgbrdzjacdhk.website
 .ukgfsqh.com
 .ulogjs.ksapisrv.com
 .ulspj.defendershield.com
@@ -8742,7 +8752,6 @@
 .utlymkolqtmnf.space
 .utn.goldenbunny.xyz
 .uurykr.pizzahut.com.mx
-.uuswphqtty.com
 .uuvxov.tattva.jp
 .uvcgh.xyonhealth.com
 .uvdhfszptcmvq.space
@@ -8774,7 +8783,6 @@
 .veqvek.bnnbloomberg.ca
 .veqvek.ctvnews.ca
 .veranstaltungen.ligaderroboter.de
-.verglaseyelet.cyou
 .veri.imsk.com.tr
 .verybouncy.com
 .vetoermysore.com
@@ -9025,10 +9033,12 @@
 .x6y1.com
 .xbrutm.sevenstore.com
 .xfgpxc.us-onlinestore.com
+.xfhknanqqycvda.com
 .xfrguohlskkmq.site
 .xgefcs.geechs-job.com
 .xgwhfyaavzpyp.space
 .xgwqvg.lalafel.com
+.xgzdnlircygef.website
 .xjfjsqbyajuwg.space
 .xjwgyq.fatquartershop.com
 .xlbss.babymori.com
@@ -9190,6 +9200,7 @@
 .znsvg.keepyourcadence.com
 .zohowriter.com
 .zoichm.brandos.no
+.zoisoebqapdgj.site
 .zokch.ketubah.com
 .zoologyfibre.com
 .zqbutulqplxdy.online
