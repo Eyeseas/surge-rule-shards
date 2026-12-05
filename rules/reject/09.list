@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-03T18:48:00.806Z
-# Size: 149069
+# Last Updated: 2026-12-04T23:53:08.397Z
+# Size: 149303
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:-DHyAf3QCwcilg66vO8nFmQiRdvWddxHXzgZUhIy6rM$
+# $content-hash-v1$:_bm4XDHu08wQ2sBF6kZZ3mEvQUJe4PYAy-HFcvcZUL8$
 # 
 # EOF ##################
 .000webhostapp.com
@@ -927,6 +927,7 @@
 .bears.daigostudio.com
 .beddn.gundrymd.com
 .beeishwrap.com
+.beganiwishram.com
 .beizi.biz
 .belze.chromadrum.com
 .benacusumbos.cfd
@@ -1041,7 +1042,6 @@
 .branch.clicks.anchor.fm
 .brandreachsys.com
 .brassespernine.com
-.brawlyslings.cfd
 .brc.englishdict.cc
 .brhimobility.eccocar.com
 .brice-test.nawar.io
@@ -1111,6 +1111,7 @@
 .cacafly.net
 .cacklegrievingtank.com
 .caerulus.io
+.cajolergenesis.click
 .calls.thecaseadvisors.com
 .calmstudent.com
 .camelusapophis.cyou
@@ -1235,6 +1236,7 @@
 .cfsaze.retailmenot.ca
 .cgknxinrt.com
 .ch.contact.alphabet.com
+.ch2vr9el6im32i9vzzyt.cfd
 .chairscrack.com
 .chalkoil.com
 .chaponrearing.com
@@ -2176,7 +2178,6 @@
 .ebis.radishbo-ya.co.jp
 .ebiscname.j-esthe.com
 .ebnwqpqjhwtdb.online
-.ebr6v3tdw.com
 .ebsns.dressmezee.com
 .ec-ntfy-stage-gtm.ntfy.tech
 .ec.walkme.com
@@ -2238,6 +2239,7 @@
 .elanbullose.com
 .elastic-campaign.pro
 .elatedcamera.com
+.elidesidantpercent.cyou
 .elm.325kent.com
 .eloqua-tracking.kaiserpermanente.org
 .eloqua.gdlcouncil.org
@@ -2314,6 +2316,7 @@
 .epixkf.dentrodahistoria.com.br
 .epoisepreptest.epoise.com
 .epsilon.6sense.com
+.eqnylgdftigke.website
 .eqs.intuit.com
 .erdev5.eulerian.io
 .erwknxujxxxbh.space
@@ -2419,6 +2422,7 @@
 .f8uwo9ikbk2coh.cfd
 .fabledsoul.com
 .fabulouskoala.com
+.faceupengr.click
 .facey.psjhealth.org
 .faciendorchidsrelose.cyou
 .fahmta.theaa.com
@@ -2620,7 +2624,6 @@
 .gakjbm.i2go.com.br
 .gallachwowwows.rest
 .galliedlamed.click
-.gambianungone.com
 .gamingadlt.com
 .gapmeezmpklpd.website
 .gaseityorchid.com
@@ -3275,7 +3278,6 @@
 .honorcu.fmservice.com
 .hoptopboy.com
 .hoqje.repipe.com
-.hordesfrappe.cfd
 .horse.hookrelay.dev
 .horse.kandsstudio.co.uk
 .host.officinegullo.com
@@ -3573,6 +3575,7 @@
 .iycifx.coldwatercreek.com
 .iygfahei.robinhoodestate.com
 .iygvtu.vigoshop.pl
+.iyiitjnhntnvcl.com
 .izhfs.bonowellness.com
 .izi.arana.ro
 .izi.drhollydonahue.com
@@ -3714,7 +3717,6 @@
 .kl.gentjazz.com
 .klm.toyss.cc
 .klwuhp.daehyuninside.com
-.kmetheughs.cfd
 .kmllc.melindamaria.com
 .kmqhmn.helen-marlen.com
 .kmss.kanzleimauss.de
@@ -4432,6 +4434,7 @@
 .lp.supremapoker.com.br
 .lpbhnv.telemundoarizona.com
 .lpfirw.kooding.com
+.lpglnmmckehmt.site
 .lplcf.lemonadamedia.com
 .lpwfojaerpeqe.online
 .lqdhllq.com
@@ -5218,6 +5221,7 @@
 .nn.nejbalonky.cz
 .nnvqzl.franklinsports.com
 .noa0.compteczam.fr
+.noblebench.org
 .node.azur-online.de
 .node1.lirema.com
 .noldephetae.rest
@@ -5269,11 +5273,11 @@
 .o.auspost.com.au
 .o18.link
 .o18qe39xj1xqb6.rest
-.o3i71ip374zvnbzq.cfd
 .o68u4mc85u7wribbcu9f3kwgpyj.cfd
 .obetgtqx.calumet.de
 .objevuj.amazingplaces.cz
 .obnrap.neimanmarcus.com
+.observability.x5.ru
 .ocelot.anthroquiches.fr
 .ochoe.westandwillow.com
 .ocs.ameriprise.com
@@ -5344,6 +5348,7 @@
 .online.sharjahart.org
 .onlinesellerenforcement.vorys.com
 .onnie.roolee.com
+.onsxxhccetiru.online
 .onzhe.craftsports.us
 .onzvoyak.pudser-vinduer.dk
 .ookkluwf2.stape.dev
@@ -5698,6 +5703,7 @@
 .qjg4.destinia.asia
 .qjjxjz.dcshoes.jp
 .qjkgb.nonstopdogwear.com
+.qjlwjjggqcoj.com
 .qkdzt.gimmebeauty.com
 .qkpkzb.iace.co.jp
 .qksrv.net
@@ -5731,7 +5737,6 @@
 .qyilwubonplyd.website
 .qywjep.miniinthebox.com
 .qzcxtm.mango.com
-.qzizvxzcdvxnd.website
 .qzxfnv.beams.co.jp
 .r-q-e.com
 .r.atlasearth.com
@@ -5749,6 +5754,7 @@
 .raspedsmacks.rest
 .rastrear.nadianeiva.com.br
 .raven.adeptmind.ai
+.ravpuhafowuwn.space
 .ray.solius.com
 .rbbgnn.hanshintigers.jp
 .rbthre.work
@@ -5811,7 +5817,6 @@
 .revivenorthyork1.bringbackyoursmile.com
 .revolt.ppcenergy.ro
 .revrtb.net
-.rewardskouros.com
 .rfmpav.kimonoichiba.com
 .rfmqx.tanga.com
 .rfsquk.medicaresavingslab.com
@@ -5819,6 +5824,7 @@
 .rfzmu.genseebeauty.com
 .rgfdd.victoriarosepark.com
 .rgpd.bt-energy.fr
+.rgxbnnwjgyjcj.online
 .rgzrys.hangikredi.com
 .rh.adp.ca
 .rh.rivohealth.co
@@ -5843,6 +5849,7 @@
 .rm.start.manafia.com
 .rmbhfg.honestgrapes.co.uk
 .rmmhboxcnghhr.site
+.rmoqbjqkjtnwf.website
 .rmshqa.com
 .rng.construtoralimac.com.br
 .rnpqld.instarter.co.kr
@@ -5863,6 +5870,7 @@
 .rpjwzl.jungheinrich-profishop.ch
 .rpnvib.estilos.com.pe
 .rpoqf.mark-taylor.com
+.rpqmxkobtbydz.site
 .rpyplk.com
 .rqgmu.lakepajamas.com
 .rqlimwprbnyah.website
@@ -6504,7 +6512,6 @@
 .sgtmstape.maherkhoder.com
 .sgtmus.casece.com
 .sgudvf.hana-haru.com
-.shackleunbed.cyou
 .shakil.growthguys.com
 .shamoysburlesksolacer.cyou
 .shankedsakai.com
@@ -6548,7 +6555,6 @@
 .simg.gamebookers.com
 .simplistic-recover.com
 .sio.ctox.com
-.sirkisubsidyunbulky.cyou
 .site.connect.mydrreddys.com
 .sitecat.troweprice.com
 .sitecatalysts.uccard.co.jp
@@ -6640,8 +6646,8 @@
 .sophisticatedstove.com
 .sora.house-energy.jp
 .sorbetbungler.com
+.sorbishbrazils.cfd
 .sosc.hrs.com
-.sounding72.com
 .soupy-objective.pro
 .sovino.alsace.dk
 .sovino.f-i-a-t.dk
@@ -8003,7 +8009,6 @@
 .tags.voathai.com
 .tags.vodafone.de
 .takigx.tourneau.com
-.talayotparecy.cfd
 .talcoselobossaeume.cyou
 .talkconnects.talktoangel.com
 .talog-eu.rebxgame.com
@@ -8100,7 +8105,6 @@
 .thegreatesthits.pianoo.com
 .themangotea.com
 .themoneytizer.com
-.theorem12.top
 .theretenoned.com
 .thespyfocus-ss.shopboosta.com
 .thpvrn.icu
@@ -8683,6 +8687,7 @@
 .ufkiz.jenny-bird.com
 .ufoig.pacagen.com
 .ug4x1tagz.com
+.ugdrawhpbipyl.website
 .ugkray.theloom.in
 .ugzlf.bossaudio.com
 .uhcjmheehtfow.space
@@ -8748,7 +8753,6 @@
 .uylodc.ecosa.com.au
 .uzbmgeea.sambalproeverij.nl
 .uzhrup.decoweb.com
-.uzjzdtaiijqhy.online
 .v.cameo.com
 .v.oney.es
 .v.voltmail.io
@@ -8826,6 +8830,7 @@
 .viuvwgrt.adamsvanlines.com
 .vividfrost.com
 .vividmeadow.com
+.vkdxqjzmyrxcg.online
 .vkgpor.varusteleka.fi
 .vklke.fatfender.com
 .vkscdg.solocruceros.com
@@ -8975,6 +8980,7 @@
 .whatsinforme.theaclub.de
 .whauvefilch.click
 .wheredoyoucomefrom.ovh
+.whimsicalsing.pro
 .whinemalnutrition.com
 .whorltheines.cfd
 .whuzucot.net
@@ -9056,7 +9062,6 @@
 .x.tradexprop.com
 .x.xxxbf.tv
 .x70wk5e54.com
-.x94pjnejo.com
 .xbk.189.cn
 .xbmbg.iliabeauty.com
 .xbqpvtqylfpwy.space
@@ -9093,6 +9098,7 @@
 .xucsbjivmbzlw.online
 .xue.zbyw.cn
 .xuelnliy.years.co
+.xuezuffgvsaya.space
 .xuglajov.in
 .xxjlzxrqxzebk.site
 .xxkvyzguumtzi.website
