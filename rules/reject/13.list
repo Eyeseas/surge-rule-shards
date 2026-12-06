@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-04T23:53:08.397Z
-# Size: 149303
+# Last Updated: 2026-12-05T23:13:50.394Z
+# Size: 149498
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:_bm4XDHu08wQ2sBF6kZZ3mEvQUJe4PYAy-HFcvcZUL8$
+# $content-hash-v1$:X4aSQejSICPEkl-2h1tEr-juVrw_f6wKArspcCp7uvk$
 # 
 # EOF ##################
 .0.myikas.com
@@ -74,6 +74,8 @@
 .2d22c745f0.com
 .2e78aecd05.7304a697e2.com
 .2lcdjyf37f.com
+.2nbg86d2x.com
+.2qhqbjh9nlvpy5.cfd
 .2top98spp.shop
 .334ccd0cec.7d6e366acd.com
 .360640.com
@@ -111,6 +113,7 @@
 .88vojyyx9ol.lkiww968r76wuhy1o.cyou
 .8tjomzqlw.com
 .8x5v8yg7.21rmuboq2xtyl931uv.cyou
+.91pz9so28w.com
 .91veg.com
 .96fb5jhkn3.com
 .9857064.hello.spriggy.com.au
@@ -220,6 +223,7 @@
 .ac.conel.jp
 .accdt.factory.jcrew.com
 .accenture.epoise.com
+.accompanimentcouldsurprisingly.com
 .account.rottne.com
 .acktihkhdeswy.website
 .acquisitionhonestlybough.com
@@ -1231,13 +1235,13 @@
 .cms.velpa.pl
 .cmtmwn.ditano.com
 .cmusnauluocou.online
+.cmxtbxbynqi.com
 .cn.vercount.one
 .cname.restys.jp
 .cnd.landsend.com
 .cnjjp.appbravo.com
 .cnkkfxajyvium.site
 .co.coursesforsuccess.com
-.coaidtaxiing.cyou
 .cofs.partscentre.co.uk
 .cokedpariti.com
 .collect.aerjournal.com
@@ -1530,8 +1534,8 @@
 .d2na2p72vtqyok.cloudfront.net
 .d2tvgfsghnrkwb.cloudfront.net
 .d31h09ditj91uf.cloudfront.net
-.d35fnytsc51gnr.cloudfront.net
 .d3beefy8kd1pr7.cloudfront.net
+.d3iz6lralvg77g.cloudfront.net
 .d3mskfhorhi2fb.cloudfront.net
 .d3nj94pigtgs7y.cloudfront.net
 .d4xmm7es84.com
@@ -1904,6 +1908,7 @@
 .datahub.meetingstore.co.uk
 .dating2cloud.org
 .datos.tac.trade
+.davitsasin.rest
 .dawnsunset.org
 .dba9ytko5p72r.cloudfront.net
 .dbh3.milb.com
@@ -2230,6 +2235,7 @@
 .elqtracking.privataaffarer.se
 .elqtracking.wearejust.co.uk
 .elqview.kofaxfrance.fr
+.eluantbested.com
 .email-am.jll.com.au
 .email-am.jll.com.mx
 .email-amer.stage-us.jll.com
@@ -2399,6 +2405,7 @@
 .fcdqtb.stilettoshop.se
 .fcm-collect-api.alyac.com
 .fctoeeyynhifl.space
+.fcugvxzvrbmcp.website
 .fdbfd.whiskyclubuk.com
 .fdfghgfdd.yunqishi.net
 .fdmsu.greenpan.us
@@ -2628,6 +2635,7 @@
 .gleamingtrade.com
 .gleenplants.com
 .glisteningsign.com
+.gljlekpufjpqi.site
 .gloriousbeef.com
 .gm.mmstat.com
 .gmdci.pastease.com
@@ -2709,11 +2717,13 @@
 .gourdesmian.click
 .gozncj.stealthangelsurvival.com
 .gqdui.weareplufl.com
+.gqxplplxfrhmf.online
 .gqzue.aroma360.ae
 .gracefulbucket.com
 .gratefulfinch.com
 .greedland.net
 .greencolumnhealth.com
+.greyscassenaoutsift.cyou
 .grincircus.com
 .griony.xyz
 .grmfa.slomins.com
@@ -3513,6 +3523,7 @@
 .ivdsxn.atimes.co.jp
 .ivegg.nuudcare.es
 .ivjpj5ntrxr14gj87bxtj37r2zve.cfd
+.ivkjpfhbkynsb.site
 .iwvqiwojwidnz.site
 .ixrfsm.sawiday.fr
 .ixyelhhpyapyk.online
@@ -3529,6 +3540,7 @@
 .jatleztitzulp.website
 .jayshoesshop-ss.topashopo.com
 .jaytk.ecosproutify.com
+.jbyjpnn5uww9zthql245r1julke.rest
 .jc917x3.adaptive.marketing
 .jca.claimlane.com
 .jcieycddarkfo.space
@@ -3609,6 +3621,7 @@
 .jvnlg.doamore.com
 .jvsac.georgiemane.com
 .jvwfnfgr.airtoxfaceoff.dk
+.jvzajwjobwotl.space
 .jwlvlo.icaniwill.dk
 .jwxwvjsoadjlze.com
 .jxpbry.hometogo.at
@@ -3674,7 +3687,6 @@
 .klcpof.lojasbecker.com
 .klkmiwbofjnbr.site
 .kllpelaa.net
-.klt2ojvew1.com
 .kmtkdw.anesishome.gr
 .kniewwmnozwve.website
 .knisshbszwxry.online
@@ -4923,6 +4935,7 @@
 .mgr.biltmorehotel.com
 .mgrhe.myvolleybox.com
 .mgtpbbdlhevyn.website
+.mgw5jk0m.xyz
 .mh.mandhliving.co.uk
 .mi.miliboo.be
 .mibi.api.xiaomi.com
@@ -4962,6 +4975,7 @@
 .mlctb.lmr.com
 .mln.gulvxtra.no
 .mmadsgadget.com
+.mmkemxxzlmuof.website
 .mmkkl.brokentopcandleco.com
 .mms.lehighvalleylive.com
 .mobildev.in
@@ -5205,6 +5219,7 @@
 .obtaintrout.com
 .ocean.gigatron.rs
 .ocgzc.pandahub.com
+.ocmwqltbwfdnu.space
 .ocular.chollometro.com
 .ocular.mydealz.de
 .odigq.thehempcollect.com
@@ -5493,7 +5508,6 @@
 .play.scavos.com
 .player.stats.live-video.net
 .playhubconnect.com
-.playnygxninfa.online
 .playvideodirect.com
 .plbqsafhuanug.com
 .plczro.21dressroom.com
@@ -5639,6 +5653,7 @@
 .qeynos.weshape.es
 .qgpyyoipci.com
 .qgutin.crocs.co.kr
+.qhfgcgylczzdq.website
 .qhoqenofzeckb.online
 .qhxxqt.coolstuff.se
 .qjklzm.telethon.fr
@@ -5654,6 +5669,7 @@
 .qnnfk.nakedsundays.com
 .qopcjl.detomaso-watches.com
 .qoqqgkzavy.com
+.qpolrukeqhxbb.site
 .qqhcp.trisouthconstructionllc.com
 .qqutq.fotomaster.com
 .qqwxxf.levi.co.kr
@@ -5698,7 +5714,6 @@
 .qzthc.vayasleep.com
 .r.cricbet.co
 .r.drchrislima.com.br
-.r932o.com
 .raab3frog.com
 .rabbit.radicalxchange.org
 .rafaelamessias.anunciojuridico.com.br
@@ -5736,6 +5751,7 @@
 .recruit.mbafocus.com
 .recs.shareaholic.com
 .recycleweights.com
+.redirectthisclick.com
 .redrawnpennamegruffer.cyou
 .redtrack.beautyandglamour.org
 .redtrack.das-montessori-spielzeug.de
@@ -5791,6 +5807,7 @@
 .rhmpc.drmartens.com
 .rhryzalobfgjf.website
 .rhythmeirene.com
+.rickeyswolvishcinched.cfd
 .rightfulfall.com
 .rimerytouareg.click
 .riveter29.com
@@ -5798,6 +5815,7 @@
 .rjfxxciv.com
 .rjzmq.sanctuaryaz.com
 .rkrpcguv.com
+.rlmxouhrwddub.website
 .rlog.baifentan.com
 .rmdvca.belvilla.de
 .rnmth.sofreshy.se
@@ -5868,7 +5886,6 @@
 .rubberyanticarver.cfd
 .rum.corewebvitals.io
 .rumplydiaster.rest
-.rundidangedhouss.qpon
 .rvbqze.albamoda.de
 .rvtwqp.winparts.se
 .rweesp.loberon.at
@@ -7917,6 +7934,7 @@
 .sxjfhh.naplesnews.com
 .sxjfhh.oklahoman.com
 .sxjfhh.timesrecordnews.com
+.sxjucumuasmes.space
 .sxs.7dmc.ae
 .sxzrwvidonkqe.space
 .sylthi.prijskiller.nl
@@ -8224,7 +8242,6 @@
 .tomatoqqamber.click
 .tombsspinner.com
 .tongj.xilu.com
-.tonousjigglyresmelt.cfd
 .tooledundon.com
 .topcvf.partners-finances.be
 .topdisplaynetwork.com
@@ -9067,7 +9084,6 @@
 .wkuuuj.byther.kr
 .wlkkta.lifewarehouse.net
 .wlzafh.room99.pl
-.wmpjftsjjmsps.space
 .wmtten.com
 .wmvroh.sgd.de
 .wmvtg.reasonclothing.com
@@ -9088,6 +9104,7 @@
 .wplfigefidhrmw.com
 .wponeharjwnil.site
 .wprlnpiubanlc.online
+.wqieqxqdfwjcp.space
 .wqkbncbarqqzb.space
 .wqkcsg.armandthiery.fr
 .wretchedfloor.com
@@ -9095,8 +9112,10 @@
 .wrufer.com
 .wscyrqprfpndn.site
 .wsicmo.bogsfootwear.com.au
+.wstats.cyou
 .wstwkdxi.legehimlen.dk
 .wt.distrelec.com
+.wtdjaquuyfeae.space
 .wttd.douglas.nl
 .wuncqh.cooksongold.com
 .wuos2fhox.com
@@ -9283,6 +9302,7 @@
 .zvwhrc.com
 .zvwjrwav.com
 .zxbhd.riigidusa.com
+.zxcockofrx.com
 .zxkzwcrsumucc.website
 .zxphiz.tech
 .zxrnfc.drinco.jp
