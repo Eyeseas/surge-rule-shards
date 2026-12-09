@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-08T05:40:33.823Z
-# Size: 151000
+# Last Updated: 2026-12-09T02:33:34.366Z
+# Size: 148117
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:f-MYY5ux4oiQW9RyWOJIEyGXNGx-XUSavdLSCCl108A$
+# $content-hash-v1$:x5HQk4WYUDPk52k1nJr2imOz3bIkZzy2VJdqfleeDkQ$
 # 
 # EOF ##################
 .005ad66f1d.com
@@ -247,6 +247,7 @@
 .ablink.newsletters2.motortrend.com
 .ablink.offroad-marketing.onxmaps.com
 .abncx.amv.fr
+.abrbmtyuhaies.online
 .abs.proxistore.com
 .abt.bauhaus.es
 .abt.bauhaus.info
@@ -390,6 +391,7 @@
 .agile-enterprise-365.com
 .agl010.pro
 .agoqaa.stockmann.com
+.agospopal.click
 .ahjcxebm.danski.dk
 .ahjcxebm.nortlander.dk
 .ahjcxebm.toptours.dk
@@ -923,6 +925,7 @@
 .bidster.net
 .bigconfigs.reliableequipmentparts.com
 .bigdata.ssp.samsung.com
+.bilgelaziesedam.cfd
 .biofv.popsockets.com
 .biome.chumuk.store
 .bionalmsful.cfd
@@ -1932,6 +1935,7 @@
 .ddrfn.grazly.co
 .deadcheck-wc-e770b4533cb5.s.7figuresales.com
 .dear-soil.com
+.deathyroddin.click
 .deep.mimizoo.dev
 .deeplink.oxstreet.com
 .deerbreeze.com
@@ -3291,6 +3295,7 @@
 .hotpotato.karmawellnesskitchen.com
 .hotupgrade.hpplay.cn
 .hpbapjnepnyke.online
+.hpciqaaqucojb.com
 .hplrqg.interflora.fr
 .hqegsa.villagehouse.jp
 .hqfhspz.com
@@ -3375,6 +3380,7 @@
 .iforcircles-1.online
 .ifyfqt.oukorea.com
 .ig.nadex.com
+.igcklpzai.com
 .igexlg.weltbild.de
 .igije.ascotandhart.com
 .ignfa.rowenhomes.com
@@ -3591,6 +3597,7 @@
 .itbfs.itzel.life
 .itchinglikely.com
 .itkdlu.howrse.hu
+.itkrlgpzrepia.space
 .itservices.ricoh.de
 .itsstats.wp1.site
 .itznub.gap.co.uk
@@ -3604,6 +3611,7 @@
 .iwl2d7pa4yx1.www.logology.co
 .iwlnpw.claudiepierlot.com
 .iylmhxsetacid.space
+.iyqvljdkgsbiy.website
 .iyrvomabqnqdo.online
 .izeczulkfstho.site
 .izgmr.medisave.co.uk
@@ -4036,74 +4044,6 @@
 .load.go.bothways.love
 .load.goo.themarineking.com
 .load.gtcp.catherineprice.com
-.load.gtm.abctonery.sk
-.load.gtm.afterlib.com
-.load.gtm.allinoneadmin.com
-.load.gtm.baecontt.com.br
-.load.gtm.betterstudy.ch
-.load.gtm.biobio.com.br
-.load.gtm.bricobro.com
-.load.gtm.conwaystewart.com
-.load.gtm.corusworldhealth.org
-.load.gtm.cqc.la
-.load.gtm.dekra.dk
-.load.gtm.dynamiclogistics.nl
-.load.gtm.easybanker.fr
-.load.gtm.emma-matratze.de
-.load.gtm.enotecavinum.it
-.load.gtm.eroscicli.it
-.load.gtm.evolutionx.com.br
-.load.gtm.fit-plaster.dk
-.load.gtm.forsikringstjek.nu
-.load.gtm.fragranza.sk
-.load.gtm.francescascicchitano.it
-.load.gtm.geomluigibaldi.it
-.load.gtm.giftsoflove.org
-.load.gtm.gummyhair.com.br
-.load.gtm.horrentotaal.nl
-.load.gtm.horze.com
-.load.gtm.ijaadainstitute.com
-.load.gtm.innovamentisconsulting.com
-.load.gtm.integratorecolesterolo.com
-.load.gtm.inventivegarage.com
-.load.gtm.jansenfoodservice.nl
-.load.gtm.land-of-acrylic.com
-.load.gtm.lareinecapricieuse.com
-.load.gtm.leboxi.eu
-.load.gtm.lecavist.com
-.load.gtm.libecohomestores.eu
-.load.gtm.manucafe.pl
-.load.gtm.mazda.co.nz
-.load.gtm.mediaus.it
-.load.gtm.mestredaobrasalvador.com.br
-.load.gtm.nutricionistaluanoliveira.com
-.load.gtm.oppostiboutique.com
-.load.gtm.ordenhafacil.com.br
-.load.gtm.oya-yoga.fr
-.load.gtm.paystubcreator.net
-.load.gtm.poderecasacce.it
-.load.gtm.prosci.com
-.load.gtm.rededismarlub.com.br
-.load.gtm.reino.com.br
-.load.gtm.rseitalia.it
-.load.gtm.serralheriapertodemim.com
-.load.gtm.sharknetofferta.it
-.load.gtm.snappet.be
-.load.gtm.stantonoptical.com
-.load.gtm.starkeydanmark.dk
-.load.gtm.subwaysnap.com
-.load.gtm.terapeutadacausaraiz.com.br
-.load.gtm.thedietmasters.com
-.load.gtm.thehappybed.nl
-.load.gtm.thehungerproject.se
-.load.gtm.toriartprints.com
-.load.gtm.uphillathlete.com
-.load.gtm.usmigraine.com
-.load.gtm.virksom.dk
-.load.gtm.visia.media
-.load.gtm.workerbase.com
-.load.gtm.workpower.fi
-.load.gtm.yachtic.com
 .load.gtmstape.edurocket.it
 .load.gts.qodo.ai
 .load.has-ticket.fiberfib.com
@@ -4184,39 +4124,6 @@
 .load.servidor.rpsadv.com
 .load.sgtm-staging.1800gotjunk.com
 .load.sgtm-staging.shackshine.com
-.load.sgtm.absulo.ro
-.load.sgtm.app.amplify.security
-.load.sgtm.brugteski.dk
-.load.sgtm.cornholelx.com
-.load.sgtm.cotonella.com
-.load.sgtm.cs.deals
-.load.sgtm.ecotonelamisport.ca
-.load.sgtm.faithdriveninvestor.org
-.load.sgtm.getvyana.com
-.load.sgtm.halaaz.com
-.load.sgtm.invinciblerubber.com
-.load.sgtm.ionhospitality.com
-.load.sgtm.kroess-trocknung.at
-.load.sgtm.lagerhaus.se
-.load.sgtm.lexifashion.co.uk
-.load.sgtm.lumyraglass.com
-.load.sgtm.lymphsystemsupport.com
-.load.sgtm.mojeinvestice.cz
-.load.sgtm.mojepenze.cz
-.load.sgtm.ncwarn.org
-.load.sgtm.onskeborn.dk
-.load.sgtm.oreadev.cz
-.load.sgtm.primeseniorbenefit.com
-.load.sgtm.racesquare.nl
-.load.sgtm.resilientservices.com.au
-.load.sgtm.smaafilm.dk
-.load.sgtm.sparevinduer.no
-.load.sgtm.stg-taclinic.com
-.load.sgtm.strikkia.no
-.load.sgtm.tripster.com
-.load.sgtm.vocalminority.com.au
-.load.sgtm.xoot.uk
-.load.sgtm.ydigitalagency.co.za
 .load.sgtmeu.mycnhstore.com
 .load.sgtmus.mycnhstore.com
 .load.shop.cherminevidori.com
@@ -4225,102 +4132,8 @@
 .load.srv.capitandelmarketing.com
 .load.srv.natuggi.com.br
 .load.srv.rodrigocanseco.com
-.load.ss.asento.dk
-.load.ss.bimago.nl
-.load.ss.buildwithemil.com
-.load.ss.businessdanmark.dk
-.load.ss.buyanyinsurance.ae
-.load.ss.ciamaritima.com.br
-.load.ss.creativetm.co
-.load.ss.ecocomfort.pl
-.load.ss.efterskolenforscenekunst.dk
-.load.ss.emeso.xyz
-.load.ss.eurobrasvinhos.com.br
-.load.ss.farumbytorv.dk
-.load.ss.friendsandbrands.pl
-.load.ss.gmpkursus.dk
-.load.ss.godservice.se
-.load.ss.hotelcontractbeds.co.uk
-.load.ss.japonika.it
-.load.ss.kfz-flow.de
-.load.ss.kvantum.com
-.load.ss.lightuptrails.com
-.load.ss.madpack.works
-.load.ss.magickcreations.com
-.load.ss.manzilebd.com
-.load.ss.mckautospareparts.co.za
-.load.ss.mediacharge.com
-.load.ss.nordicfashionoutlet.dk
-.load.ss.nurulseo.com
-.load.ss.oakmax.co.uk
-.load.ss.paperdigits.nl
-.load.ss.peptologique.com
-.load.ss.pictureperfectprojects321.com
-.load.ss.saltycaptain.com.au
-.load.ss.struergrandhotel.dk
-.load.ss.track.fly-go.ro
-.load.ss.traductionscertifiees.be
-.load.ss.tuhuella.shop
-.load.ss.uniquetravel.dk
-.load.ss.urbanriseparadiseonearth.in
-.load.ss.wilsonspetfood.co.uk
 .load.sseu.fiido.com
-.load.ssgtm.tvlicenceportal.co.uk
-.load.sst.561poolfence.com
-.load.sst.askjuno.co
-.load.sst.businessandchat.com
-.load.sst.bybeephotos.com
-.load.sst.caloncymrufostering.co.uk
-.load.sst.cloudkitchennetwork.com
-.load.sst.datasciencepartners.nl
-.load.sst.dse-displays.de
-.load.sst.emas.nu
-.load.sst.empowermedclinic.com
-.load.sst.eo.nl
-.load.sst.glaserei-glaschulz.de
-.load.sst.goood-petfood.hu
-.load.sst.hackvaxter-shop.se
-.load.sst.heilnatura.de
-.load.sst.hypotheek.nl
-.load.sst.issi.sk
-.load.sst.korbanikhlas.com
-.load.sst.kraftivoo.de
-.load.sst.kramersprotein.dk
-.load.sst.lazskincare.com
-.load.sst.lepotamotpeche.fr
-.load.sst.mynametags.mt
-.load.sst.nationaledinercadeaukaart.nl
-.load.sst.nattelyst.se
-.load.sst.newroaddental.co.uk
-.load.sst.nollait.com
-.load.sst.nordklart.no
-.load.sst.productronica-india.com
-.load.sst.qopla.se
-.load.sst.settlepal.com
-.load.sst.srsecurevision.xyz
-.load.sst.store.exaktus.pt
-.load.sst.sugardetoxchallenge.com
-.load.sst.terredeshommes.nl
-.load.sst.tettoplus.it
-.load.sst.theidudes.com
-.load.sst.vicuras.dk
-.load.sst.whyzzle.be
 .load.sstag.gomlaza.com
-.load.stape.amarraesai.com.br
-.load.stape.concursadanasaude.com.br
-.load.stape.driellecastelani.com.br
-.load.stape.funneling.com.br
-.load.stape.galeriadobikini.com.br
-.load.stape.globaltechbrasil.com
-.load.stape.jornadari.com.br
-.load.stape.lapurapet.com.br
-.load.stape.lionchat.com.br
-.load.stape.meilleurgout.com
-.load.stape.moonmedia.it
-.load.stape.professorgeankonrath.com.br
-.load.stape.seb.mindshape-web.de
-.load.stape.sinopsyseditora.com.br
-.load.stape.susanafujita.com.br
 .load.stgm.corversbiofuels.com
 .load.stream.wagglemail.com
 .load.stsv.steiner-vision.it
@@ -5002,6 +4815,7 @@
 .moon.lunasandals.com
 .moorshoes.com
 .more.boxxi.cz
+.morroslegato.click
 .morsn.repwearfitness.com
 .mpejus.suvie.com
 .mppap.levelninesports.com
@@ -5154,6 +4968,7 @@
 .noticefile.samsungcloudsolution.com
 .novak.warwoodtool.com
 .novostimira.biz
+.novotmjojxflg.site
 .npzbf.spongelle.com
 .nqacsh.aarhus24.dk
 .nqacsh.odense24.dk
@@ -5462,6 +5277,7 @@
 .philips.sedgwick.com
 .phjik.clintonhilltownhouse.com
 .phlebotomyexam.quantresear.ch
+.phlmloxf.com
 .phylumslypes.top
 .picketsbaklawa.com
 .pikvm.zoelev.com
@@ -5605,6 +5421,7 @@
 .pubnative.info
 .pubpowerplatform.io
 .pufww6ky2hn1lgzizrrerhzzyrpp56m2.rest
+.pulledaliipoeniobate.cyou
 .pulse.dyslexic.com
 .pulse.ecmapps.com
 .pulse.jansbabybox.nl
@@ -5655,6 +5472,7 @@
 .qhfvv.lomi.com
 .qibvmomiz.in
 .qiey8zrxz.com
+.qjlgiblmtxaih.space
 .qjvfnijsfmtnc.website
 .qjxkce.patriziapepe.com
 .qkdrsi4et.com
@@ -5825,6 +5643,7 @@
 .rkoqurba.in
 .rkrhfl.icu
 .rkrmd.youknowwhos.co.uk
+.rksasywzypchx.online
 .rkvvrdxxirtin.space
 .rmkdxl.monda-magazin.de
 .rnybul.gismeteo.kz
@@ -6723,6 +6542,7 @@
 .songsterritory.com
 .sooeyvilely.cyou
 .soresidewalk.com
+.souldiefora.com
 .soundcast.me
 .source-ed91a21bf0.dastelefonbuch.de
 .sourceoak.com
@@ -8030,6 +7850,7 @@
 .subornscurlew.cfd
 .subseaagent.com
 .sucmetrics.unicredit.de
+.sugqigcksojcf.website
 .suite.odensesymfoni.dk
 .sukhdufrseysa.space
 .sun.kineon.io
@@ -8053,6 +7874,7 @@
 .svr.scconecta.com.br
 .svrrg.regencyfragrances.com
 .svsgar.pinkpanda.sk
+.svxalnpilhmnl.online
 .sw88.disney.de
 .sw88.disneyme.com
 .sw88.disneystore.co.uk
@@ -8293,7 +8115,6 @@
 .thebestpaints.com
 .thebigvan.com
 .theglossonline.com
-.thegreatesthits.headphonecheck.com
 .thgh902ny.com
 .thhdtwyb.tghh.net
 .thhke.mypowerlife.com
@@ -8360,6 +8181,7 @@
 .tmsc.venntechnology.com
 .tmsgi.lv.com
 .tmstag.casaaolado.imb.br
+.tndxvlttmmexs.space
 .tneve.newsilver.com
 .tnjgn.fluevog.com
 .tnnrri.milujeme-slevy.cz
@@ -8837,6 +8659,7 @@
 .ucjmncxp.everlend.fr
 .ucmahi.lectiva.com
 .ucounter.ucoz.net
+.ucxljxreognge.online
 .ud.permalert.com
 .ud.royalpinesranches.com
 .ud.zurigardens.com
@@ -9184,6 +9007,7 @@
 .wrdo8dl9bb.com
 .wreport.meituan.net
 .writerhubs.com
+.wrk5loj1z5eoxk7bbc7i.rest
 .wrsgmzehddwhg.space
 .wrsjem.realestatediscount.it
 .wrsy5mdrj1.com
