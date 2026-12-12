@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-11T08:30:52.203Z
-# Size: 148503
+# Last Updated: 2026-12-12T08:44:17.585Z
+# Size: 148590
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:Kr350a4l_Mh4XtmntB6g7-f821BnNQw8yTonAIPehp4$
+# $content-hash-v1$:Ri3Q4t6Od9lzE4A-L11UjMf1OsDqxeE0WjVPPkiF6bQ$
 # 
 # EOF ##################
 .000webhostapp.com
@@ -81,6 +81,7 @@
 .402.100autolive.nl
 .40nao7anx6.com
 .40vhwswtr6.com
+.42h53btwzc28j4941vjz4622.rest
 .42vaywaovr.com
 .43t53c9e.de
 .44ipavmq2n.com
@@ -133,7 +134,6 @@
 .9nvj3swk9l.com
 .9pbeoey9j.com
 .9versemedia.com
-.9xhbw9ypbcn7biz.cfd
 .a-mx.com
 .a.18ramp.com
 .a.aer.com
@@ -202,6 +202,7 @@
 .ab.perfumesclub.com
 .abadit5rckb.com
 .abaftwetly.com
+.abbotmilan.rest
 .abbott.vo.llnwd.net
 .abc.abfashionbrand.com
 .abc.asthazone.com
@@ -304,6 +305,7 @@
 .adobetarget.yellohvillage.com
 .adoffice.11st.co.kr
 .adorablebonnet.biz
+.adorarama.com
 .adotube.com
 .adpresenter.de
 .adquery.io
@@ -348,6 +350,7 @@
 .aerc.fyxer.com
 .aerezb.nepamall.com
 .aeuati.wedio.com
+.afddnrtqjixxq.space
 .affa8.hikkoshi-master.com
 .affbot3.com
 .affi.veronikahronkova.cz
@@ -935,7 +938,6 @@
 .bat.heelix.be
 .bathosbirthexplete.cfd
 .bauval.org
-.baxtonepingo.cfd
 .bb.onjoyri.de
 .bb2r.com
 .bbagnw.sedaily.com
@@ -1232,6 +1234,7 @@
 .cats.d20.rs
 .cattailpectinselected.com
 .cbdvspxpjxzag.space
+.cbepnueedqkik.website
 .cbjg.cqnews.net
 .cblqq.pearlpop.com
 .cbofbf.e-bordados.net
@@ -1280,6 +1283,7 @@
 .cheeseoverlordsaline.com
 .cheqzone.com
 .chessbranch.com
+.chilleddisplat.rest
 .choose.adelaide.edu.au
 .chowseslast.cyou
 .chrczt.vite-envogue.de
@@ -1291,7 +1295,6 @@
 .ciupqkbtklvb.com
 .cjudex.fittinglab.co.kr
 .ck.am-qualitatsmatratzen.nl
-.ckbwbclddktqr.space
 .ckg.vipyl.com
 .ckk.serotalin.de
 .ckm.iqiyi.com
@@ -1368,6 +1371,7 @@
 .coghgwfjheczk.space
 .cognatiavernal.click
 .cognitivlabs.com
+.cohunefocused.cfd
 .coinadster.com
 .collect.agambooks.com
 .collect.air1.com
@@ -1463,6 +1467,7 @@
 .counter2.blog.livedoor.com
 .counters.freewebs.com
 .countlessdispleased.com
+.covgvlcszbhnv.online
 .cowbelltime.com
 .coyizl.embracon.com.br
 .coyote.txet.ch
@@ -2119,13 +2124,11 @@
 .driver.jugnoo.in
 .droidwiz.com
 .droolyanosia.cyou
-.drtjzmceapgik.space
 .drupalmetrics.ppg.apple.com
 .drvczg.levtech.jp
 .ds.audicentertatuape.com.br
 .ds.ruanwengfa.com
 .dsa.jugendherbergen.com
-.dsaywi.com
 .dsbahmgppc0j4.cloudfront.net
 .dsdordering.kdrp.com
 .dsfkix.click
@@ -2184,7 +2187,6 @@
 .dwga.uprootclean.com
 .dynamic.ziftsolutions.com
 .dynmws.deboerlederwarenenbijoux.nl
-.dypeizqkapgoz.site
 .dyrgnsavwbitk.website
 .dzhhc.brandalley.co.uk
 .dzvhig.novaflor.com.br
@@ -2268,6 +2270,7 @@
 .ef.fanatical.com
 .effervescentcoral.com
 .efficiency.visma.com
+.efficientsugar.com
 .efwhcj.emp-shop.se
 .egfopffnqvsxs.website
 .egg.afisha.ru
@@ -2342,6 +2345,7 @@
 .emotional-orange.com
 .emscfpvfgrqco.space
 .emuobhye.luksusbaby.no
+.emwm88c5uoimi4j6mmbw3k8.rest
 .en2025.timetoshave.se
 .enablement.vmware.com
 .energyfools.com
@@ -2572,13 +2576,13 @@
 .fluentmobile.com
 .flutteringfireman.com
 .flznib.weblio.jp
+.fmnkbpvchjamr.online
 .fmoze.com
 .focalvocabulary.com
 .fond-obligation.pro
 .food9wave.com
 .foolerystrop.com
 .foramrussian.cyou
-.foremost57.top
 .forex.americanexpress.com
 .forms.direxionshares.com
 .forms.gpuslash.com
@@ -2587,7 +2591,6 @@
 .forumz.info
 .fourlytics.foureyes.financial
 .fox.visionaudiovisual.com
-.foyerspolaxis.rest
 .foysal.desishad.com
 .fp-upload.dun.163.com
 .fp.funneltrack.io
@@ -2614,7 +2617,6 @@
 .fpt.inxinternational.com
 .fptls4.com
 .fqfxth.ofertasindia.com
-.fqqwubotkwynt.site
 .fqypsr.studiotzuliani.gr
 .fqyvv.bloomingdales.com
 .fragrance.poshfragrance.shop
@@ -2787,6 +2789,7 @@
 .gmrliq.ilcaffeitaliano.com
 .gmuccv.ashesmemorialjewellery.com
 .gmxes.com
+.gnwevnvnczmzm.online
 .go-usertrack-importer.pub.rtl-api.com
 .go.accredible.com
 .go.amerks.com
@@ -3229,6 +3232,7 @@
 .gtmsst.bitywrehla.com
 .gtmv4.drmarcelolins.com.br
 .gtserver.skweres.net
+.gtwqcejaekvjh.online
 .guanjia.baidu.com
 .guardedschool.com
 .guate.tiendaalasexpress.com
@@ -3275,6 +3279,7 @@
 .harborcaption.com
 .harlmanjacktrove.cfd
 .harshplant.com
+.hartswretch.com
 .has-breitner.ahk.nl
 .has-ticket.awakenings.com
 .has-ticket.northside.dk
@@ -3721,13 +3726,13 @@
 .joinmy.site
 .jonasfrozepyjamas.com
 .jossh.apotekar24.com
-.jotanngycjvxw.online
 .journey.junglegym.lv
 .journey.junglegym.se
 .joyfullybarn.com
 .jp3a3a6nzf.com
 .jrjel.whitemountainpuzzles.com
 .jrrmojsntectt.site
+.js.px-cloud.net
 .jscode.jbzj.com
 .jsdelvr.com
 .jssdk.bokibugilubivo.com
@@ -3764,7 +3769,6 @@
 .kamsscbe.stape.dev
 .kapetracking.com
 .kaqohxojp.in
-.kaurqcckxtmxz.online
 .kavblcvs.com
 .kawgsmxzbdrzs.site
 .kazrlfgd.chopar.eu
@@ -3778,6 +3782,7 @@
 .kdpxgr.travellink.no
 .keafyy.onlinecomponents.com
 .kenaimerls.com
+.kentiagambrel.com
 .keodinh.net
 .kernesowan.com
 .kerowerste.com
@@ -3793,6 +3798,7 @@
 .kidsdeservethebest.childrenswi.org
 .kigio.cambridgesatchel.com
 .kiluckdombeya.click
+.kindjalfuses.com
 .kindlereunion.com
 .kingered-banctours.com
 .kingsandqueens.splowser.com
@@ -3802,6 +3808,7 @@
 .kiwi.emilkowal.ski
 .kiwi.mcan.sh
 .kjrccdeviugbo.space
+.kjxvdjzregfik.online
 .kk.pamo-design.de
 .kkanalytics.crystalyx.de
 .kkanalytics.desintec.de
@@ -4247,7 +4254,6 @@
 .loadwave.io
 .loajawun.com
 .lobe.scv.public.sse-prod-eks-euw1.futureplc.engineering
-.lochekurusalcyone.cfd
 .locomotiva.drcristianojuliani.com.br
 .lofi.discoverwildwood.com
 .lofi.greencompassglobal.com
@@ -4917,7 +4923,6 @@
 .mixpanel-proxy.coingecko.com
 .mixpo.com
 .mjqkrn.nativeorigins.com
-.mjwlfprfdybal.online
 .mkg.info.ionanalytics.com
 .mkkfp.vematreeservice.com
 .mklik.gazeta.pl
@@ -5132,6 +5137,7 @@
 .nsagz.iliabeauty.com
 .nsnvutvongntq.site
 .nsnxw.thepaintshed.com
+.nsouciwheres.org
 .nsx.np.dl.playstation.net
 .nszmsmmzibuwe.space
 .ntjhm.1800baskets.com
@@ -5281,6 +5287,7 @@
 .oukub.tiereleven.com
 .our.designflooring.com
 .out.information.maileva.com
+.overletfillies.com
 .owipkz.lotuff.co.kr
 .owl.gregwolanski.com
 .oxbbzxqfnv.com
@@ -5497,6 +5504,7 @@
 .preroll.hostave3.net
 .pretrackings.com
 .previousplayground.com
+.prieflatmanpurlin.cfd
 .print.aus-printzip.de
 .printondemandmerchandise.com
 .priority.careskillstraining.org
@@ -5520,6 +5528,7 @@
 .pro.wildpacificwhalewatch.com
 .problemsmaillibel.com
 .processor.asccommunications.com
+.proctorswipe.click
 .prod-ue1-metrics.hingeprod.net
 .prod.adjoe.zone
 .prod.event.mwm-asset-manager.mwmwebapis.com
@@ -6491,7 +6500,6 @@
 .skdisplay.jd.com
 .skilledview.com
 .skinchginkclings.cyou
-.skulledeggroll.com
 .skye6oner.com
 .slblevws.victabi.com
 .sldwjf.lashfood.com
@@ -8645,7 +8653,6 @@
 .uniqueness.greenmangaming.com
 .universal.okane-reco-plus.com
 .unqhsd.onkyodirect.jp
-.unrotedsatan.cfd
 .uns.comunicaciones.santander.com.ar
 .unsneckcornin.com
 .unwieldyhealth.com
@@ -8696,7 +8703,6 @@
 .vafsxc.radioparts.com.au
 .vafvafnotif.com
 .valid-bottom.com
-.valueendogen.com
 .vandalcuculla.click
 .vane3alga.com
 .vanhantle.rest
@@ -8954,7 +8960,6 @@
 .workforce-optimization.insperity.com
 .workshop.stronde.com
 .world.titanfx.com
-.woteaszymanst.website
 .wpjzg.boynemountain.com
 .wpnjs.com
 .wpushorg.com
@@ -8964,6 +8969,7 @@
 .wrawllithossmarten.cyou
 .wrc.shinhancard.com
 .wren.camdenmecc.org.uk
+.wringlesaviour.click
 .wrongpotato.com
 .wsakskmiyxegs.space
 .wst.brunabiscalchini.com.br
@@ -9005,6 +9011,7 @@
 .xbk.189.cn
 .xbmbg.iliabeauty.com
 .xbqpvtqylfpwy.space
+.xceceoaqrmrjp.site
 .xcisisoq.in
 .xcultur.com
 .xdcpfs.shopdoen.com
@@ -9043,7 +9050,6 @@
 .xxjlzxrqxzebk.site
 .xxkvyzguumtzi.website
 .xxwomsqspswql.website
-.xxwzjxspkozgy.website
 .xxxvjmp.com
 .xymddt.clubeextra.com.br
 .xzfizn.massmedian.co.jp
@@ -9138,7 +9144,6 @@
 .zicel.trimrx.com
 .zicgoi.emmiegray.de
 .ziemkc.distortedpeople.com
-.zippkkqlxvxws.site
 .zjcsc.bocabella.com
 .zkklm.zagg.com
 .zkntjk.hikaku-cardloan.news.mynavi.jp

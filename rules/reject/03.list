@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-11T08:30:52.203Z
-# Size: 148503
+# Last Updated: 2026-12-12T08:44:17.585Z
+# Size: 148590
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:Kr350a4l_Mh4XtmntB6g7-f821BnNQw8yTonAIPehp4$
+# $content-hash-v1$:Ri3Q4t6Od9lzE4A-L11UjMf1OsDqxeE0WjVPPkiF6bQ$
 # 
 # EOF ##################
 .01counter.com
@@ -91,7 +91,6 @@
 .47f9jdixm7.com
 .4co7mbsb.de
 .4cxup4kp3c.com
-.4djkbk96r4.com
 .4l5bbkug99.com
 .4wbvq8yl2.com
 .4y13js.work
@@ -114,6 +113,7 @@
 .6b9wbbjf5s.com
 .6c3128gnpnxj92.cfd
 .6iejd9pk0.com
+.6n2443d64.com
 .6nwp0r33a71m.app.dev.cardahealth.com
 .6qcvth5fb.com
 .6tdz25urqj.com
@@ -130,7 +130,6 @@
 .8fdmj67f5e.com
 .8jkx.com
 .8kj1ldt1.de
-.8prvx1lf9br7rzo1opx7c.cfd
 .8qzahdcijb.bettervits.co.uk
 .908df012d9bb72e6d26b41054588d758.com
 .98m6lo9wovj2km.cfd
@@ -168,6 +167,7 @@
 .a.thelocal.com
 .a.uwhealth.org
 .a.vogtgmbh.com
+.a.wzu.com
 .a1.289.com
 .a1.bajiu.cn
 .a1.lshou.com
@@ -391,6 +391,7 @@
 .agkiswnwkklqt.space
 .ahjcxebm.slopetrotter.dk
 .ahjcxebm.usatours.se
+.ai-sentiment.foundryco.app
 .ailla.abphotos.link
 .aiq-in.skechers.de
 .airclairu-ss.olladeals.com
@@ -420,7 +421,6 @@
 .alertsatwork.americanexpress.com
 .alfeza.vueling.com
 .alga9frog.com
-.algineshutoku.com
 .alhpdp.petsupplies4less.com
 .alive-airport.com
 .aliverock.pro
@@ -921,6 +921,7 @@
 .bfntkv.icon.co.cr
 .bfrcs.avidgear.com
 .bfrkkmogbrfua.site
+.bfxcvvwpaaigo.site
 .bgupcq.westfalia.de
 .bhs.buymyweedusa.com
 .bhs.cigarsdaily.com
@@ -955,7 +956,6 @@
 .blackgalaxyflame.online
 .blackjack.abzorbagames.com
 .bldr.mkt.samsung.com
-.blinkjork.com
 .blinks.outcomes4me.com
 .blog-analytics.hskl.me
 .blog.nationreportjournal.com
@@ -1071,6 +1071,7 @@
 .cafe.undesk.com.br
 .caflqgwseqq.com
 .cage6west.com
+.cagnfalse.cfd
 .cahjg.orbislifestyle.com
 .cakmzz.schwab.de
 .camiontorques.click
@@ -1228,7 +1229,6 @@
 .click.bigclicktrakk.com
 .click.community.carousell.com
 .click.easycosmetic.at
-.click.expclknb.com
 .click.mail.carousell.com
 .click.totallymoney.com
 .click.zoominformation.com
@@ -1296,6 +1296,7 @@
 .collector.statowl.com
 .collector.taoxh.life
 .collectorj.tvsquared.com
+.colossalselfish.com
 .com.102.122.207.net
 .combrand.v1.edgekey.net.easyjet.com
 .comfortclick.co.uk
@@ -1303,7 +1304,6 @@
 .communications.dg.idera.com
 .community.onofficeom.com
 .compare3par.com
-.comradegoodsfloor.com
 .comscore.com
 .confiant-integrations.global.ssl.fastly.net
 .confirm.aon.com
@@ -2093,7 +2093,6 @@
 .dressingcomplete.com
 .driver.dctaxi.com
 .druzja.canmart.co.kr
-.dryzwmskikisl.site
 .ds.espacosombra.com.br
 .ds.webprojectslab.com
 .dscex7u1h4a9a.cloudfront.net
@@ -2419,6 +2418,7 @@
 .ez2q38b1ik.com
 .ezoeyd.planetahuerto.pt
 .f.a23.in
+.f.kv4tzec84ouiv6.cfd
 .f1.estilomma.com
 .f1.np6.com
 .f164.sheltonherald.com
@@ -2433,6 +2433,7 @@
 .falcon.designed.org
 .falkag.net
 .fallaciousfifth.com
+.fancyaster.mobi
 .fantbtlsconces.cyou
 .fanyi100.com.cn
 .farshake.com
@@ -2464,7 +2465,6 @@
 .feriehangups.com
 .festiveglove.pro
 .ffuodj.lanebryant.com
-.fgcxmwiaayzmg.space
 .fgqxcz.thehipstore.co.uk
 .fgtzs.bugmd.com
 .fhkdfjqxhuzzd.space
@@ -2598,6 +2598,7 @@
 .funnyvot.com
 .fuooms.aetrex.com
 .furudloof.com
+.fusilmbori.click
 .fusion.relationshipone.com
 .future.uwindsor.ca
 .futureofcoffee.com
@@ -2691,6 +2692,7 @@
 .giddycoat.com
 .gimuci.psychobunny.jp
 .gin.glamgalore.in
+.ginkeats.cyou
 .gistbecause.com
 .gjryxedtnvuwg.online
 .gjyojboubvhbq.online
@@ -3741,6 +3743,7 @@
 .knrxjoeebixtv.website
 .knsubtui.com
 .ko-kr.siemensplmevents.com
+.kodgqenpzvjsy.space
 .koenig.gusskoenig.de
 .koi.lkae.dev
 .koifrz.tvc-mall.com
@@ -3772,7 +3775,6 @@
 .kv7pz.scandidact.dk
 .kvdxvqw.xyz
 .kvfskyv6h7.com
-.kvskvclkziqne.online
 .kwdefstvcoxrs.space
 .kwdukp.kelebek.com.tr
 .kwkhit.stuttgarter-jobanzeiger.de
@@ -4502,6 +4504,7 @@
 .mczqzk.yves-rocher.hu
 .md.makemake.dk
 .mdavok.lunender.com
+.mdqvsldvuganw.website
 .mds.ricoh.co.za
 .mdt.elevelife.com.br
 .mdt.globalprojetores.com.br
@@ -5149,6 +5152,7 @@
 .okr.sbdv.ru
 .ol-collector.quillbot.com
 .olcwzr.resocia.jp
+.oldnessplimmed.com
 .olm.sharktransfers.com.au
 .olodlstape.collegevidya.com
 .oltopratqptgq.website
@@ -5217,7 +5221,6 @@
 .order.golfbays.co.uk
 .order.homezone.de
 .order.outdoortid.dk
-.ordfkfcnrrlzr.online
 .ordinalzero.com
 .orientedargument.com
 .origin.rottne.com
@@ -5371,6 +5374,7 @@
 .piatan.piatannatural.com.br
 .pig.curtisherbert.com
 .pimoverfee.com
+.pingiris.com
 .pingma.qq.com
 .pingprove.com
 .pipav.shoplivandco.com
@@ -5415,7 +5419,6 @@
 .play.underdogfantasy.com
 .player-metrics.instaread.co
 .playstats.v.duowan.com
-.pleasantocean.com
 .pleasantpony.com
 .plnmf.lovebyemi.com
 .pls.velvetshark.com
@@ -5678,6 +5681,7 @@
 .relay.meevo.com
 .reliverpurloin.com
 .remainder22.com
+.remrevote.com
 .repdata.clarionledger.com
 .repdata.thv11.com
 .reporting.cdndex.io
@@ -5826,6 +5830,7 @@
 .rwt.citytree.nl
 .rxnvg.com
 .ryaxmvvpzxvyn.site
+.rydhrofswdykg.online
 .rydmw.heydude.com.au
 .ryivqamowwxxlk.com
 .rypebb.icu
@@ -6643,6 +6648,7 @@
 .sourshaped.com
 .sovino.ambra.dk
 .sovino.restaurantsugo.dk
+.sowedberried.com
 .soxofo.concursosnobrasil.com.br
 .sp.brandagency.ai
 .sp.clarionledger.com
@@ -8081,6 +8087,7 @@
 .tags.voasomali.com
 .taj1.ebis.ne.jp
 .takeoverrings.com
+.takersceraspeteman.cyou
 .tanzid.thetrugro.com
 .tapdaq-adverts.global.ssl.fastly.net
 .tapi.apkpure.net
@@ -8187,6 +8194,7 @@
 .thanks.is
 .thenetwork18.com
 .thequickbooksteam.intuit.ca
+.thinksstigmes.rest
 .thlbs.littleway.com
 .thm.montara.it
 .thofthirstie.cfd
@@ -8836,6 +8844,7 @@
 .uwoaptee.com
 .uxdse.sugarshape.de
 .uynviwrmfh.com
+.uyrcbgmxblxqt.website
 .uzghm.hufworldwide.com
 .uzpkre.connor.com.au
 .uzptr.chubbiesshorts.com
@@ -8971,7 +8980,6 @@
 .vvwlk.littleunicorn.com
 .vwjaeh.jamar.com
 .vwnbsfiwmajmv.website
-.vxwmwouqvuabr.site
 .vyahvbtrxjuml.site
 .vyrfjbhosbipb.space
 .w.pellepolitibil.no
@@ -9013,6 +9021,7 @@
 .we.care.oswegohealth.org
 .wealthn.com
 .wear.wingsfit.sa
+.wearystay.pro
 .weatherbytes.net
 .web.agrocomercio.uy
 .web.ajostg.cfs.com.au
