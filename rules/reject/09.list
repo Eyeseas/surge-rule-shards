@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-13T06:50:18.314Z
-# Size: 148600
+# Last Updated: 2026-12-14T07:01:32.081Z
+# Size: 148682
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:YGtRfSOZG5_WB2irnX9OtmiICdLldK6gtgNM18JTTrg$
+# $content-hash-v1$:x_-wl7vtBLoxtwFps4sS0gpdpZnyFfrMJwwl499wgDs$
 # 
 # EOF ##################
 .000webhostapp.com
@@ -97,6 +97,7 @@
 .56txs4.com
 .573df7c52b.com
 .5a2f4c6cfb.53c85c64d7.com
+.5bess6df0.com
 .5fth4fidc4.com
 .5gvci.com
 .5hffr1p22j.com
@@ -455,8 +456,6 @@
 .amacos.click
 .amantechewie.com
 .ametrics.finn.no
-.amirprinkskineses.cyou
-.amlindred.com
 .amo.myoyster.mx
 .amplitude.bandlab.com
 .ampscamp.net
@@ -922,7 +921,6 @@
 .b2b-ec.metropolitan-touring.com
 .b56iy3m1jg.com
 .b69bmb4lbkcmgn5wtjl.rest
-.b7c0ba3a64.com
 .babbitafd.com
 .babsst.buildabear.at
 .backend-pixel.zotek.io
@@ -976,6 +974,7 @@
 .bewnfl.houseoftents.co.uk
 .bf002bbbbb.com
 .bfaipyzr.osnordic.dk
+.bfhzgexcyhyvi.site
 .bfycxv.atlasformen.nl
 .bfzte.hdtech.com
 .bgg.baidu.com
@@ -2013,6 +2012,7 @@
 .deadcheck-wc-e124341bda7e.s.7figuresales.com
 .debha.nextmeds.com
 .debug-inform.liilix.com
+.decarchobiism.cfd
 .decimalmasculineawe.com
 .deedwaifpleas.org
 .deeplink-app.olympia.nl
@@ -2100,6 +2100,7 @@
 .dnkeeper.dbankcloud.com
 .dns1.rottne.com
 .dnuit.makefoodsimplebook.com
+.docinddbqgawl.site
 .doclen.hypedc.com
 .documentation.rottne.com
 .dof9zd9l290mz.cloudfront.net
@@ -2289,7 +2290,6 @@
 .ei.monday.com
 .eidmlc.footway.lu
 .eiglvuts.www.malinandgoetz.ca
-.eigzldopocmhs.online
 .ejauhr.corsicalinea.com
 .ejrbgi.tous.com
 .ekamsply.com
@@ -2413,7 +2413,6 @@
 .eua.trailerplus.sk
 .euacpzcoqubda.space
 .eufnv.barilife.com
-.euiyudfbgdkdd.space
 .eulerian.belambra.fr
 .eulerian.boamp.fr
 .eulerian.madeindesign.com
@@ -2469,6 +2468,7 @@
 .excellentbrass.com
 .exch.diogenesreizen.nl
 .exe.bid
+.executehooeys.com
 .exhibitsneeze.com
 .exoleteamvis.com
 .experience.contextly.com
@@ -2547,6 +2547,7 @@
 .fgxpappgwtotp.space
 .fgyarrbhpgyad.space
 .fh92x32.specialtyperformanceparts.com
+.fhnbbspbqhyfu.site
 .filasseplewgh.click
 .filesys.mccmedale.pl
 .filidillis.cyou
@@ -2585,6 +2586,7 @@
 .flszyuxudrjvl.space
 .fluentmobile.com
 .flutteringfireman.com
+.flyoffregnum.rest
 .flznib.weblio.jp
 .fmnkbpvchjamr.online
 .fmoze.com
@@ -3301,7 +3303,6 @@
 .hastemanegesneedle.cfd
 .hbgcxdsl.sackit.nl
 .hbhdi.wiser-reviews.com
-.hbibtkmqvicic.online
 .hbrcv.adobe.com
 .hby7.destinia.it
 .hc.baidu.com
@@ -3393,9 +3394,9 @@
 .hub.viberate.com
 .huehue.fresha.com
 .huldeeforgoer.com
-.hupoolibcerre.website
 .hurliesgaucie.cfd
 .hvrhgt.the-sun.com
+.hvsrmooghrmii.space
 .hwliphlntwhpk.space
 .hwp.shop.holywordpress.com
 .hwzepn.verycard.net
@@ -3674,6 +3675,7 @@
 .iygfahei.robinhoodestate.com
 .iygvtu.vigoshop.pl
 .iyiitjnhntnvcl.com
+.izgmdbosiimxs.site
 .izhfs.bonowellness.com
 .izi.arana.ro
 .izi.drhollydonahue.com
@@ -3887,6 +3889,7 @@
 .lac.chiaracelani.it
 .laconicbicetylgomeral.cyou
 .ladxxr.sonovente.com
+.lameterabraum.click
 .lamprey.seagyndavis.com
 .land.shopfan.io
 .landing.newyorkjets.com
@@ -3903,6 +3906,7 @@
 .lb.service01.email-allstate.com
 .lbigxuzvuh4hfqelvxqjm9yom.cfd
 .lcacaen2.verdantpathfinder.com
+.lcwskakfwsyra.space
 .leaders.iedp.com
 .leanplum.com
 .learn.amllp.com
@@ -3914,6 +3918,7 @@
 .legoo.simonpearce.com
 .leopard.davidlindahlphoto.com
 .leranews.com
+.lessestsakel.click
 .lets.go.mcknightsnetwork.com
 .letterbox-path.com
 .lezdpjtycfsep.space
@@ -4980,7 +4985,6 @@
 .monitor.ns1-d.viacomtech.net
 .monkey.compulsivo.co
 .monkeystyping.com
-.morbusrani.cfd
 .more.biertour.lu
 .more.citygames-bochum.de
 .morethaninvesting.com
@@ -5119,6 +5123,7 @@
 .nlpd.helvate.ch
 .nlptn.sassybash.com
 .nltui.eflownutrition.com
+.nmeraclifaj.in
 .nmf.thegoodbroker.co.nz
 .nmwlkphtwpwcv.website
 .nn.nejbalonky.cz
@@ -5197,6 +5202,7 @@
 .ohlladamnak.in
 .ohm-dot-hackster-io.appspot.com
 .ohrdsplu.com
+.ohzvtkgopjkzu.space
 .oicmda.ugyismegveszel.hu
 .oimuou.banak.pt
 .ojmqsgdzjcufq.site
@@ -5388,9 +5394,9 @@
 .pdsgaj.piquadro.com
 .pdski.voiceranked.com
 .pear.youzful-by-ca.fr
+.pechysromeine.cfd
 .pectosealvia.click
 .pemicanoshacbeltane.cyou
-.peonspulsers.com
 .perfectalmond.mobi
 .performanceadexchange.com
 .perilastronaut.com
@@ -5505,6 +5511,7 @@
 .pre.skinsalve.co.uk
 .pre.tariette.com
 .predictionds.com
+.preesrestunglicuala.cyou
 .preferencecentre.yell.com
 .preferences.definitivetechnology.com
 .preferences.eml.playtexbras.com
@@ -5947,6 +5954,7 @@
 .saptiledispatch.com
 .saqtuwrryaft.in
 .sarver.chittagongbakingmart.com
+.satisfiedtonight.pro
 .saucewonderdaytime.com
 .saugellaviso.it
 .sawfish.hxd-lab.de
@@ -7765,6 +7773,7 @@
 .success.azzure-it.com
 .success.geocortex.com
 .sudoku30.rumbleapp.gg
+.sulfionbagdi.com
 .sumo.floot.com
 .sumpterrenin.com
 .sunnylettings.com
@@ -7800,6 +7809,7 @@
 .swa.millesima.com.hk
 .swa.millesima.ie
 .swarfamlikar.com
+.swcrclegb.com
 .swebanalytics.panoramafirm.pl
 .swebanalytics.pgatour.com
 .sweeps.la-z-boy.com
@@ -8112,6 +8122,7 @@
 .tns.simba.taobao.com
 .tnvzqz.chefline.it
 .to.card.com
+.tocpfef798kqhlgnune5pqrvb1217gkpe.cfd
 .today.alignmedicare.com
 .tomato.hkvinduespolering.dk
 .tomatobarrel.com
@@ -8719,6 +8730,7 @@
 .vbseje.stonehengehealth.com
 .vbtrax.com
 .vchmn.revo.com
+.vcpi21bg6kmj3ghgkkqf.cfd
 .vdfgjn.icu
 .vdkjfd.hottopic.com
 .vdrxia.farmacosmo.it
@@ -9041,7 +9053,6 @@
 .xmlppc.net
 .xmwiyb.maje.ru
 .xopnqk.wconcept.co.kr
-.xorccgkevuhig.space
 .xpjihvoghsfak.website
 .xpleza.eatsmarter.com
 .xpzodh.icu

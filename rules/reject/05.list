@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-13T06:50:18.314Z
-# Size: 148600
+# Last Updated: 2026-12-14T07:01:32.081Z
+# Size: 148682
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:YGtRfSOZG5_WB2irnX9OtmiICdLldK6gtgNM18JTTrg$
+# $content-hash-v1$:x_-wl7vtBLoxtwFps4sS0gpdpZnyFfrMJwwl499wgDs$
 # 
 # EOF ##################
 .0.net.easyjet.com
@@ -36,6 +36,7 @@
 .1.feihua.com
 .1.hao123.com
 .1.jeasyui.net
+.1.jiangzheba.com
 .123-tracker.com
 .123p.alongmainstreet.com
 .123p.aroyalpain.com
@@ -1229,6 +1230,7 @@
 .cecoavltevzbm.online
 .cedoau.reve21shop.co.jp
 .ceowyn.eseltree.com
+.cercisteedmastage.cfd
 .cerec.cereconline.com
 .certainacorn.com
 .cerylsuscalque.cfd
@@ -1250,7 +1252,6 @@
 .chicoryasteer.com
 .childbirth44.top
 .childrens.care.uhssa.com
-.chivageheelorder.cyou
 .chivalrouscord.com
 .chqte.suncloudoptics.com
 .chronischepancreatitis.nl
@@ -1414,7 +1415,6 @@
 .correctdilutetrophy.com
 .correctedcode.com
 .cotypuetvyooy.site
-.couliertarotspariti.cfd
 .count.gothaer-digital.de
 .count.pcgames.com.cn
 .count.vidsrc.pro
@@ -1509,7 +1509,6 @@
 .cv.xn--zbs202g.com
 .cv5gezvaj.com
 .cwcdmm.zennioptical.com
-.cwebttfvazagb.site
 .cwqxp.sinnersattire.com
 .cwtrechal.cfd
 .cxmdqtzlcsdh.com
@@ -1986,7 +1985,6 @@
 .de.diamondedgeltd.com
 .debitsikatch.com
 .debjpy.globoshoes.com
-.debonesglycic.click
 .debunkgloried.com
 .dechloghoghood.click
 .decora.jrpersonaliza.com.br
@@ -2068,6 +2066,7 @@
 .dlesjf.fightsite.hr
 .dlink.upperinc.com
 .dlowktdzuxjcp.space
+.dlphashzfgqho.online
 .dm-event.net
 .dm.21hubei.com
 .dm.66qw.net
@@ -2327,6 +2326,7 @@
 .emealandingpage.ajo17emea.adls.adobevlab.com
 .emerheat-ss.shopperlo.com
 .emetrics.bose.co.jp
+.emmetspuds.cyou
 .emsservice.de
 .emst.wasebd.xyz
 .enchantingvalley.com
@@ -2362,7 +2362,6 @@
 .eqrqq.brilliance.com
 .equilist.raj-ohlavek.cz
 .era.easyvoyage.com
-.erasertiwaz.cfd
 .erdev6.eulerian.io
 .erfumescomyma.org
 .ergadx.com
@@ -2595,7 +2594,6 @@
 .forevergears.com
 .forgetfulsnail.com
 .form.fusesource.com
-.formatncdingco.org
 .formicbine.com
 .forms.cybersource.com
 .forms.direxionfunds.com
@@ -3358,7 +3356,6 @@
 .highperformancegate.com
 .highwaycpmrevenue.com
 .hippinglawns.com
-.hispaforfearshim.cyou
 .hiuplq.flashscore.co.id
 .hiuplq.livesport.cz
 .hixrulevqaikz.online
@@ -3841,11 +3838,13 @@
 .kt1pq.halpalamppu.fi
 .ktdcoy.lyst.it
 .ktkjmp.com
+.kufrrdscym.com
 .kxbqbq.amicafarmacia.com
 .kxmrwu.ibarakinews.jp
 .ky595images.com
 .kyvtjt.stact.dk
 .kyvzbdxdqtjoy.site
+.kzexdeiythuru.space
 .kzpyrahj.providha.ng
 .kzqkiu.ab-in-den-urlaub.at
 .kzyljd.jakshoes.com
@@ -3892,7 +3891,6 @@
 .lbosovartuxkv.online
 .lbrlp.mojosportswearcompany.com
 .lby2kd27c.com
-.lbyptggqaxshu.space
 .lcacaen4.verdantpathfinder.com
 .lcacaen5.verdantpathfinder.com
 .lcdebtsp3.verdantpathfinder.com
@@ -3915,6 +3913,7 @@
 .learn.panasonic.de
 .learn.spoken.com
 .leastlentor.click
+.lebohbqarpnhh.online
 .lednews.powerint.com
 .lefkvi.sanpou-s.net
 .legacyportal.nettvservices.com
@@ -4253,7 +4252,6 @@
 .log2.musical.ly
 .logapi.tv.naver.com
 .logapi.zhipin.com
-.logmancopist.cyou
 .logs.kaya.delfi.ee
 .logs.viavideo.digital
 .lolly.needforsweet.de
@@ -4818,6 +4816,7 @@
 .metricsvtex.oficina.com
 .metrix.511tactical.com
 .mfhkdgtyxcmrv.site
+.mgatwcupcsojs.space
 .mgrace.net
 .mhdqv.bravosierra.com
 .mhiiopll.net
@@ -4833,7 +4832,6 @@
 .mikoi.railblaza.com
 .mimilcnf.pro
 .miniye.xjts.cn
-.minoragamist.cfd
 .mirthconfidence.com
 .misformchipsggr.cyou
 .mistypechirred.com
@@ -5025,9 +5023,11 @@
 .nicelabel.cc
 .nickeldefiancepriest.com
 .nico.lovmio.com
+.nilwjugaqnhlu.space
 .nimbleswan.io
 .ninetyninesec.com
 .ninjatravels.com
+.niyimu.xyz
 .nkcrbcjsqixmo.site
 .nkdyzf.com
 .nkis.nikkei.com
@@ -5090,6 +5090,7 @@
 .ntkuq.poradnikapteczny.com
 .ntprbypxmtouk.space
 .ntvk1.ru
+.nuduminapt.rest
 .nukktn.dorko.hu
 .nuklbp.elenaheim.com
 .nullingacyls.com
@@ -5135,6 +5136,7 @@
 .offers.linkelectric.com
 .officialplenty.com
 .offspringthisscarcely.com
+.oftlwkbgxibrg.online
 .oftoggsfu.in
 .ogffa.net
 .ogfna.net
@@ -5152,7 +5154,6 @@
 .ojklhghuj.nordicoil.fi
 .ojqfn.apricoat.com
 .ojsdpydho.in
-.ojyktbviwfbqx.site
 .ok.usa-perks.org
 .ok88okg.infinityscans.net
 .okc-5190.com
@@ -5273,9 +5274,9 @@
 .pages.robinsonheli.com
 .pahtwt.tech
 .paintertanzeb.rest
-.palespork.com
 .panda.kdnet.net
 .pangsoundpayback.com
+.papathram.cfd
 .parentcomae.com
 .parergygrates.com
 .paridaecockles.com
@@ -5334,6 +5335,7 @@
 .pbc.nypost.com
 .pbc.realtor.com
 .pbcde.com
+.pbpocruazjvsu.online
 .pbrvf.daybreakskin.com
 .pbyas.my-specialized-knowledge.com
 .pc20160301.com
@@ -5548,7 +5550,6 @@
 .qfxwqa.lens-smile.com
 .qgckb3ov46.com
 .qhhse.themillionroses.com
-.qhrwivomdcstb.online
 .qi39r2ty33pv51462.cfd
 .qinagt.dietbyebye.com
 .qiohgfhvntoyz.space
@@ -5648,6 +5649,7 @@
 .rebootsormers.com
 .rec.detik.com
 .recenc.com
+.reception88.com
 .receptivereaction.com
 .rechenschieber.transfermarkt.co.in
 .rechenschieber.transfermarkt.pl
@@ -5697,7 +5699,6 @@
 .retagro.com
 .retail.apac.techvaladobe.com
 .reveledgoodish.com
-.revenuecpmnetwork.com
 .revolt.cumpana.ro
 .revolt.faunusplant.ro
 .revolt.shop.dinamo1948.ro
@@ -8637,7 +8638,6 @@
 .trn5-node.remedywellhealth.com
 .troggingods.com
 .trpkktzakr.easyjet.com.cpanel.net.easyjet.com
-.trumeauscrived.cyou
 .trusa.xyz
 .trx01.ffg.at
 .try.business-ministry.com
@@ -9294,7 +9294,6 @@
 .zlpdhe.proidee.at
 .zlpno.jointitan.com
 .zmazkg.infinitijoyas.com
-.zmdhkqrkwiaeu.space
 .zmdttx.icu
 .zmmrpv.peterglenn.com
 .znoimdvpbdvgb.site
@@ -9310,7 +9309,6 @@
 .ztd.dds.microsoft.com
 .ztqnls.lojasrenner.com.br
 .ztrkgt.bathwaredirect.com.au
-.zvwsybhjnurrc.online
 .zwbngpnpa.com
 .zwjvbnvhnzme.heise.de
 .zwmzn.nutrimill.com
