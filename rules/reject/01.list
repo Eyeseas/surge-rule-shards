@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-15T13:17:03.339Z
-# Size: 151235
+# Last Updated: 2026-12-16T08:49:22.574Z
+# Size: 151336
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:oN25qqNjvfS-8hLTvnWrklucO0fdpWTneoEV_AKBnVg$
+# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
 # 
 # EOF ##################
 .003store.com
@@ -325,6 +325,7 @@
 .adpmbtj.com
 .adproxy.tf1.fr
 .adpsa.cartmail.com
+.adpumqncovvvc.online
 .adrs.sdo.com
 .adrsbl.io
 .ads-api.stuff.co.nz
@@ -883,7 +884,6 @@
 .axacqy.henderson.ru
 .axddzs.camping-and-co.com
 .axfjctxichnvv.website
-.axhifblxmqrdr.space
 .axiferaponica.rest
 .axkozwhiqah.in
 .axp.fox40.com
@@ -947,12 +947,12 @@
 .beacon.samsclub.com
 .beacon.tingyun.com
 .beacon.walmart.ca
+.beamishkeyletpangium.cyou
 .bear.jake.nyc
 .bear.modulr.design
 .bearscutte.com
 .beaver.bluebunnypaper.com
 .beaver.brush.ninja
-.beblearnovelet.rest
 .bedimsmandoer.click
 .bedwlzqwkxpzfc.com
 .beevakum.net
@@ -1058,7 +1058,6 @@
 .boltepse.com
 .bookbeef.com
 .booster.osnova.io
-.borderram.com
 .bot.stackbots.com
 .botdetection.hbrsd.com
 .bouhoagy.net
@@ -1250,6 +1249,7 @@
 .chattigreeks.click
 .chauckee.net
 .chestgoingpunch.com
+.chichasplit.com
 .chickadee.serverlessfirst.com
 .children.universityhealth.com
 .china.pikomart.com
@@ -1464,6 +1464,7 @@
 .cqubdd.thisismoney.co.uk
 .cqzddfxybkwcw.online
 .crafthenry.com
+.crateport.info
 .craterbox.com
 .creaghtain.com
 .creative-bunny.bidease.com
@@ -2062,7 +2063,6 @@
 .digitizedcopy.com
 .dinnedtarpon.click
 .dino.dinosauradventure.com
-.disacrads.in
 .discover.phenomenex.com
 .discovermustystarter.com
 .dismisshappenedhasten.com
@@ -2252,10 +2252,12 @@
 .egvtnv.spellsmell.ru
 .ehdkzm.ottoversand.at
 .ehedwd.sikayetvar.com
+.ehh91kb6ic.com
 .ei-apicom-prod.edgekey.net.easyjet.com
 .eightcolor.com
 .eiueayjvitdew.website
 .ejhhp.patchaid.com
+.ejykyzkevttev.space
 .eknpl8bhz.com
 .ekumzqgyixjqj.space
 .ekvplvyqint.com
@@ -2418,7 +2420,6 @@
 .f27tltnd.de
 .f4ey.pp7vwme11x2t8rq.cyou
 .fa5.dn4.it
-.fabulousbridge.com
 .fabysuhilisegy.com
 .facebookgatewaytrackdm.worshipproductions.org
 .faenasami.cyou
@@ -2476,6 +2477,7 @@
 .finecereal.com
 .finger-info.net
 .fipkzy.havenshop.com
+.fiptbcdtxckde.online
 .first.beefmagic.com
 .first.jackiecarter.net
 .first.mompwdr.com
@@ -2498,6 +2500,7 @@
 .fjvmj.dilettoso.com
 .fkkuxocsanab.com
 .fkqrt.badkamerxxl.be
+.fkueojwbncayz.space
 .flameshell.com
 .flamesquiringagnatic.cyou
 .flash.primoflash.com
@@ -2603,7 +2606,6 @@
 .fxyoxe.99gafas.com
 .fyksgf.workbee.de
 .fym.tonicovittale.com
-.fzoypgornqpef.online
 .fzvypudkculzc.site
 .g-stats.openhost.es
 .g.bit.pt
@@ -3331,7 +3333,6 @@
 .hwbjkd.skygate.co.jp
 .hwwpt.justballgloves.com
 .hxdaevqueqpnv.site
-.hxlkkopbzraak.site
 .hxuxv7vx0.com
 .hydsecure.eaton.com
 .hyiunuiqerkwo.site
@@ -3367,7 +3368,6 @@
 .ifqyfx.e-myholiday.com
 .ifxnyp.troquer.com.mx
 .igaming-warp-service.io
-.igarasatchelrutic.cfd
 .igeoxfxleuquc.space
 .igllmu.chicorei.com
 .ignite.optum.com
@@ -3384,7 +3384,6 @@
 .ijaabm.eonline.com
 .ijifwb.green-acres.fr
 .ijuhznhaxauyi.site
-.ikumbbfcrfxhk.online
 .ikuwnk.ibackup.com
 .ilgjz.originalfootwear.com
 .iljdyu.orteka.ru
@@ -3547,7 +3546,6 @@
 .inspiration.franklincovey.se
 .install.ibeor.com
 .installer.xiaomi.com
-.insteadempty.com
 .intake-analytics.wikimedia.org
 .intellectualhide.com
 .intelligence.xnews.one
@@ -3590,6 +3588,7 @@
 .jagnqc.annevaughandesigns.com
 .jambwe.transsibinfo.com
 .jamsalon.com
+.jarinasfermatapates.cfd
 .jauocyayzyqcm.website
 .jaygeefarmost.rest
 .jbvszzri.avxperten.no
@@ -3673,7 +3672,6 @@
 .jxvhaxblryi.com
 .jyiwnb82b.com
 .jzauch.motostorm.it
-.jzfciiwgqwzxx.online
 .jzoxch.menswearhouse.com
 .k.dotnitron.com
 .k.secrets.ai
@@ -3765,6 +3763,7 @@
 .krill.swiss-uke.ch
 .krmts.zero28customs.com
 .kropka.onet.pl
+.krxyqnbwtcakk.space
 .kslht.hatchcollection.com
 .ksr6uu1mk.com
 .kt.gentjazz.com
@@ -4665,7 +4664,6 @@
 .medtronicsolutions.com
 .megaad.nz
 .mehedi.iback-bd.com
-.melitisxenian.rest
 .member.oewa.at
 .memolight.com
 .menteechain.com
@@ -5055,7 +5053,6 @@
 .nahzkyxziecbc.website
 .naillearn.com
 .nakerpaijama.com
-.nalwvxnmmtfjy.space
 .namcah.alipearlhair.com
 .nanalytics.virginaustralia.com
 .nanopolixpro-ss.dealshopa.com
@@ -5137,6 +5134,7 @@
 .nlfhlc.careofcarl.com
 .nlpd.servetterc.ch
 .nmbhu.thepearlsource.com
+.nmedhjklrofbq.site
 .nmlcg.signsonthecheap.com
 .noa.yahoo.com
 .node.bodegadigital.biz
@@ -5199,6 +5197,7 @@
 .obuntoibafqlz.site
 .obutl.4patriots.com
 .ocls.mahalobeachsunglasses.com
+.octoipdhblqks.space
 .octopus.evobend.com
 .ocular.pepper.pl
 .oddsserve.com
@@ -5580,7 +5579,6 @@
 .puffedwagang.rest
 .puffypaste.com
 .pugvm.durangoboots.com
-.pugzutzi.com
 .pulse.abuniverse.com
 .pulse.henkelmanshop.es
 .pulse.hetadreswebshop.nl
@@ -5662,12 +5660,12 @@
 .qrx.stannesfishandchips.co.uk
 .qsboxk.cosmomarket.gr
 .qshiqigownotd.site
+.qsiikbrqpfcld.site
 .qsncpqbnathon.site
 .qsseunyggnlic.site
 .qstmn.getevo.ai
 .qtgge.darngoodyarn.com
 .qtkxbm.danguitar.dk
-.qtpqpyxtzflsv.site
 .quantumshine.com
 .quote.bathplanetoffers.com
 .quoteafs.com
@@ -5697,7 +5695,6 @@
 .raucitycreem.rest
 .raven.tickets.oneclix.com
 .ravywu.deleye.be
-.rbcxfemcnoobvw.com
 .rbmrs.eskiin.com
 .rccnyh.airportrentalcars.com
 .rcdqju.motorcyclegear.com
@@ -5785,7 +5782,6 @@
 .rian.ffern.co
 .rigi9bury.com
 .riperequest.com
-.riprapyunca.click
 .rishisbirring.rest
 .risk8belt.com
 .rizdb.briggs-riley.com
@@ -5821,6 +5817,7 @@
 .rpwuwb.lamparayluz.es
 .rqkmir.ferragamo.com
 .rrgiuy.jackroad.co.jp
+.rryzkhavvrpuj.online
 .rsb.medichem.es
 .rsb.weonclub.com
 .rsjxrt.millesima.it
@@ -7852,6 +7849,7 @@
 .subscriptions.opentext.com
 .subscriptions.reedpop.com
 .subseaagency.com
+.subsignbiblos.cyou
 .subtrahend70.com
 .success.rhb.com
 .successoutcome.com
@@ -8752,7 +8750,6 @@
 .umxwew.hellobello.com
 .unbrtp.fiyo.be
 .uncommonperceived.com
-.undopedesture.rest
 .undulldecibar.com
 .unenoteunjour.fr
 .union.360.cn
@@ -8772,6 +8769,7 @@
 .upalytics.com
 .uplanehaulse.cyou
 .uptakenipples.cfd
+.upumyerkcgorab.com
 .uqbcv.defenage.com
 .uqlch.lifeboostcoffee.com
 .uqydjn.rals.co.jp
@@ -8806,6 +8804,7 @@
 .uxqzcu.raunt.com
 .uzd1.madeindesign.com
 .uzn.sofiadiaz.site
+.uzsp2p4ca8.com
 .uzwfct.botoshop.cz
 .v.rvvn.org
 .v402.canoncitydailyrecord.com
@@ -9037,6 +9036,7 @@
 .wftihvn.xyz
 .wgplayer.com
 .wgpuztqgtniyh.online
+.wgroeysxrittj.online
 .wgyeya.helalsitesi.com
 .wgzg0.cfd
 .whahmy.timberland.es
@@ -9167,7 +9167,6 @@
 .xmtsh.levenger.com
 .xngjk.bfreeaustralia.com.au
 .xnpwt.bibado.co.uk
-.xnyt3yhcnbbu57o3.cfd
 .xogzdcvdylxqg.site
 .xp.atlassian.com
 .xpcpmr.gsm55.com

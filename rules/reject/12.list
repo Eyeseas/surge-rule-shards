@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-15T13:17:03.339Z
-# Size: 151235
+# Last Updated: 2026-12-16T08:49:22.574Z
+# Size: 151336
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:oN25qqNjvfS-8hLTvnWrklucO0fdpWTneoEV_AKBnVg$
+# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
 # 
 # EOF ##################
 .011qt7cln.com
@@ -71,8 +71,10 @@
 .19035924.mktg.almosafer.com
 .1a6a20f64d.6f48d808f9.com
 .1boicxhlf.com
+.1gqd0o687z.com
 .1hb4jkt1u2d.probemas.com
 .1kb5alcna8.com
+.1s8hpetv3.com
 .1to1.bbva.com
 .1x15x8gcn.com
 .200-rockergod.com
@@ -114,6 +116,7 @@
 .5cyqzktkwh.com
 .5jj6zcxpo.com
 .5ng.ncp9jqmtk1mremtjpok5ge.cyou
+.5pb5kbx4i5.com
 .5xvtbbvb6.com
 .5xxvm.celebratevitamins.es
 .666579.xyz
@@ -974,6 +977,7 @@
 .bgnrz.splashblanket.us
 .bguzl.rockstaroriginal.com
 .bgzbr.honeybirdette.com
+.bhffcosoneydf.online
 .bhrnfi.stiletto.fi
 .bhs.atomixresearch.com
 .bhs.atomlabs.info
@@ -1005,6 +1009,7 @@
 .billowybelief.com
 .bio39rx7p0.com
 .biqizo.vixpaulahermanny.com
+.biscuitmamas.com
 .biserezoned.click
 .bison.stuffmatic.com
 .bitcoin-cashcard.com
@@ -1062,7 +1067,6 @@
 .bounceads.net
 .bouncex.net
 .bouncybowl.info
-.boutmewasobea.org
 .bowerywill.com
 .boxcartidalvoicing.com
 .bqoeg.thebeardstruggle.com
@@ -1078,7 +1082,6 @@
 .brandmovers-images.reviveservers.com
 .braverybreezebinding.com
 .braveryriftraining.com
-.breakaha.com
 .brfeneval.eccocar.com
 .brfree2move.eccocar.com
 .brie5jiff.com
@@ -1105,6 +1108,7 @@
 .bucketlistbob.com
 .buggedsnuggly.com
 .buggishbecomeme.org
+.buildedclubbywigs.cyou
 .buildingknife.com
 .bujis.pawnamerica.com
 .bujjjyrrhddua.site
@@ -1412,6 +1416,7 @@
 .config.toto.zipoapps.com
 .config.trackingplan.com
 .confirmation.item24.com
+.conflowwailful.click
 .connect.biletinial.com
 .connect.cap.hcahealthcare.com
 .connect.care.christushealth.org
@@ -1478,7 +1483,6 @@
 .creative.19sex.live
 .creative.live.javdock.com
 .creative.stripchat.com
-.credospuppets.rest
 .crinelalundum.click
 .crippletouret.com
 .crjpgate.com
@@ -2458,6 +2462,7 @@
 .exaapi.com
 .exaltedsleep.com
 .exch.psvfanstore.nl
+.excuditcycle.cfd
 .exhibits86.com
 .exlexglashan.cfd
 .expendsskidi.com
@@ -2661,6 +2666,7 @@
 .fwpff.salesape.ai
 .fxreferral.americanexpress.com
 .fxsdex.longvadon.com
+.fyokzqkmnvvnf.online
 .fzcuii.rajapack.nl
 .fzgpzp.opodo.de
 .fzikz.topwellnessreviews.com
@@ -2779,6 +2785,7 @@
 .gk1.582582.com
 .gklxsr.bettyroad.co.jp
 .glairedsubfile.com
+.glarierhonorer.rest
 .glintboard.help
 .global.fia-china.com
 .globalsiteanalytics.com
@@ -3738,6 +3745,7 @@
 .journeys.journeyed.com
 .joyouscocoa.com
 .jpluzr.autoc-one.jp
+.jpsvtcxtnnbve.space
 .jqdqgirb.lesdeux.se
 .jqsdu.heavyheadsocial.com
 .jqsnt.cafepress.com
@@ -3766,7 +3774,6 @@
 .jxvrhx.fotokoch.de
 .jybnuw.mudah.my
 .jynwlg.veromoda.com
-.jyyuzztncaicf.online
 .jzkdrpijw30voy0.club
 .k.doppio.live
 .k.tracklabanalytics.com
@@ -3775,11 +3782,11 @@
 .kabokc.webuy.com
 .kaeslyq.nestedbean.com
 .kairinecoyish.com
-.kamichigristle.cfd
 .kapu.otthoniszabaduloszoba.hu
 .karo.karomallonline.com
 .kattoremontti.ruukki.com
 .kavanga.ru
+.kbhgyvoquqcfz.online
 .kbkvmeg.com
 .kbpdm.manscaped.io
 .kbr23k89xz.com
@@ -3946,6 +3953,7 @@
 .lime.kitpernedeaer.ro
 .lime.mirayacove.com
 .lineside.networkrail.co.uk
+.linffaqpipfuq.site
 .link-es-acceptance.alan.com
 .link-staging.samewave.com
 .link-test.hanpath.com
@@ -4671,7 +4679,6 @@
 .mctwq.cheapcaribbean.com
 .mczpcv.sarahmarie.co.kr
 .mdfo3nlo.xyz
-.mdsmxzoxqghyd.site
 .mdt.bastidoresdovirtual.com.br
 .mdt.dipollini.com.br
 .mdt.naimseguro.com.br
@@ -4949,7 +4956,6 @@
 .metrika.kontur.ru
 .metrix.avon.uk.com
 .metrix.emagister.com
-.mewsgeckoid.click
 .mfadsrvr.com
 .mgage.com
 .mgdot.snagtights.com
@@ -5100,7 +5106,6 @@
 .myprofile.technics.eu
 .myrfdq.emmi.jp
 .mystats.flixfiend.top
-.mysticslicca.com
 .mysunwest.fmservice.com
 .mytanwan.com
 .mytracking.targetfocustraining.com
@@ -5270,7 +5275,6 @@
 .offer.openofferwebuyhouses.com
 .offlapwolds.rest
 .ofqkbk.proclipusa.com
-.oglvbcuqfkame.space
 .ohaeh.osmotics.com
 .ohebkpmb.bigagnes.fr
 .ohmagetempyo.cfd
@@ -5584,7 +5588,6 @@
 .predictplate.com
 .preference.mktg.homesteadmiamispeedway.com
 .prepareplanes.com
-.presselhavedartoic.cfd
 .pretenceprevail.com
 .preunis.usj.es
 .previewpower.stape.dev
@@ -5710,12 +5713,13 @@
 .qt5jl7r111h7.allesvoormijnvakantie.nl
 .qtakjjwgvumvj.space
 .qtcwxwvg.boston-hamburg.de
-.qtmomptkuldtf.online
 .quaintironmen.click
 .qualfonteam.com
 .quanliyouxi.cn
 .quantum.newlindisability.com
 .quantumx.quantumpadel.co.uk
+.quatcsctonjrz.website
+.queasebervie.com
 .queen-one.net
 .questionate.com
 .quickwitteddeath.com
@@ -5825,6 +5829,7 @@
 .reverb.digitalviscosity.com
 .revi.rcs.it
 .revolt.jermyns.ro
+.revolthem.com
 .rewardangels.com
 .rewards-my.greateasternlife.com
 .rffsds.fsastore.com
@@ -5900,6 +5905,7 @@
 .rtb.nefta.app
 .rtc-logger-va.tiktokv.com
 .rtdrusulnuvqn.site
+.rthijnsymshxxi.com
 .rtk.io
 .rtk.trk.balancedwellbeingcenter.com
 .rtk.trk.benefitsassistanceusa.com
@@ -5969,6 +5975,7 @@
 .s.pinexcapital.com
 .s.pixiewire.com
 .s.projectorscreen.com
+.s.relax-sex.me
 .s.shopgroutshine.com
 .s.soulgery.com
 .s.testneedle.co.uk
@@ -6093,6 +6100,7 @@
 .seniordynamic.com
 .sensor.emolm.com
 .sentiment.icis.com
+.sentimentrichfling.org
 .sentinelpro.com
 .serv.cidamacedoimoveis.com.br
 .serv.elektromaterijal.hr
@@ -8296,7 +8304,6 @@
 .test1.piwiksandbox.com
 .test2.majelan.com
 .testlink.droppin.us
-.tesxmfmekkbln.space
 .tetd.douglas.at
 .tetd.parfumdreams.de
 .tevjso.konesso.pl
@@ -8809,6 +8816,8 @@
 .ts.tennis-zone.it
 .tsbmkf.zonnebrillen.com
 .tsgcb.freepeople.com
+.tshnjvgecwtbzk.com
+.tsihbeldtbuwr.space
 .tss.giga-exhibitions.com
 .tss.jnprspirits.com
 .tss.lemancipatrice.com
@@ -8902,12 +8911,10 @@
 .umami.levarc.de
 .umami.notjustanna.net
 .umami.panic.pw
-.umaoyubtybuzq.site
 .umhywwaktzkyy.space
 .umiaob.kireibiz.jp
 .umuiz.heritagecares.com
 .un.kumparan.com
-.unacutedassent.cyou
 .unarmedindustry.com
 .unawneddabbled.cyou
 .unbeingamhar.cfd
@@ -9007,6 +9014,7 @@
 .vfugvewwqdmwd.site
 .vgzpo.tokidoki.it
 .vhrjzafblesxw.com
+.vhwrju18p.com
 .vianaemelo.anunciojuridico.com.br
 .vic-m.co
 .video-ads-module.ad-tech.nbcuni.com
@@ -9049,6 +9057,7 @@
 .von.sexylib.com
 .voorkeuren.update.movir.nl
 .vortex-dual.hulu.com
+.vovvrpueuffrjw.com
 .vox.desprezostudio.co
 .voxa.bergamont.com
 .vozkv.coastalcarolinahvac.com
@@ -9090,6 +9099,7 @@
 .w88.disney.es
 .w88.m.disney.go.com
 .w88.m.disneyland.go.com
+.w88kwcuyxm4t8o87z8x.rest
 .wa.albatros.se
 .wa.childrensplace.com
 .wa.gmx.net
@@ -9346,8 +9356,10 @@
 .ylsjka.conranshop.jp
 .ymmobi.com
 .ymvmx.mygrooveguide.com
+.ymyzlfouvnies.site
 .ymzu9eeo1y.ru
 .ynmxvsficbzpe.space
+.ynpmvvjiwrkbh.space
 .ynqcvtvnmzrtw.site
 .ynsimp.denley.pl
 .yoda.villoid.se

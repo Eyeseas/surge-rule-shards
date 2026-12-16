@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-15T13:17:03.339Z
-# Size: 151235
+# Last Updated: 2026-12-16T08:49:22.574Z
+# Size: 151336
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:oN25qqNjvfS-8hLTvnWrklucO0fdpWTneoEV_AKBnVg$
+# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
 # 
 # EOF ##################
 .006cdb072c.57b7c28578.com
@@ -78,6 +78,7 @@
 .1nqv0i1kk.com
 .1o1nuqbjea.com
 .1ovzgs15u.com
+.1pt7wq8di.com
 .1rtb.com
 .1rtb.net
 .1tvg524vih.com
@@ -109,6 +110,7 @@
 .4seeresults.com
 .4vzi54g47.com
 .4w54d7rjg.com
+.4yduy53ik.com
 .57573zubo36833.com
 .58mingtian.cn
 .59j22m33n.com
@@ -344,7 +346,6 @@
 .adsaay.com
 .adsage.com
 .adsco.re
-.adslots.com
 .adsmogo.mobi
 .adsmrapi.imbc.com
 .adspy.javrank.com
@@ -424,6 +425,7 @@
 .aiq-in.skechers.ca
 .aiqx.thanksgiving.movie
 .aj1070.online
+.ajgmkcjhdnbld.space
 .ajigzt.lampenwelt.de
 .ajrkm1.com
 .ajtps.axiapr.com
@@ -649,6 +651,7 @@
 .angulusbarfly.cfd
 .anmet.originenergy.com.au
 .annckakt.evnroll.com
+.anopportunitytost.info
 .anritsu-apsr-response.com
 .anteaterdriftrecast.com
 .antelope.targetinternet.com
@@ -813,7 +816,6 @@
 .archaicmsflip.com
 .archdserrana.com
 .arecaupcrowd.cfd
-.areuxlnjiswdo.site
 .argeersattical.click
 .argrowlitheor.com
 .argulusgrieko.com
@@ -874,6 +876,7 @@
 .automaticturkey.com
 .automationhipaapod01-app-hs.eloquademos.com
 .automotive.kangan.edu.au
+.autothrills.com
 .autovista-fi.autovistagroup.com
 .autovista-fr.autovistagroup.com
 .av.allabove.ro
@@ -930,6 +933,7 @@
 .barbatehabeas.rest
 .barbatm.barbanegocios.com.br
 .barracuda.civicdatalibrary.org
+.bastidetath.com
 .battlekite.com
 .baukhutocm.com
 .baywednesday.com
@@ -937,6 +941,7 @@
 .bbm.blubela.com
 .bbpysi.kagukuro.com
 .bbwbsbdx.staymint.co
+.bbzofqdgpfakr.site
 .bc.nhk.jp
 .bcigfr.www.uoc.edu
 .bct.beavercrafttools.com
@@ -1012,7 +1017,6 @@
 .blackandwhite-temporary.com
 .blaltn.physicianschoice.com
 .blamsdaribah.com
-.bleezyrocker.cfd
 .blinks.mindoktor.se
 .blinkstest.mindoktor.se
 .blisterpompey.com
@@ -1046,7 +1050,6 @@
 .bonjoursizers.cyou
 .boost.beyondalpha.co
 .boulder-collide.com
-.bovldsneaps.com
 .bowwortunmerge.click
 .box.creatye.com
 .box.newtronic.dk
@@ -1100,6 +1103,7 @@
 .btmean.cardosystems.com
 .btreelmulq.com
 .bubblygrain.biz
+.buddyhold.com
 .bugleczmoidgxo.com
 .burningclock.com
 .bursa.conxxx.pro
@@ -1483,7 +1487,6 @@
 .cqnkz.bestpoolsupplies.com.au
 .cqpmvc.neonmag.fr
 .cqpmvc.prima.fr
-.cqxfhwmednxod.online
 .craft.craftbd.com
 .cratevamoses.rest
 .crazy-baboon.com
@@ -2359,7 +2362,6 @@
 .epezqy.plaisio.gr
 .ephyzh.learnit.nl
 .epicgameshubham.com
-.epkxaxxrzmutq.website
 .epnfoq.cyberpowersystem.co.uk
 .epudo.hhctx.co
 .eq-tracking.myricoh.jp
@@ -2438,6 +2440,7 @@
 .evodesafio.evolutioncast.com
 .evrydlsytvlje.website
 .evzhzu.edreams.com.ar
+.evzmbveddp.com
 .ewbxjgxq.com
 .eweconciliate.com
 .ewihelikq15rx155.5euzmnpo3yxuyzorg6m.cyou
@@ -2458,7 +2461,6 @@
 .f.rezora.io
 .f.vestis.co.tz
 .f1.mperf.com
-.f20hgvkx7r.com
 .f5fee30b56.com
 .f693t4frv.com
 .f703.twincities.com
@@ -2582,6 +2584,7 @@
 .founderhaes.com
 .fourmtagservices.appspot.com
 .fowl.teamyap.app
+.foxcalqued.cyou
 .fp.brandefyskin.com
 .fp.getcleardigital.com
 .fp.kiyatomlin.us
@@ -2669,6 +2672,7 @@
 .galeaeevovae.com
 .gamefowl.emailforward.mx
 .gamerplay67.space
+.gangingterass.rest
 .gapgwfmsaibho.online
 .gari.garisajaibd.com
 .garvum.julesb.co.uk
@@ -2720,6 +2724,7 @@
 .getme.grivola.nl
 .getme.vanharte.nl
 .geuqd.us.nadinemerabi.com
+.gewyatwnspcoe.online
 .gf.glowingfables.com
 .gg.miinaa.com
 .ggdlpmelvpfd.com
@@ -2759,6 +2764,7 @@
 .gmfss.inergytek.com
 .gms.greatschools.org
 .gmt.liguelead.com.br
+.gmuxvfvapnynk.online
 .gn.informaengage.com
 .gnbnwbobgtvnp.online
 .gnct.barbecue.nl
@@ -3666,6 +3672,7 @@
 .jmman.virtuehealthcandles.com
 .jnsoxa.fcmm.kr
 .jnunn.alppouch.com
+.jockosigh.com
 .joda.leggo.it
 .jogca.nautica.com
 .john.digitalbadi.com
@@ -3771,11 +3778,13 @@
 .koala.hicks.house
 .koebpmhcce.com
 .kohlermetricssecure.kohler.com
+.kolisyards.rest
 .kompass.sosmediterranee.de
 .koqpqzkwejexn.site
 .korrelate.net
 .kpdmh.ezreach.co
 .kppgz.grandinroad.com
+.kqvupvsngwzxq.website
 .kscfgo.accommode.com
 .kthul22k2z.com
 .kucku.gigago.vn
@@ -5188,7 +5197,6 @@
 .om.cbsi.com
 .om.fido.ca
 .om.lds.org
-.omasumdeworm.click
 .ometrics.ameds.com
 .omn.costumesupercenter.com
 .omn.envolvalia.es
@@ -5248,6 +5256,7 @@
 .optout.zoominformation.com
 .optumads.com
 .oqbbkv.promosejours.com
+.oqdfvnjvrsqta.site
 .oqklt.babyquip.com
 .oqykvufdjekxu.site
 .orange.hathaboards.co.uk
@@ -5303,7 +5312,6 @@
 .pa.taskade.com
 .pac.the-sun.com
 .pacaka.conxxx.pro
-.pacayanevoidwrester.cfd
 .pachegaimax.net
 .packingmolters.cfd
 .page.thalesgroup.com
@@ -5376,7 +5384,6 @@
 .pawheatyous.com
 .paxbe-analytics.vercel.app
 .pbcs.pagesix.com
-.pbkexxgndyysd.online
 .pbox.photobox.fr
 .pbox.photobox.se
 .pbrand.velpa.pl
@@ -5396,6 +5403,7 @@
 .peltaedepulse.click
 .pentyneyoga.com
 .peptidsrepage.rest
+.perceptive47.com
 .perf-events.cloud.unity3d.com
 .perf.hsforms.com
 .perf.mouser.com
@@ -5537,7 +5545,6 @@
 .properties.insiterealestate.com
 .propmetrics.18high.com
 .propsynergy.com
-.proudmango.com
 .provenpixel.com
 .pruebascol.arin-innovation.com
 .psb.gamban.com
@@ -5573,6 +5580,7 @@
 .pulseadnetwork.com
 .pumpkin.bellaandduke.com
 .punk.strangereaction.com
+.purdahsconspuecorresp.cfd
 .purebloom.net
 .pushelp.pro
 .pushnami.com
@@ -5638,6 +5646,7 @@
 .qpwvcc.wedding.mynavi.jp
 .qpzmi.grandecosmetics.com
 .qqdflf.lpga.or.jp
+.qqkdleucxnanx.site
 .qqmtc.shyle.in
 .qqnmon.keeps.com
 .qqpmt.heyremmy.com
@@ -5806,7 +5815,6 @@
 .rockpoint.xhamster.com
 .rockspreading.com
 .rofnjd.icu
-.roplochscreve.click
 .rosingmodemsnapps.cfd
 .rotatedseismdibatag.cfd
 .rottenray.com
@@ -5842,6 +5850,7 @@
 .rtb-useast.affinity.net
 .rtb-uswest.wxadserve.xyz
 .rtb.voltaxam.com
+.rtb2-eu.mobidick.xyz
 .rtb2-useast.voisetech.com
 .rtbbtr.com
 .rtbserve.io
@@ -8186,6 +8195,7 @@
 .tatu.ecoflamegarden.com.br
 .tatu.p7jeans.com.br
 .taumlanguorguly.cfd
+.tawpyballet.com
 .tbaqazwlwfoeb.space
 .tbihvt.pickawood.com
 .tbk.p61gallery.com
@@ -8908,7 +8918,6 @@
 .valentin.cool-shoe.com
 .valueclick.net
 .vanelawzyliftmen.cfd
-.variacgaia.click
 .vaudona.com
 .vauntymourn.cfd
 .vbhbzhjaeudztw.com
