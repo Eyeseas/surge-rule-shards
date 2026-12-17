@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .006cdb072c.57b7c28578.com
@@ -260,6 +260,7 @@
 .access.hikaritv.net
 .accessories.ubmfashion.com
 .acds-events.adobe.io
+.acidicshoulder.pro
 .aciysf.destockage-fitness.com
 .ackzany.com
 .acoasmvariermunguba.cyou
@@ -471,6 +472,7 @@
 .amin.aayatcraft.com
 .amlrps.koningaap.be
 .amplitude.thepure.app
+.ampoulebeers.com
 .amusedlamp.com
 .amusingcomet.biz
 .amusingdish.biz
@@ -2576,6 +2578,7 @@
 .form-submission-workspace.ajo-stage.srv.smart.com
 .form.redeverbita.com.br
 .formalytics.dev
+.formerrewall.cfd
 .formfitabgleich.formfit.store
 .forms.embarcadero.com
 .forms.lenovo.com
@@ -3399,6 +3402,7 @@
 .iemiq.com
 .ietheivaicai.com
 .iethpk.notino.ro
+.ifknfqcfksyrb.space
 .igdsrj.sportscheck.at
 .ihhuyvugv.com
 .ihjju.petalswellness.com
@@ -5287,6 +5291,7 @@
 .otter.emdegmbh.com
 .otuumq.manyavar.com
 .ouro.leilatebet.art.br
+.outsighsettos.com
 .ovbunoemrssaj.site
 .overcervix.rest
 .ovgadhtcyvak.in
@@ -5585,6 +5590,7 @@
 .pushelp.pro
 .pushnami.com
 .pushtorm.net
+.pusku.pro
 .pv-track.pxtrkapp.com
 .pvrrx.yumwoof.com
 .pwk.kuechen-atlas.de
@@ -5888,6 +5894,7 @@
 .rynesu.tia.com.ec
 .rzbnn.shoefairyofficial.com
 .rzjef.sulwhasoo.com
+.rzjvqkdpcffab.online
 .rzwhxy.urco.cl
 .s.americanblinds.com
 .s.cadent.bloomberglaw.com
@@ -6652,6 +6659,7 @@
 .smytriebossiesjut.cyou
 .snarescarate.com
 .sniga.segomotools.com
+.sniiwbgyrsnbd.site
 .snowy.bellroy.com
 .snplr.quantumtcg.com
 .sns.dehomespace.lt
@@ -9264,6 +9272,7 @@
 .yifrec.lehrerwelt.de
 .yio.tremblant.ca
 .yiookflg.3rdplanetproducts.com
+.yizwpadmieynp.space
 .ykxmsm.buckle-down.com
 .yldmgrimg.net
 .yllix.com

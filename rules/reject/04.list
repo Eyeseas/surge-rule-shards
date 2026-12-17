@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .0.avmarket.rs
@@ -1188,6 +1188,7 @@
 .cas.huck-gmbh.de
 .casherwilling.cyou
 .cashprom.ru
+.castorswhicken.com
 .cat.dofucat.com
 .cat.hilde-phil.com
 .caterpillarsigns.bannerbuzz.com.au
@@ -2116,6 +2117,7 @@
 .djv99sxoqpv11.cloudfront.net
 .djxjti.oil-stores.gr
 .dk-psa.mavencom.edgekey.net.easyjet.com
+.dkekeokuibsue.site
 .dkskbu.demae-can.com
 .dkzhp.grandpagus.com
 .dl-qa.nonton.99array.com
@@ -2511,6 +2513,7 @@
 .fasterjson.com
 .fb.awexeducation.com
 .fbapi-sdr-saa-me.queroevoluir.com.br
+.fbbqdflzsfbtq.website
 .fbcapi.avent-media.fr
 .fbd.firstbrickindubai.com
 .fbkr.n7e2.dailylab.com
@@ -2745,6 +2748,7 @@
 .ggl.miss-kimono.com
 .ggl.mon-jouet-educatif.com
 .ggl.univers-cartable.com
+.ggmaniuoqqgcf.website
 .ggw.gusuwang.com
 .ggxwb.miguvideo.com
 .ghecriedhereisnot.org
@@ -3873,6 +3877,7 @@
 .kmwefkwmwfkmgklfa.jovensdesucesso.com.br
 .kmxta.femsense.com
 .knbbb.diesel.com
+.kneedalleyed.cfd
 .knga.kekanaturals.co.uk
 .knifetreasury.com
 .knorzj.wearfigs.com
@@ -4410,6 +4415,7 @@
 .lwf.lendwysefinancial.com
 .lwlqblkcucbrjy.com
 .lwpyptqrdgxdr.space
+.lxcqxkdcierdd.online
 .lxsway.blogg.se
 .lxsway.brollopstorget.se
 .lxsway.kwiss.me
@@ -4711,6 +4717,7 @@
 .mbna.bruker.com
 .mbox9e.offermatica.com
 .mbvhbv.yumeyado.jp
+.mbwitpzknjmao.space
 .mcad.modsclinic-osaka.com
 .mcdmetrics2.aaa.com
 .mcs.tiktokw.us
@@ -4998,6 +5005,7 @@
 .mfcdp.headwallcreative.com
 .mfcewkrob.com
 .mfmf.fatimamatheus.com.br
+.mfrdknwfrkgzv.site
 .mg.glwxw.net
 .mgbfxr.formongde.com
 .mgbkt9eckr.xn--mgbkt9eckr.net
@@ -5298,6 +5306,7 @@
 .nyt1.biosens-leanature.fr
 .nzbnv.colehaan.com
 .nzhgy.farrow-ball.com
+.nziavxakvju.in
 .nzmsgb.atu.de
 .o.la-raffinee.fr
 .o.smartfax.com
@@ -5968,6 +5977,7 @@
 .rtx.innohat.buzz
 .rubberduck.suomityres.fi
 .ruddy-pass.com
+.rudtrack.theepochtimes.com
 .ruhradal.in
 .ruinousbug.click
 .rum.azion.com
@@ -6070,6 +6080,7 @@
 .sadobe.mercuryinsurance.com
 .sadobe.sodimac.com.ar
 .saec-metrics.base.be
+.safelevel.pro
 .safercarsearch.com
 .safety.west.com
 .sagcoreedge.com
@@ -8879,6 +8890,7 @@
 .ukjlox.topbusinessclass.com
 .uldjz.gerberchildrenswear.com
 .ulink.cc
+.ulqwsbohmzooh.online
 .ulrro.cleanskinclub.com
 .um.idx.sh
 .umami-cn1-20261019.northcentralus.cloudapp.azure.com
@@ -9365,6 +9377,7 @@
 .yhyonread.com
 .yingt.fun
 .yingxiao.ximalaya.com
+.yinmorbus.com
 .yjbbefafnukqy.com
 .yjpzkodmyavyz.online
 .yjpzqw.jackjones.com
@@ -9422,6 +9435,7 @@
 .zgm1.com
 .zgmsc.dyson.com
 .zgo964pmx5r5kh6f.rest
+.zgufqqyryecyj.online
 .zgzxs.weathercn.com
 .zhhlbgtwrulfi.com
 .zhldb.hushcrib.com
@@ -9467,6 +9481,7 @@
 .zurjxe.armine.com
 .zvaut.trendytransfers.com
 .zvhjk.petite-plume.com
+.zwbodmccixhnx.space
 .zwcobi4zhtqg9keo9139.tlf1lthzufjvkhr5kqo.cyou
 .zwszd.drzenovia.com
 .zzmah.ranchjacksonhole.com

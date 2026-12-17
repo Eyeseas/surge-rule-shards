@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .01counter.com
@@ -423,6 +423,7 @@
 .alfeza.vueling.com
 .alga9frog.com
 .alhpdp.petsupplies4less.com
+.alicheldackers.com
 .alive-airport.com
 .aliverock.pro
 .alkiss.softsan.de
@@ -2114,6 +2115,7 @@
 .dp.idealista.com
 .dpmsrv.com
 .dpudph.hawooo.com
+.dpurwchphqgqv.website
 .dqxvxkxioqrvx.space
 .dragate-in-dc.heytapmobile.com
 .dragonbats.com
@@ -2445,6 +2447,7 @@
 .eyhyvj.asiatours.de
 .ez2q38b1ik.com
 .ezoeyd.planetahuerto.pt
+.ezuqoaxakaklr.website
 .f.a23.in
 .f.kv4tzec84ouiv6.cfd
 .f1.estilomma.com
@@ -3374,6 +3377,7 @@
 .hxpkkrsvieztv.online
 .hxvrvjts.e-byte.gr
 .hyibby.lampen24.be
+.hypvclgvuviuq.website
 .hyraxestriced.rest
 .hzhepy.lojaiplace.com.br
 .hziob.gooutdoors.co.uk
@@ -3549,6 +3553,7 @@
 .infraep.direca.ro
 .ingest.t3.codes
 .ingress.movogo.io
+.inleistkiszdj.site
 .inlog01.hket.com
 .innae.mftstamps.com
 .innovatedating.com
@@ -3597,6 +3602,7 @@
 .irs.iperceptions.com
 .irs03.com
 .irxoiu.iglucruise.com
+.irydxyrhbilvn.site
 .ispuxelmvitav.space
 .isyght.lensa.ro
 .itag.increazy.com
@@ -3677,6 +3683,7 @@
 .journey.junglegym.com
 .joybangla.itsa1shop.com
 .jpanvzlapaijp.space
+.jpbszplfbscgj.site
 .jphcie.thelittlegreenbag.de
 .jqegv.lngvty.in
 .js.bju888.com
@@ -3701,6 +3708,7 @@
 .jxreqj.agentprovocateur.ru
 .jygfle.milaowen.com
 .jzgfhr.nordicnest.com
+.jzjaonvsphmbi.space
 .jzprtb.1stdibs.com
 .k.clubmed.co.za
 .k.evergreenepoxyflooring.com
@@ -5288,6 +5296,7 @@
 .online.rwdls.com
 .onsbir.paul-valentine.com
 .oopt.norauto.it
+.ootogjssagsnn.space
 .opalcut.com
 .opcbtzgv.direct-optic.it
 .open.e.kuaishou.cn
@@ -5383,6 +5392,7 @@
 .parpalhaunchy.cfd
 .parrot.lovably.com
 .parserskiotomy.com
+.partesacanthi.click
 .partner.avetour.cz
 .partner.cbdcko.cz
 .partner.cebia.cz
@@ -5460,6 +5470,7 @@
 .pheasant.sonistaging.com
 .phidonatome.com
 .pho.heo69.name
+.phoningnapoo.rest
 .phonydepth.com
 .phukienthoitranggiare.com
 .phve.dila.gouv.fr
@@ -5678,6 +5689,7 @@
 .qofqc.oemrimshop.com
 .qpgdg.cheapfood.co.uk
 .qpijaslke.in
+.qpkykbcrykyjl.website
 .qpzatnzop.com
 .qqajwf.smartbuyglasses.jp
 .qqjrmpme.partridgepoint.ca
@@ -5926,6 +5938,7 @@
 .ryivqamowwxxlk.com
 .rypebb.icu
 .rzgkohdkjtxhn.site
+.rzsfjutxpfwvy.online
 .s.360.cn
 .s.abuelocomodo.com
 .s.advantageclicks.net
@@ -6755,6 +6768,7 @@
 .spark.thelyst.com
 .sparkgoal.com
 .sparrow.uitvaartzorg-vanraemdonck.be
+.spbdkiohsfaov.online
 .specialkayak.com
 .spellknight.com
 .spiceacorn.com
@@ -8295,7 +8309,6 @@
 .telemetry.nav.no
 .telemetry.phenixrts.com
 .telemetry.transcend.io
-.telemetrydeck.com
 .tempowraps.com
 .tenaciousd.zeeprime.com.br
 .tepwxt.bonescoffee.com
@@ -8950,6 +8963,7 @@
 .umami.vidup.to
 .umbonalplashet.com
 .umhhodwadqeo.com
+.umvgapsyxpbcj.site
 .un1.lawyernet.cn
 .unami.area0.tech
 .uncanny.marvelhq.com
@@ -8991,6 +9005,7 @@
 .uwetid.apposta.com
 .uwoaptee.com
 .uxdse.sugarshape.de
+.uybtuqphvoirv.site
 .uynviwrmfh.com
 .uyrcbgmxblxqt.website
 .uzghm.hufworldwide.com
@@ -9076,6 +9091,7 @@
 .vividtomato.com
 .vkgfvg.sanitairwinkel.be
 .vkioxtafga.in
+.vkvmvsyhpmwqd.online
 .vlmjm1.com
 .vltlk.com
 .vlzad.gsfcarparts.com
@@ -9254,6 +9270,7 @@
 .wizardbuck.com
 .wlkojk.orange.ro
 .wmst.custosmonitoring.com
+.wnqvvcfcafpka.space
 .woclgf.buy123.com.tw
 .wokowicapons.com
 .woodstock.viessmann.com.au

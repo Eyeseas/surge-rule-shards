@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .011qt7cln.com
@@ -435,6 +435,7 @@
 .alertgraph.com
 .alg.maximizd.com
 .alldatalabs.com
+.allooparmack.com
 .allyes.com
 .allyes.com.cn
 .almeidanascimento.anunciojuridico.com.br
@@ -953,6 +954,7 @@
 .beacon.cdnpure.com
 .beacon.nc-net.or.jp
 .beacons.mediamelon.com
+.beamletunttrodcuchan.cfd
 .becci.adoreyourskin.co.uk
 .bedpansopitehalma.cfd
 .bedywv.uzumarket.co.kr
@@ -1053,6 +1055,7 @@
 .bnc.citylink.ro
 .bngpop.com
 .bntqv.axparis.com
+.bnudvbnkebtzp.online
 .bnxmbfmkxylti.space
 .board.rottne.com
 .boatsbuilding.com
@@ -2070,6 +2073,7 @@
 .devestseiren.com
 .devlinks.slicepay.in
 .devsms.capgemini.adobesandbox.com
+.dewwormyoni.com
 .dfanalytics.dealerfire.com
 .dfdghrgb.restaurantkoed.dk
 .dfgh.menjarpithaghor.com
@@ -3884,6 +3888,7 @@
 .lack4skip.com
 .ladsp.com
 .laguneelemong.com
+.laivue.xyz
 .lakesecure.com
 .lalala.geenstijl.nl
 .lamartinecapi.reformadigital.org
@@ -5196,6 +5201,7 @@
 .nlpd.leselfes.com
 .nlpd.newwork-hr.ch
 .nlpd.visuel.ch
+.nlrumpgvgrrs.com
 .nmptb.euvou.events
 .nmvniwslrprun.space
 .nnivvr.zimmo.be
@@ -5478,7 +5484,6 @@
 .payingisurus.com
 .pbcs.decider.com
 .pbfxgigzm.com
-.pbjs-stream.bydata.com
 .pbox.no.photobox.com
 .pbox.photobox.at
 .pbox.photobox.co.uk
@@ -5665,6 +5670,7 @@
 .pyntbz.icu
 .pyramid48.com
 .pzd.rakuten.co.jp
+.pzftjbzejdzue.space
 .pzjhx.bauhaus.is
 .q.mimir-mentor.com
 .q511.wpbf.com
@@ -6096,6 +6102,7 @@
 .see.yousoon.com
 .seemingservantreap.com
 .segredos.segredosdodireitodefamilia.com.br
+.seiningspanged.rest
 .selfishsnake.com
 .seniordynamic.com
 .sensor.emolm.com
@@ -6684,6 +6691,7 @@
 .sklup.trysourse.com
 .skt-asum.com
 .skylightdata.com
+.slashercampit.com
 .slbgqt.roll2learn.com
 .slbnf.levateyou.com
 .sleepoverlimitprofound.com
@@ -8082,6 +8090,7 @@
 .sweet.tokyodispatch.com
 .sweetradish.biz
 .swissinside.easyjet.com.edgekey.net.easyjet.com
+.swoonunbaste.click
 .swyuvk.hansonellis.com
 .sxjfhh.chillicothegazette.com
 .sxjfhh.floridatoday.com
@@ -9251,6 +9260,7 @@
 .wttd.madeleine.gr
 .wubenuerkipoh.online
 .wurst.leffis.de
+.wuwwgsrvcekbv.online
 .wvvw.infomigrants.net
 .ww1.net.home24.fr
 .www1.autopartscorner.com
@@ -9308,6 +9318,7 @@
 .xotwgy.ohmyschool.org
 .xowkrw.mundijeux.fr
 .xowvrusaouqvnx.com
+.xphzkptqmfsbm.website
 .xprt.waterfilterexpert.be
 .xpwetikktibzt.space
 .xqdwwj.medpeer.jp
@@ -9447,6 +9458,7 @@
 .zxc.maxihome.com.sg
 .zxuafe.fashionette.nl
 .zybveu.swappie.com
+.zyctyhixejivr.online
 .zyfhytcqui.com
 .zyme.fodzyme.com
 .zymicweanie.com

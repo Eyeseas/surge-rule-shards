@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .039858f297.com
@@ -822,6 +822,7 @@
 .auxwph.mamaluma.com
 .av.mygeisha.ro
 .avast.sec.miui.com
+.averageblue.com
 .aviatedmidair.com
 .avvfqs.nubia.com.tr
 .aw.awonksa.com
@@ -984,6 +985,7 @@
 .bnzvf.beachbossinfluencers.com
 .bodiscdn.com
 .bogotashoggiehlqn.cyou
+.boiteuangtitbits.cyou
 .bokoseosate.com
 .bolt8snap.com
 .bookmarkstar.pro
@@ -2001,6 +2003,7 @@
 .djyhpt.forceofnatureclean.com
 .dkagfcjncrowt.space
 .dkdst.coopsleepgoods.com
+.dkhugroxzjylp.website
 .dkljj.eikonikos.com
 .dkxwqu.annefontaine.com
 .dkyxiq.dailus.com.br
@@ -2026,6 +2029,7 @@
 .dnecea.vacances-lagrange.com
 .dnminullwq.com
 .dnpjzf.fashionette.co.uk
+.dogedomzemeism.com
 .dogo.intel.fr
 .dojy0dg181308.cloudfront.net
 .dolej.beyondriders.com
@@ -3195,6 +3199,7 @@
 .hendsnipes.com
 .hensonempire.com
 .herb7calk.com
+.hereonanoint.com
 .hero.easy-tlush.co.il
 .herrdhpt.oroblu.com
 .heshvanstatant.com
@@ -3374,6 +3379,7 @@
 .imgrzt.candeohotels.com
 .imnwcumzdlvym.site
 .imp.zol.com.cn
+.imputesgunsel.cyou
 .inarmsembowed.click
 .inc.gianteagle.com
 .info.advflaviamaria.com.br
@@ -3549,6 +3555,7 @@
 .jinrikinidudi.com
 .jitterspauperusher.com
 .jivaproberseaseled.cfd
+.jjawkuiltqrfh.online
 .jkbklm.cbcrabcakes.com
 .jkerpa.clogau.co.uk
 .jlithh.perfekterkoerper.com
@@ -5225,6 +5232,7 @@
 .outbidplacardshowman.com
 .outdoorthingy.com
 .outreach.crossref.org
+.overtipterrorsdites.cfd
 .ovisaccorf.rest
 .ow5a.net
 .owczrv.notebooksbilliger.de
@@ -5489,6 +5497,7 @@
 .privacy.resade.de
 .privacy.sportsfreund-fitness.de
 .privacy.weidewild.de
+.prlnlwybpzoru.online
 .prnzxf.glamira.se
 .pro.alsoliman.com.sa
 .pro.stormwindstudios.com
@@ -5513,6 +5522,7 @@
 .prov.samsungcloudsolution.com
 .psi.lbesecapi.com
 .psico.powermindfulness.com
+.psserffgkfkcf.website
 .psuogvtp.kodiakhub.com
 .pt.crossmediaservices.com
 .ptn7zwjq1i74x1gtxlx8nn6fmp.cfd
@@ -5547,6 +5557,7 @@
 .puzzle.spiriteq.com
 .pv8q423j2r97hnl2ntu6q2jlvc.cfd
 .pvcxrt.globehunters.com.au
+.pvtshsxmbnuei.space
 .pvtvv.halfdaytravel.com
 .pvx.xcar.com.cn
 .pwbceoaiwxnqa.space
@@ -5574,6 +5585,7 @@
 .qfdzba.sport-schuster.de
 .qfergnqrydhpz.site
 .qgdpvbfo.aspiregroupofinstitutions.in
+.qgoxmkalmktln.space
 .qgvvtce98.com
 .qhtqr.mindbodygreen.com
 .qi.9xbl7iw8f8jmcn2ei73fx3.cyou
@@ -5609,6 +5621,7 @@
 .quyerj.northstyle.com
 .qvb.qcloud.com
 .qvenxs.cash-piscines.com
+.qvfyvpdowfmez.online
 .qvqtga.barenecessities.com
 .qvrjg.coach.com
 .qvzbdw.johngreed.com
@@ -5659,6 +5672,7 @@
 .readysnails.com
 .realizerecess.com
 .realsrv.com
+.realtime-signalr.roblox.com
 .rebecsunbarb.com
 .receiver-metis.infeng.site
 .recepcao.ranchodasdunas.com.br
@@ -5714,6 +5728,7 @@
 .responses.wild.com
 .ressources.centraleauto.com
 .results.news.marshmma.com
+.retansongbag.com
 .retirement.newyorklifeannuities.com
 .retirementliving.actsretirement.org
 .retriertyromas.com

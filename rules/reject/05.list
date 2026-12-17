@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .0.net.easyjet.com
@@ -138,6 +138,7 @@
 .79ssr9d244.com
 .7b455af0a3.dba1bc1fdf.com
 .7kyqz7yew.com
+.7neeyfec6lnh5lj3cuutebey6jmvprzol.rest
 .7tbs5iz3q6.com
 .7wrxo2xh.iriscreative.co
 .80juqing.com
@@ -373,6 +374,7 @@
 .agent.datadoghq.com
 .aggravatingoil.com
 .agiledata7.com
+.agilesrv.com
 .agility.cartoonnetwork.com
 .agl003.com
 .agl004.fun
@@ -381,6 +383,7 @@
 .agvinfo.kollmorgen.com
 .aheadpains.com
 .ahgvk.truthtreatments.com
+.ahhzabvhezimy.com
 .ahnrmb.topvintage.de
 .ahsolqaw.in
 .ahzygy.thesteelshop.com
@@ -495,6 +498,7 @@
 .analytics.float-in.pt
 .analytics.fly.io
 .analytics.folkca.com
+.analytics.funsites.app
 .analytics.fxonlinebanking.com
 .analytics.gastronoma-shop.nl
 .analytics.geniusapp.com
@@ -1104,6 +1108,7 @@
 .breathsfoamed.com
 .breezyiron.biz
 .brevruesometarocs.cyou
+.brewagestylersbyline.cfd
 .brighteroption.com
 .brmexrentacar.eccocar.com
 .broadensilkslush.com
@@ -1139,8 +1144,10 @@
 .bvtpk.com
 .bwj4.hrhibiza.com
 .bwtixtex.com
+.bxlvvljskchxu.online
 .bxtsmtolgicqe.website
 .bxumze.buckscountycouriertimes.com
+.bydata.com
 .byitnzwnzagds.website
 .byrniessilky.com
 .bytes.media
@@ -2335,6 +2342,7 @@
 .ehicdgehflpdct.com
 .ehpjcjbqoplgmm.com
 .ehucad.profmax.pro
+.eiidoeqthyqlk.site
 .eipuan.knockaround.com
 .eizkjvwiwwvnx.space
 .ejbbcf.finishline.com
@@ -3660,6 +3668,7 @@
 .infos.anzmortgagesolutions.com.au
 .ingress-baronn.ewp.live
 .ingress-comporellon.ewp.live
+.inilzbasplbsc.website
 .innity.net
 .innovation.derksbedrijfswagens.nl
 .innovation.nefkens.nl
@@ -5075,6 +5084,7 @@
 .mtrs.ameco.com.mx
 .mtuwxh.inmod.com
 .mtxyyn.florsheimshoes.ca
+.muggarreedits.click
 .multiwall-ads.shop
 .multiww.com
 .mundi.yandurox.com
@@ -5847,6 +5857,7 @@
 .rgjeqr.europcar.fr
 .rgtm.agentlaunchhub.com
 .rgtm.penez.be
+.rgwxkutftfnsb.site
 .rh.grupoocq.com.br
 .rhinoceros.codeagain.com
 .rhinoceros.krieger.io
@@ -8282,7 +8293,6 @@
 .tek3shnfk.com
 .tel.telegraaf.nl
 .telemetry.boxt.co.uk
-.telemetry.bydata.com
 .telemetry.goodlifefitness.com
 .telemetry.reembed.com
 .telemetry.sentara.com
@@ -9446,6 +9456,7 @@
 .z737.thestar.com
 .zahlenbitte.jmwiarda.de
 .zahyqcrd.goboat.dk
+.zaswrahuvvru.in
 .zbafh.elevenaustralia.com
 .zbeh6v9jj.com
 .zbphp.sqairz.com
@@ -9494,6 +9505,7 @@
 .zrbcnamaiaaxq.site
 .zrw1.destinia.jp
 .zscts.pravana.com
+.zsyoqmtpsguex.website
 .ztd.dds.microsoft.com
 .ztqnls.lojasrenner.com.br
 .ztrkgt.bathwaredirect.com.au

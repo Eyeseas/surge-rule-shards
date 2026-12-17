@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .0.myikas.com
@@ -333,6 +333,7 @@
 .adscienceltd.com
 .adsfloow.net
 .adsgard.aprod.scopely.io
+.adsgravity.io
 .adshows.21cn.com
 .adsmarch.online
 .adsmind.gdtimg.com
@@ -821,6 +822,7 @@
 .atc.moveafit.com
 .ati.sazkahry.sk
 .atomex.net
+.atreticnerdstandour.cfd
 .attend.futureenterprisenetworks.com
 .atti.com
 .atticassets.com
@@ -952,6 +954,7 @@
 .bfxytxdpnk.com
 .bfzikn.l-wine.ru
 .bgfhfst0.ihr.eu
+.bghhzvylzzbcb.space
 .bgmuvv.softbankselection.jp
 .bgp.co
 .bgsgu.whitleyspeanut.com
@@ -2063,8 +2066,10 @@
 .dgoviv.freeriderco.com
 .dgsml.setactive.co
 .dh0c1bz67fuho.cloudfront.net
+.dhaeonisms.com
 .dhatucnhe.in
 .dhmjikiixeq.com
+.dhobyindiumscatha.cfd
 .dhpjhrud.skidresor.com
 .dhqpj.everydayreliefhub.com
 .dhrcd.yepoda.fr
@@ -2441,6 +2446,7 @@
 .eventsink.api.redbee.live
 .everesttech.net
 .evhuzs.dansommer.nl
+.evokeschistsdigmeat.cyou
 .evthz.maisonmiru.com
 .ewcipwzjnfgoe.website
 .ewe.loudcrowd.com
@@ -2456,6 +2462,7 @@
 .experience.rochesterregional.org
 .experiences.cibc.com
 .experiment.pixverse.ai
+.expertcaterers.com
 .explore-dev.agilent.com
 .explore.firstnet.com
 .exqrzl.evcloset.com
@@ -3751,6 +3758,7 @@
 .keelsongluing.cyou
 .keeper.fs1inc.com
 .kemqwb.footway.de
+.kentleflash.com
 .kenya.pejsepower.dk
 .keyade.fr
 .keyholedingy.com
@@ -3767,6 +3775,7 @@
 .khimxz.shoesforcrews.com
 .khohn.skyhighpartyrentals.com
 .kighmh.nelson.nl
+.kiieoijxelipb.space
 .kilqg.drinkzyn.com
 .kimberlite.io
 .kingdompoongee.com
@@ -4213,6 +4222,7 @@
 .log.aliyuncs.com
 .log.bandi.so
 .log.dzen.ru
+.log.elementagames.com
 .log.gobankingrates.com
 .log.gomlab.com
 .log.jd.com
@@ -5331,6 +5341,7 @@
 .outsidevibe.com
 .ovatelyfatimid.com
 .ovkgvd.mgprojekt.com.pl
+.ovofagdhgjqqx.site
 .ovzxhc.meritocracy.is
 .owlsr.us
 .owltin.com
@@ -5526,6 +5537,7 @@
 .pointbugs.rest
 .poirot.custommade.com
 .pokiestsyphon.cyou
+.polyoloolakan.click
 .poqaskxumugko.online
 .poralscarpehilts.cyou
 .portal.nurseflix.com.br
@@ -8234,6 +8246,7 @@
 .testing.e2e-personalisationche2.e2e.cjmadobe.com
 .testreferral.upay.lk
 .tesvxehmqqqcl.space
+.tetchgags.rest
 .tetd.douglas.es
 .text.mitarbeiterangebote.at
 .text.mitarbeiterangebote.de
@@ -8676,6 +8689,7 @@
 .tricity1.bringbackyoursmile.com
 .trifleaswing.cyou
 .trilledlorummimbars.cfd
+.triplcoolant.cyou
 .triplewhale-pixel.web.app
 .trk.a-dsp.com
 .trk.alphabet.es
@@ -9382,6 +9396,7 @@
 .zlolhl.3dnews.ru
 .zltqrh.icu
 .zml-apm-prd.dbv4.noncd.db.de
+.zmlyltflfjpdn.site
 .zneerf.ixtem-moto.com
 .znq.pinewood.eu
 .znq.webflower.se
@@ -9402,6 +9417,7 @@
 .zrmfpg.pathogenpro.com
 .zrraksfxccuop.online
 .zsjhk.babybrezza.com
+.zsujnaquvmknf.website
 .ztsfl.blnklebl.com
 .zugcc.rotita.com
 .zutdhkwkm.com

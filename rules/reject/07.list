@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .005ad66f1d.com
@@ -904,6 +904,7 @@
 .bdasd.chdbook.cn
 .bdjs.guangyuanol.cn
 .bduhaq.ateliergs.fi
+.bdvdeygkhsadw.website
 .bdvmetricas.banvenez.com.ve
 .be.slowmographer.co
 .be003db719.43d9074353.com
@@ -919,6 +920,7 @@
 .bef77.com
 .behave.noen.at
 .behave.sn.at
+.beingravers.cyou
 .bellsshutoku.com
 .best-video-app.com
 .bestboundary.com
@@ -1244,6 +1246,7 @@
 .citizenship.quantresear.ch
 .cityadspix.com
 .citydsp.com
+.civorymellate.com
 .cj2550.com
 .cjbdme.conquer.org
 .ck.am-qualitaetsmatratzen.ch
@@ -2250,9 +2253,11 @@
 .efjsvt.patyka.com
 .efpec.athleticgreens.com
 .efsqwi.krueger-dirndl.de
+.egbdvmytzqtih.com
 .egbtcf.shilton.fr
 .egdos.accesscaptive.com
 .eggrecipe.com
+.eglinghistrio.rest
 .egvemw.aboutyou.ee
 .ehkyqsuth.com
 .ehonf.zivohealth.in
@@ -2554,6 +2559,7 @@
 .flacasp0.tranquilpinnacle.com
 .flapperexhedra.rest
 .flash.cn
+.flayburelly.com
 .flog.pressplay.cc
 .floreatkinases.cfd
 .flow.ers-gmbh.com
@@ -2850,6 +2856,7 @@
 .gss.skatepro.si
 .gsyegj.shatura.com
 .gt.drink-mana.de
+.gtfphkejfimwz.space
 .gtg.cargoloop.com
 .gtg.sectoralarm.fr
 .gtm-manuais.nanymotacursos.com.br
@@ -3350,6 +3357,7 @@
 .homedjupon.click
 .honboauxzpzs.com
 .honeybulb.com
+.horasavulses.cyou
 .hotpotato.karmawellnesskitchen.com
 .hotupgrade.hpplay.cn
 .hpciqaaqucojb.com
@@ -3666,6 +3674,7 @@
 .iwlnpw.claudiepierlot.com
 .iyrvomabqnqdo.online
 .izavztlazjjdi.website
+.izdqjwkgioinb.site
 .izeczulkfstho.site
 .izgmr.medisave.co.uk
 .izozvlzewnhhu.online
@@ -3704,6 +3713,7 @@
 .jijolbmikj.in
 .jitsu.ixbt.com
 .jiujpc.asgoodasnew.fr
+.jj0vthns6k.com
 .jjjjaaasss.com
 .jjkfimmlqbfoj.space
 .jjktfyqbzmnms.website
@@ -4297,6 +4307,7 @@
 .lumen.franceia.com
 .luumhi.whatonearthcatalog.com
 .luxformula.com
+.luxulgxiguybb.website
 .luxuriousfrownbagful.com
 .luyten-98c.com
 .lvidqa.unisportstore.de
@@ -5830,6 +5841,7 @@
 .rook.clarify.io
 .rottencycle.com
 .route.fotosemeins.nl
+.routesdeepish.cfd
 .rover.powerpeptides.us
 .royalsweeper.com
 .rpdata.mapadelareconquista.online
@@ -5888,6 +5900,7 @@
 .ry0.rythmefm.com
 .ry51w.cn
 .rybbit.sg-app.com
+.rzecaebbmdfrz.site
 .s.acceleratedagency.com
 .s.adreload.net
 .s.antaestudio.com
@@ -9009,6 +9022,7 @@
 .v1.tetesantos.com.br
 .v4gtm.lucascalado.com.br
 .v4hxv1tw0.com
+.v57ujb9puiy3mcg7y48etyk9c.rest
 .vafgzumryb.in
 .value.kfcu.org
 .variationconfused.com
@@ -9225,6 +9239,7 @@
 .windsplay.com
 .wister.biz
 .witasix.com
+.withoutmoetlairy.cfd
 .wizardunstablecommissioner.com
 .wjcfl.memobottle.com.au
 .wkmvmh.apress.com
@@ -9371,6 +9386,7 @@
 .yashi.com
 .yast.rutube.ru
 .ycmuhjrt.ukboost.com
+.ydmfiquboahcl.online
 .ydtzzw.tuttonapoli.net
 .yebvpc.gardengoodsdirect.com
 .yeld9auto.com
@@ -9486,6 +9502,7 @@
 .zrkqjswk.mylowcostpower.com
 .zrpfi.cheershealth.com
 .zsasvs.hey.car
+.zsephah.click
 .zshtyk.babyboutik.pl
 .zswbl.buildabear.com
 .ztarkm.johnnie-o.com

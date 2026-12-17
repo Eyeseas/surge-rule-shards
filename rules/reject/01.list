@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T08:49:22.574Z
-# Size: 151336
+# Last Updated: 2026-12-16T23:25:36.605Z
+# Size: 151572
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:cryremzB0_8C1RcGs02r8EQlX9D3DOvW59zPDaemmlc$
+# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
 # 
 # EOF ##################
 .003store.com
@@ -1318,6 +1318,7 @@
 .cmp.lavie.fr
 .cmp.myaudi.be
 .cmp.seatfinance.be
+.cmvgisitaslsd.online
 .cname-aa.staffservice-engineering.jp
 .cname.kyusai.co.jp
 .cname.mebiusseiyaku.co.jp
@@ -2143,6 +2144,7 @@
 .ducoa.inthecompanyofdogs.com
 .duelf.xstanceinsoles.com
 .duepose.com
+.dukkerpunkin.rest
 .dumpster.cam4.com
 .dunnitecandleworths.cyou
 .duqxys.gino-rossi.com
@@ -2168,6 +2170,7 @@
 .dwh3rjyzxj.com
 .dwmmvolwvpazzn.com
 .dxrkvm.cheryls.com
+.dzfocgtxql.com
 .dzpk40da28.com
 .dztde.modernethanolfireplaces.com
 .dzyvx.maebe.co.uk
@@ -3271,6 +3274,7 @@
 .historicalbeam.com
 .hit.c97.org
 .hiuplq.flashscore.pl
+.hixz8po6ui9t3pq8v.cfd
 .hjywyh.joyment.co.kr
 .hkcciq.westfaelischer-jobanzeiger.de
 .hlggpgruglizv.website
@@ -3556,6 +3560,7 @@
 .international.hqts-group.com
 .internet.degoo.com
 .intr.naymish.com
+.invertsmuth.com
 .invitae-marketing.labcorp.com
 .invite-sandbox.ritual.co
 .invite.entrylevel.net
@@ -3581,6 +3586,7 @@
 .ixnynf.yellohvillage.es
 .ixrzwf.decathlon.be
 .iy0keh7qj7.com
+.izkec4l744l7pvx5yjg5zp9rm6rjexlk9x.rest
 .izqwtnollhwby.website
 .j3fx89vfol1cv851t.cfd
 .j93557g.com
@@ -3666,6 +3672,7 @@
 .juajrqhbiziny.space
 .jubilantglimmer.com
 .jubilanttempest.com
+.juihmbpgedcxr.site
 .justerscramel.com
 .juvenileconstant.com
 .jvpipr.hometogo.se
@@ -4254,6 +4261,7 @@
 .lqbinr.locker-room.co.kr
 .lqklml.amikado.com
 .lqkuq.viphaircare.com
+.lqpgqbtafi.com
 .lqxjrk.fbs.com
 .lrjnbf.sabon.co.jp
 .lrlzb.mishimoto.co.uk
@@ -5967,6 +5975,7 @@
 .satarget.npubank.com.au
 .satienolesseeclaques.cfd
 .sayinnovation.com
+.sayooqhgsxntj.online
 .sbikm.mercimamanboutique.com
 .sbvpn.gshock.com
 .sc.bausep.de
@@ -7844,6 +7853,7 @@
 .sub.tyxstudios.com
 .sub.unichrom.hr
 .subag.freexxxbase.com
+.subahsovert.click
 .subdomein.stoneybracelets.nl
 .subscribe.experience-vpr.css.ch
 .subscriptions.opentext.com
@@ -8861,6 +8871,7 @@
 .vhs.videoschangereality.com
 .vi.adviso.ca
 .vibeaconstr.onezapp.com
+.videcationfilets.cfd
 .video-dsp.pddpic.com
 .videosprofitnetwork.com
 .view.7vibesjourney.com
@@ -9108,6 +9119,7 @@
 .wtmohwtnafrbo.site
 .wtroovmmh.com
 .wttd.madeleine.co.uk
+.wtuwgbjrkj.com
 .wtyhd.watikiwaterpark.com
 .wusmgwhm.watchesof.com
 .wvhyqzwryckie.site
@@ -9155,6 +9167,7 @@
 .xiaoshuoyun.cn
 .xiemvu.mecalux.es
 .xinvry.londonnori.co.kr
+.xirmutvuroj.in
 .xjamtdyndy.com
 .xjnbh.visitsparksocial.com
 .xksrgsejk.com
