@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T23:25:36.605Z
-# Size: 151572
+# Last Updated: 2026-12-17T21:11:09.291Z
+# Size: 151744
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
+# $content-hash-v1$:hnEQOFuCgl2k3FhhlobE9tGv2jw14f4lYRbJQs9UyDI$
 # 
 # EOF ##################
 .0.net.easyjet.com
@@ -244,7 +244,6 @@
 .abufc.moroccanoil.com
 .abyss.by-hela.com
 .academia.academiadodiagnostico.com
-.acbsygadxq.com
 .accbzhvqbvyrh.space
 .accomplishedpersuadedprinter.com
 .accounting.frbservices.org
@@ -689,6 +688,7 @@
 .api.gipinheirosc.com
 .api.gourmaze.co.uk
 .api.granasegura.com.br
+.api.haobird.site
 .api.hnperformancedigital.com.br
 .api.horizontesfinanceira.com.br
 .api.imdb.us-east-1.prod.mario.imdbtv.amazon.dev
@@ -966,6 +966,7 @@
 .bbyqrubxbzdxq.site
 .bca-news.com
 .bckue.boobiesuperfoods.com
+.bcnoljdpyvkom.space
 .bcpce.blenderseyewear.com
 .bcqdnvdfodwvu.space
 .bd1-china.6789.com
@@ -989,11 +990,11 @@
 .beancontrol.com
 .beats.churchdesk.com
 .beautylulu.com
+.beavgngapuihb.website
 .bedcaseflexohusheen.cfd
 .bedmz.mercimamanboutique.com
 .beer2s.millerbrewing.com
 .begoniaflora.com
-.begraindodder.cyou
 .behearbkpt.com
 .behubuljploem.online
 .benn8bord.com
@@ -1059,6 +1060,7 @@
 .bluebirdteam.com
 .bluepanda.contorion.de
 .bluevinebooks.com
+.blushestrap.rest
 .bm.bax-shop.be
 .bmbzt.smashcreate.com
 .bmcdn5.com
@@ -1110,6 +1112,7 @@
 .brevruesometarocs.cyou
 .brewagestylersbyline.cfd
 .brighteroption.com
+.brightsguildcyclian.cfd
 .brmexrentacar.eccocar.com
 .broadensilkslush.com
 .brotherslocket.com
@@ -1127,7 +1130,6 @@
 .buballmighty.com
 .bubblywater.biz
 .buddhiknutty.com
-.bufvrxymutjwx.online
 .bug.onlinedating.de
 .bugjyl.jkattire.co.uk
 .buildbilled.com
@@ -1170,6 +1172,7 @@
 .c.x.oanda.com
 .c041a.lovisa.sg
 .c041a.lovisajewellery.eu
+.c0a2319282.com
 .c2y82fkyv.com
 .c5i6rfwyf.com
 .c783.fastcompany.com
@@ -1481,7 +1484,6 @@
 .counter.ukr.net
 .counter1.fc2.com
 .countvoncount.goguardian.com
-.cousinyschistolive.cyou
 .coviyr.modafurnishings.co.uk
 .covpt.theprobar.com
 .cowgirlguestenmanzas.cyou
@@ -2212,6 +2214,7 @@
 .dvlbdb.onahotels.com
 .dvlmn.swolverine.com
 .dvrxgs.fc-moto.de
+.dvsbfzhxfiquh.online
 .dvser.china.com
 .dw85st0ijc8if.cloudfront.net
 .dwga.4kids.rs
@@ -2321,6 +2324,7 @@
 .edge.treehousetv.com
 .edge.utekos.no
 .edoanta.wevo.se
+.edplotwooing.click
 .edt.ellis.digital
 .edu.notchupacademy.com
 .eehsd.cyclegear.com
@@ -2425,7 +2429,6 @@
 .eppsvcbmvtkde.online
 .eq-tracking.d-marketing.jp.ricoh.com
 .eqbzuv.lentesworld.com.mx
-.eqhqnbjk.com
 .eqrqq.brilliance.com
 .equilist.raj-ohlavek.cz
 .era.easyvoyage.com
@@ -2768,7 +2771,6 @@
 .gatetemene.rest
 .gateway.nextlevelracing.com
 .gateway.start.moniti.app
-.gauppqextqqnf.space
 .gawayez.e-postserv.com
 .gblwebcen.com
 .gbs.aquariumspecialty.com
@@ -2951,6 +2953,7 @@
 .greasysquare.com
 .great12.org
 .green-griffin-860.appspot.com
+.green-top.pro
 .grippingdelay.com
 .groc.press
 .grouchy-formal.pro
@@ -3712,6 +3715,7 @@
 .irqewz.vilebrequin.com
 .isletahumilis.click
 .it.leggidellamagia.com
+.italianrawer.cyou
 .itkdlu.howrse.co.uk
 .itkdlu.howrse.pl
 .itpqckagkorfo.space
@@ -3773,6 +3777,7 @@
 .join.haha.me
 .join.kloaked.app
 .join.vtail.co
+.jokhscztobxaen.com
 .jopls.fromourplace.fr
 .josqdb7jn4.com
 .jotoxs.osnabruecker-jobanzeiger.de
@@ -3969,6 +3974,7 @@
 .lednews.powerint.com
 .lefkvi.sanpou-s.net
 .legacyportal.nettvservices.com
+.legpullgreesemimer.cfd
 .leo-common.hepsiburada.com
 .leppq.northbrevardfuneralhome.com
 .lethalwhosis.com
@@ -4313,7 +4319,6 @@
 .loom.namat.io
 .loopmeedge.net
 .lord.piercingxxl.pl
-.loughstrenailoory.cyou
 .loutremyth.com
 .lovely.adforpv.site
 .lowfly.pro
@@ -5117,7 +5122,6 @@
 .n5eni8hqrzv99cv3zm5xw2cpq.rest
 .na.beautiscentbd.com
 .namdableed.com
-.nappienashira.cyou
 .national.parksnerd.com
 .naupsithizeekee.com
 .navigator-analytics.tweakwise.com
@@ -5204,6 +5208,7 @@
 .nomsc.kpn.com
 .nonfactbrooder.rest
 .nongreysancy.click
+.noobstriker.com
 .noor.jannexa.com
 .nordics.biotics.no
 .nos.nosepinpalace.com
@@ -5318,7 +5323,6 @@
 .om.goarmy.com
 .om.neimanmarcus.com
 .om.symantec.com
-.omberhymenia.cyou
 .omn.rockwool.by
 .omni.bluecrossma.com
 .omni.deloittenet.deloitte.com
@@ -5533,6 +5537,7 @@
 .pippio.com
 .piquantvortex.com
 .piranha.jsmobiledev.com
+.pivqkudaln.in
 .pix.gfycat.com
 .pix.telekom.com
 .pixel-config.reddit.com
@@ -5591,7 +5596,6 @@
 .pps.mycard.com.au
 .ppyflc.uniformnext.com
 .pr.cision.ca
-.pramshaemin.com
 .prawn.lionsmouth.digital
 .prbii.rugs-direct.com
 .prd-collector-platform.ex.co
@@ -5670,6 +5674,7 @@
 .pvn.rewe.de
 .pwk.tweedekamer.nl
 .pwtftm.shingaku.mynavi.jp
+.pwtreetampicuris.cyou
 .pyrkxp.novafotograf.com
 .pywiia.lfmall.co.kr
 .q0losid.com
@@ -5723,7 +5728,6 @@
 .qojhc.unique-vintage.com
 .qpirkeown.in
 .qppbh3z.im1m7xtl6krbfjfjx41.cyou
-.qpvrutah.com
 .qrvce.smallenginewarehouse.com
 .qsfklglwfpfmy.website
 .qskuub.elganovember.com
@@ -6135,7 +6139,6 @@
 .sedge.marines.com
 .seedv.juiceplus.com
 .seekingdreams.com
-.seethesslithy.click
 .segapi.splice.com
 .seginusnervier.click
 .segment-cdn.producthunt.com
@@ -7975,6 +7978,7 @@
 .sth.taibahospital.com
 .stiffgame.com
 .stifledavows.click
+.stintidoteabedew.cfd
 .stisoehfehdlnv.com
 .stjkcxsematcz.online
 .stjoe.psjhealth.org
@@ -8332,6 +8336,7 @@
 .thirdrespect.com
 .thrmqlbahelxi.site
 .thruvhosts.click
+.thtdrmrymewbv.website
 .tiffanysatchel.cyou
 .tiffinawalt.com
 .tim.webtim.si
@@ -8341,6 +8346,7 @@
 .tiq.asrnl.com
 .tirkulve.pharmacyyou.com
 .titlikebifrostwiddy.cfd
+.tivan.video.yahoo.com
 .tj.51jplingshi.sbs
 .tjj.com
 .tjkun.hellobatch.co
@@ -9384,6 +9390,7 @@
 .xzkhpowjz7wty329.cfd
 .y000.wyff4.com
 .y3yuih3s1.com
+.y6a7ap3io3.com
 .y6p7022ep4.com
 .y7yxmr4j5wjertul2wt7hr9kpgly4o.cfd
 .y88znrorlk3z4v2fku.cfd
@@ -9424,6 +9431,7 @@
 .ymuoyc.capriche.es
 .ymvhnxcaanmuy.site
 .ynpsubtm.com
+.yoficlabsrqmv.site
 .yoscae.lottechilsung.co.kr
 .youngdawn.com
 .yoursolution.electrified.averydennison.com
@@ -9438,6 +9446,7 @@
 .yughvwkdapzwy.site
 .yummylink.funcapital.com
 .yvjiqp.gemer.jp
+.ywdgngjlmasbo.space
 .ywrcqa.wfmynews2.com
 .ywrcqa.wqad.com
 .ywrcqa.wthr.com

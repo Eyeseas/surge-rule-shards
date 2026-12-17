@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-16T23:25:36.605Z
-# Size: 151572
+# Last Updated: 2026-12-17T21:11:09.291Z
+# Size: 151744
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:eZVu26rmUx2FRtymoFzJg4YQojqExBl2MSJPPJ2oTrY$
+# $content-hash-v1$:hnEQOFuCgl2k3FhhlobE9tGv2jw14f4lYRbJQs9UyDI$
 # 
 # EOF ##################
 .007bq3y7e5.com
@@ -74,7 +74,6 @@
 .2g8lomzrb.com
 .2linkpath.com
 .2m3vbczt5ix.4gmkf8pb7tnb7lio.cyou
-.2oznbwwxbwxlhb8o2tzizevu6uffxuvrp6948b.cfd
 .2smt6mfgo.de
 .3.bestdealwt.com
 .3.cjcp.cn
@@ -136,6 +135,7 @@
 .9e09x6pgkh.com
 .9ep0z3su1e.com
 .9ge9rc85r.com
+.9qmcggtqywx1krm.cfd
 .9tlfy3rrh.com
 .9z6p1shhsh.top
 .a.52zxw.com
@@ -335,6 +335,7 @@
 .adxhand1.name
 .adzmob.com
 .adzol.opticsforce.com
+.aegfuczprlcjb.online
 .aem.goinggoinggone.com
 .aem.golfgalaxy.com
 .aentcj.kingarthurflour.com
@@ -442,6 +443,7 @@
 .ambientdusk.com
 .ambifpskje.com
 .amethyst.zappos.com
+.aminitauts.com
 .amongstmask.com
 .amphibian.pinestc.com
 .amradmin.5173.com
@@ -515,6 +517,7 @@
 .analytics.greentoe.com
 .analytics.hamidkafian.com
 .analytics.hiventiq.ai
+.analytics.iatitools.com
 .analytics.idimex.de
 .analytics.infio.cz
 .analytics.innerworlddalailama.com
@@ -926,6 +929,7 @@
 .bbhgeb.imf-formacion.com
 .bbppg.ardmoor.co.uk
 .bbubuq.aftco.com
+.bbuydpkkokdzsn.com
 .bbyypnqu.com
 .bccas.anniesattic.com
 .bcwljq.batteryempire.de
@@ -1634,7 +1638,6 @@
 .d1zw8evbrw553l.cloudfront.net
 .d2a0tn74luqqde.cloudfront.net
 .d2fw3s7rfepszt.cloudfront.net
-.d2jgih9urxpa47.cloudfront.net
 .d2n5v45616cm6u.cloudfront.net
 .d2ovgc4ipdt6us.cloudfront.net
 .d2r2yqcp8sshc6.cloudfront.net
@@ -2253,6 +2256,7 @@
 .ea.voyage-prive.it
 .eagercandy.com
 .eagylmlymkcce.online
+.eaieyslauyhdc.online
 .earthsauce.com
 .easyjet.com.tpe.mediacentre.net.easyjet.com
 .easyjet.comei-elastic-test-amq-1a-083.edgekey.net.easyjet.com
@@ -2578,7 +2582,6 @@
 .finexcu.fmservice.com
 .fingerprinter-production.herokuapp.com
 .fipje.rosewe.com
-.fipjmbp8j2l9lf9he8e6y9oukzfg.cfd
 .fireworkcamp.com
 .first.nwcc.edu.au
 .first.vanboort.nl
@@ -2606,7 +2609,6 @@
 .flushingbeast.com
 .flvbj.peachay.com
 .fm-analytics.cloudbees.io
-.fmbzhectns.com
 .fmfrht.icu
 .fn-pz.com
 .fn.frontline-optics.com
@@ -3439,6 +3441,7 @@
 .hweiopvvxd.icu
 .hwuwbmjetohwl.online
 .hxbt.alading123.com
+.hxrjb49hmohnp3x4ju38.rest
 .hycpyd.efpfanfic.net
 .hye.comp.360os.com
 .hyena.fershad.com
@@ -3552,6 +3555,7 @@
 .impactserving.com
 .impactslam.com
 .impala.vnv.nl
+.in-appadvertising.com
 .in-pvuv.liangchenmei.com
 .in.upipr.co
 .inc.hightouchshop.com
@@ -4367,12 +4371,10 @@
 .lpm.convertnative.com
 .lpvgnb.mingwangknits.com
 .lpygsq.dorita.se
-.lqtxaxvnpa.com
 .lr1.larotonde.qc.ca
 .lrehgz.orix.co.jp
 .lreust.joshinweb.jp
 .lrmxfo.torgoen.com
-.lrorwzpayomsy.space
 .lrqzzi.ela.com.co
 .lrryom.24mx.nl
 .lruiz.iedm.com
@@ -4973,7 +4975,6 @@
 .mhp.fifojobs.de
 .microsite3.dylansnoddon.com
 .micxicpvpfiwr.space
-.midspanwheeze.click
 .mila.klike.ai
 .milanss.fastfloridadivorce.com
 .mim-event.mfg.macquarie.com
@@ -5763,6 +5764,7 @@
 .qrrhvh.propertyfinder.ae
 .qrx.cefnfforestflameskebab.uk
 .qsmtdjqc.finanzasparavivirtranquilo.com
+.qsoqcacpistsr.online
 .qsskp.legalinjuryadvocates.com
 .qsuhnxxdlrcoq.space
 .qtfjq.eatrotten.com
@@ -8306,6 +8308,7 @@
 .think.phdinc.com
 .thjhaj.zooart.com.pl
 .ti1nmd09a.com
+.tiburontubules.com
 .ticklesign.com
 .tidy.intel.cn
 .tidy.intel.de
@@ -8938,6 +8941,7 @@
 .umvtri.trenirkaren.sk
 .unaccountablepie.com
 .unfairgenelullaby.com
+.uniblepodgier.com
 .unjzcu.vita-mart.co.kr
 .unliveskol.cfd
 .unlock.plainbear.co.uk
@@ -9000,6 +9004,7 @@
 .vc.verbrauchercheck.org
 .vcypfn.readers.com
 .vdcgmp.dynamicstriking.com
+.veblrqpsbnqih.online
 .vecturedips.rest
 .vengefulgrass.com
 .veqvek.tsn.ca
@@ -9100,6 +9105,7 @@
 .wa.vodafone.nl
 .wa1.otto.de
 .waatch.nieuwsblad.be
+.wadzexkuhqini.online
 .wafoub.graindemalice.fr
 .wallopynobidg.site
 .wanmatures.com
@@ -9210,6 +9216,7 @@
 .wmcurwxrjc.com
 .wmqeznveapyfl.space
 .wnd2.destinia.cat
+.wnnxtssvjhuzgw.com
 .wnqymm.bgasc.com
 .woaldskathode.com
 .wokenwords.com
@@ -9300,6 +9307,7 @@
 .xodexz.distance.pl
 .xoxitt.icu
 .xqcsszesb.com
+.xqzgjoisdembi.online
 .xrgkir.distance.ro
 .xrnyhc.meil.kr
 .xrxaajtqeywoj.website
@@ -9328,6 +9336,7 @@
 .xzwtxo.nurse-senka.jp
 .y5kvsuy8wr7c.com
 .yadro.ru
+.yahkkiogwfxilc.com
 .yananebibuv.cc
 .yapsterdrafted.com
 .yardianalytics.com
@@ -9414,6 +9423,7 @@
 .zipcrypticbroadsheet.com
 .zipperxray.com
 .zispj.skinlaundry.com
+.zisrvsdncuqyo.space
 .zjejua.portmans.com.au
 .zjijuf.canlidershane.net
 .zkmhhr1fr79z.dictionary.basabali.org
