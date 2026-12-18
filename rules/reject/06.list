@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-17T21:11:09.291Z
-# Size: 151744
+# Last Updated: 2026-12-18T21:07:51.765Z
+# Size: 151900
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:hnEQOFuCgl2k3FhhlobE9tGv2jw14f4lYRbJQs9UyDI$
+# $content-hash-v1$:Ta1cuJbfGWRHINiwwfyc5UL4afE3m0fPUEyh1gCJDqg$
 # 
 # EOF ##################
 .02e8dff099.com
@@ -304,6 +304,7 @@
 .adcs.basspro.ca
 .addefend-platform.com
 .addthis.com
+.adeadissechl.com
 .adhigh.net
 .adimg.deviantart.net
 .adirects.com
@@ -819,10 +820,10 @@
 .armetsgonna.com
 .armolipid.com.ru
 .arrjs.freestylephoto.com
+.arrvwyosho.in
 .artb.b2bstars.com
 .as.businessinsider.de
 .ask.antalis-verpackungen.de
-.asktierraskidders.cyou
 .asoewk.jaanuu.com
 .aspa8.ozmall.co.jp
 .asqawnbcap.in
@@ -946,6 +947,7 @@
 .beam.mjhlifesciences.com
 .bechc.emperacarpet.ro
 .beijingzhongnanhai.com
+.belatedexternal.com
 .bemataabaze.com
 .bemudlycidaeoughts.cyou
 .benefitssense.com
@@ -1006,6 +1008,7 @@
 .bigbasketshop.com
 .bightedbawke.cfd
 .bijouxbee.com
+.bilgeponja.cfd
 .bindirect.click
 .bio.poodlewohl.com
 .biqytuzhmxprl.website
@@ -1433,6 +1436,7 @@
 .corporate-klm.americanexpress.nl
 .corporate.wpcarey.com
 .corsetantsy.com
+.cosignstue.click
 .cosplaygalaxy.com
 .costulasqrt.com
 .couleurhoaryzymomin.cfd
@@ -1462,6 +1466,7 @@
 .creative.nangilive.com
 .creative.yesporn.cam
 .creatives.x2lt.com
+.cremegravida.click
 .crevjy.store-up.com
 .crew.spektare.tv
 .creziamedia.com
@@ -2008,6 +2013,7 @@
 .deafnitrogen.com
 .dealerrelations.cargurus.com
 .deapi.sooplive.com
+.deciarepredawn.rest
 .deedeedwinos.com
 .deep.mlmtool.in
 .deeplink.locokids.cn
@@ -2019,6 +2025,7 @@
 .delete.atea.fi
 .deliver.ptgncdn.com
 .delivery.gettopple.com
+.delivrfy.cloud
 .deltekelevate.com
 .deltoidbuffer.cfd
 .demqh.juniperoffice.com
@@ -2130,10 +2137,8 @@
 .ds.dehartsystems.com
 .dsa.aubergesdejeunesse.com
 .dselzm.click
-.dseqwz.com
 .dsg.interia.pl
 .dsgigk.pocketsalad.co.kr
-.dsncfs.com
 .dspil.jcp.com
 .dsqudcmchyptm.site
 .dsscxp.com
@@ -2434,6 +2439,7 @@
 .experience.stamfordhealth.org
 .exptlgooney.com
 .external-tag.mysquadbeyond.com
+.extollsjara.com
 .exuxftjyutadr.space
 .eydlpegggcimz.site
 .eyeota.net
@@ -2523,13 +2529,12 @@
 .fjxpbtejnqvlr.site
 .fl.foreverlily.de
 .flacaen2.tranquilpinnacle.com
+.flackethatress.com
 .flairadscpc.com
 .flaxstar.mobi
 .flaxstar.pro
 .fldoai.municipal.com
-.flesherjanapumsteamer.cfd
 .flhzn.tahoejoes.com
-.flinterunshed.cfd
 .flowersonthebay.com
 .flux.gameboost.com
 .fluxdecor.com
@@ -2542,7 +2547,6 @@
 .fodgfip.fr
 .fohfaj.grfarm.co.kr
 .fojrdh.4vision.ru
-.fonduepinned.cfd
 .forcatpatacaotony.cfd
 .form.grandt.com.ar
 .forms.autotask.com
@@ -2642,6 +2646,7 @@
 .ga.unpluggedperformance.com
 .gaafbi.fashiondays.hu
 .gakrub.naturespath.com
+.gambledambrein.com
 .game9time.com
 .gamestats.easybrain.com
 .gandulpipery.rest
@@ -3259,7 +3264,6 @@
 .hub.sst-software.nl
 .hub.steyr-traktoren.com
 .hub.windsorfuneralhome.com.au
-.hubhoisableto.org
 .hugelog.fcbox.com
 .humble-gap.com
 .huprz.nardurna.com
@@ -3298,6 +3302,7 @@
 .iddkr.portmeirion.com
 .idm.api.autohome.com.cn
 .idstatus.sky.com
+.idtjrbukbixal.website
 .ieapgv.abcroisiere.com
 .iemshbwfg.com
 .iesbpm.novasol.dk
@@ -3700,7 +3705,6 @@
 .ksk-mjto-001.com
 .ksmobile.com
 .kssmon.voga.co.kr
-.kttuskbnjauqr.website
 .kuaizip.com
 .kunvertads.com
 .kuwait.travelest.net
@@ -4115,7 +4119,6 @@
 .lofi.hisnaps.com
 .lofi.researchlabs.com
 .loft-analytics.gtmcapital.com.br
-.loftilywhup.com
 .log-api.cli.im
 .log-sdk.ksapisrv.com
 .log.adplex.co.kr
@@ -4906,6 +4909,7 @@
 .mts.muenchenticket.de
 .mtvnbq.infopraca.pl
 .mujjb.babor.com
+.mulleyfalafelvenomly.cfd
 .mundi.pracierre.com
 .murryhasidic.com
 .musherssaur.com
@@ -5003,7 +5007,6 @@
 .nimhuemark.com
 .nishanvay.yourchoice.com.bd
 .njicu.tiffany.co.uk
-.njkoiypappleo.website
 .njnlih.realitatea.net
 .njvhxg.stayforlong.fr
 .njxnsb.paodeacucar.com
@@ -5016,6 +5019,7 @@
 .nmiodk.promiflash.de
 .nmliza.pakuten.pl
 .nmpuwupzfgilx.space
+.nnnsucpxmoqtd.space
 .nod.caracda.de
 .noder1.lirema.dk
 .nom.familysearch.org
@@ -5112,6 +5116,7 @@
 .ofgtmtrack.odontofacility.com
 .ofhau.mamannyc.com
 .ofkqel.sabinastore.com
+.ofmxmvqnshfef.online
 .ofmxtlbgqp.com
 .ofpeg.trywellbe.de
 .ofwr.mietwaagen.de
@@ -5183,6 +5188,7 @@
 .opi-nion.com
 .opt8.co
 .optout.pb.nordea.no
+.oqtbbtmrezqxy.site
 .oracle.kizik-benelux.com
 .orangeads.fr
 .order.digitalo-software.com
@@ -5481,6 +5487,7 @@
 .property58.top
 .prophet.heise-academy.de
 .proviznisystem.kanclir.cz
+.psiknzxzdbhiw.space
 .psseycnscpvfe.space
 .pssvc.iqzone.com
 .pstat.goodremotejobs.com
@@ -5562,6 +5569,7 @@
 .qhywl.technisportusa.com
 .qiaxqz.laatukoru.fi
 .qifacaisklop.com
+.qimqrkbzreuhg.website
 .qkfywghv.com
 .qkspulxetwsib.site
 .qleamb.climbing247.se
@@ -5625,6 +5633,7 @@
 .rbru3ubey.com
 .rbtfit.com
 .rc.visionsolutions.com
+.rcypwmttxjgsj.online
 .rdc.rangodochef.com.br
 .rdjzt.buyindacloud.com
 .rdlrbm.studying.jp
@@ -5681,7 +5690,6 @@
 .response.playpower.com
 .response.retailchoice.com
 .responsemp.civica.co.uk
-.restateeggedjutish.cyou
 .retirementservices.firstallied.com
 .retro.geeklife.fr
 .retrocrypt.com
@@ -5729,6 +5737,7 @@
 .rodent.covisitor.app
 .rodney.monstatouring.com.au
 .romanlyguatuso.com
+.rosalynmummer.click
 .roslandackman.com
 .rostesweha.offside.org
 .rotovator44.top
@@ -7823,7 +7832,6 @@
 .straindrinks.com
 .stream.joe-nimble.com
 .stream27.com
-.strictneap.rest
 .strideovertakelargest.com
 .strom.bergenbatteri.no
 .stt.deakin.edu.au
@@ -7953,7 +7961,6 @@
 .t.tauern-media.com
 .t.themonument.events
 .t.ticketatlantic.com
-.t.traxivo.uno
 .t.trouver-mon-pret-immo.fr
 .t.uabsports.com
 .t.ukclova.uk
@@ -8071,8 +8078,8 @@
 .tenlahippie.rest
 .tent0mown.com
 .tentortarfa.com
+.teoatvulugjhn.online
 .tercidnjfanbd.online
-.termonvint.com
 .test-link-ccontact.focuscura.com
 .test-stape.bootsschule4.de
 .test.exagw.com
@@ -8670,6 +8677,7 @@
 .uk.bv6j46c1vp284x2ctl2ev.cyou
 .uk.mypetsensitivity.com
 .uk.worldwidepropertylink.com
+.ukdsrrqgalaej.site
 .ukourm.mlmparts.com
 .ukzkkfpeqhuue.site
 .ulkwsxqatkgzq.site
@@ -8686,6 +8694,7 @@
 .umami.xdvid.com
 .umami.yuzuoxiang.com
 .umppzuuvjgbjs.website
+.umpqhugcwzrxp.online
 .unacceptable-dad.pro
 .unami.tripinfohub.com
 .unattr.com
@@ -8846,6 +8855,7 @@
 .vqrei.originalgrain.com
 .vrhvyxbebusfn.space
 .vrmpb.brewsterbelt.com
+.vrpzfrirmympb.site
 .vrskf.clockcanvas.com
 .vrsri.widefitshoes.co.uk
 .vrtafd.icu
@@ -9124,6 +9134,7 @@
 .ygjxol.hometogo.com.mx
 .ygljimnilvubc.com
 .yhslqeecgm.com
+.yieldbuild.com
 .yieldlove-ad-serving.net
 .yieldoptimizer.com
 .yivojbwc3.stape.dev
@@ -9213,6 +9224,7 @@
 .zkphg.theturmeric.co
 .zkvxgc.nissui-kenko.com
 .zkzfa.47brand.com
+.zlkgbpdrcuzry.website
 .zlmapa.nestenn.com
 .zlqmf.lillegsbaby.com
 .zmrdjhej.com
