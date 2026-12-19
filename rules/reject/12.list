@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-18T21:07:51.765Z
-# Size: 151900
+# Last Updated: 2026-12-19T20:14:34.753Z
+# Size: 151993
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:Ta1cuJbfGWRHINiwwfyc5UL4afE3m0fPUEyh1gCJDqg$
+# $content-hash-v1$:P4BlDbvGtlNS4V72qVoc6Jcs2zeC0bIqQEhwbMI0pTA$
 # 
 # EOF ##################
 .011qt7cln.com
@@ -148,6 +148,7 @@
 .94gjh3cedn.com
 .94lm.com
 .99mh2epeb.com
+.9ckex7lxg.com
 .9fcoh811c.com
 .9jk7puqza.com
 .9l5ss9l.de
@@ -958,7 +959,6 @@
 .beacons.mediamelon.com
 .beamletunttrodcuchan.cfd
 .becci.adoreyourskin.co.uk
-.bedpansopitehalma.cfd
 .bedywv.uzumarket.co.kr
 .begaudranglehoofrot.cyou
 .beguessnardoo.rest
@@ -1242,6 +1242,7 @@
 .cartersci.com
 .cas.wundambulanz.at
 .cassatp.roadcases.com
+.cassglutter.com
 .casumoaffiliates.com
 .catalog.video.msn.com
 .cautiouscherries.com
@@ -1453,7 +1454,6 @@
 .content.palighttrimboard.com
 .content.youmiam.com
 .contents2.00110.citi.com
-.contenuardillaantigun.cyou
 .control.wirkaufens.at
 .controlemeta.orodrigogurgel.com.br
 .conversion.agenciarosa.com
@@ -1566,6 +1566,7 @@
 .cxrlap.litoralulromanesc.ro
 .cxsh.cn.com
 .cyf9.destinia.cl
+.cykifekaponufu.com
 .czbzqmwgvasbn.online
 .czqgj.cakefordinner.com
 .cztexz.cashbackdeals.de
@@ -2164,11 +2165,9 @@
 .dsa.chris-network.com
 .dsas-t.danawa.com
 .dsfqfe.com
-.dsiyow.com
 .dsnqa.thefitnessaddiction.com
 .dsp.programmatics.net
 .dsrhy.visique.com
-.dswcce.com
 .dszqsm.com
 .dt.alemi-zurich.ch
 .dt.ameli-zurich.ch
@@ -2190,7 +2189,6 @@
 .dumedia.ru
 .dvboost.hunterfordmarion.com
 .dvdata.totalacesso.com
-.dvhintgubzivus.com
 .dvmqofyiyqkqe.site
 .dvosr.joinprimehealth.com
 .dw0c.sfr.fr
@@ -2478,7 +2476,6 @@
 .expertfang.com
 .explore.coursefinders.com
 .explore.epsilon.com
-.exposalmund.cfd
 .exposuretigerphilip.com
 .exprealty377.myre.io
 .exscindmonth.cfd
@@ -2635,7 +2632,6 @@
 .fpt.simplychocolatecph.de
 .fptls.com
 .fpxuov.euroconference.it
-.fqgogpouhtjlp.space
 .fqosmc.yoderleather.com
 .fqwgcx.catawiki.fr
 .frapptents.com
@@ -2779,7 +2775,6 @@
 .ggl.tousenpyjama.com
 .ggl.univers-salle-de-bain.fr
 .ggl25.boullard.ch
-.gguphuaatdwtd.online
 .ghd.vsee.me
 .ghzzzfbp.thegummymarket.com
 .gi7a.structube.com
@@ -3361,10 +3356,12 @@
 .hello.megahandles.com
 .helpcollar.com
 .helper.greysound.ai
+.hermaisachems.cfd
 .hermes.allo-media.net
 .heycomputers.com
 .heypensalps.com
 .hfbetl.fc-hikaku.net
+.hfkjmmzposboa.online
 .hfr8l4ebdt.com
 .hfsrzyug.inne.io
 .hfvura.noriel.ro
@@ -3412,7 +3409,6 @@
 .honorable-panic.com
 .hoodingluster.com
 .hotel-marketing.hrs.com
-.hotpotarroyos.rest
 .howdieriksha.com
 .howdoesthislook.com
 .hphpfl.spyoptic.com
@@ -3435,7 +3431,6 @@
 .hub.hubfinancial.com
 .hubhc.com
 .hue11.com
-.huhtoric.com
 .hummingbird.mavencoalition.io
 .humpeaig.amaxgas.com
 .hun.hundlands.com
@@ -3481,6 +3476,7 @@
 .iiaquj.siksilk.com
 .iimppeky.singlove.cz
 .iipcld.wargaming.net
+.iislpjvztjpws.website
 .iivamyxafrbjk.site
 .ijaabm.bravotv.com
 .ikcor.orukayak.com
@@ -3711,7 +3707,6 @@
 .jads.co
 .jahmwv.not4u.kr
 .jamexport.com
-.jaunderboxfuls.rest
 .jazzistagallop.com
 .jcmm.service-public.fr
 .jcmm.service-public.gouv.fr
@@ -3740,6 +3735,7 @@
 .jhqbl.cycologygear.com
 .jigsawnportly.rest
 .jjghu.biohmhealth.com
+.jjl4eob8mm.com
 .jke1.jianke.com
 .jkwctrvfhrgdp.space
 .jkzoac.headphones.com
@@ -3766,7 +3762,6 @@
 .jrxty.nipandfab.com
 .js.263y.com
 .js1.haoge500.com
-.jsbpqnvraflghc.com
 .jsomtq.telescope.com
 .jspqms.bellevue-ferienhaus.de
 .jssdk.pefimatupajany.com
@@ -4401,6 +4396,7 @@
 .madebyintent.com
 .madnqdujgqcwj.website
 .magicaljoin.com
+.mahslwmfzktfo.website
 .mail.firsthome.com
 .mail2.rottne.com
 .mailer.velpa.pl
@@ -5267,7 +5263,6 @@
 .nxovay.fo-online.jp
 .nxrpsbth.vrijeacademie.nl
 .ny79641.com
-.nytwwclx2zrq7y83jcn95.cfd
 .nzuekqn.com
 .o.efax.co.jp
 .o.lenovo.com
@@ -5341,6 +5336,7 @@
 .onespot-tracking.herokuapp.com
 .onjmsj.sumai-surfin.com
 .online-mt-com-455208869.p06.elqsandbox.com
+.onmgaqjtedci.in
 .onnnn.vievebeauty.com
 .onrptoui.barliife.de
 .oomaugnaps.net
@@ -5577,7 +5573,9 @@
 .plusavecmoins.adp.ca
 .pmgdj.tabitabags.ch
 .pmnwqx.zawojski.pl
+.pmrjveyv.com
 .pnkmnnzyzrouy.space
+.pobbydisco.com
 .pocketjotters.com
 .pod.spoti.fi
 .poisedpig.com
@@ -5629,7 +5627,6 @@
 .products.marketingcube.com.au
 .products.ricoh.co.uk
 .profile-update.healthgrades.com
-.profuse-wind.pro
 .projectagoralibs.com
 .promo.cafexapp.com
 .proo.stonerose.com.bd
@@ -5656,6 +5653,7 @@
 .pucse.pittsburghsprayequip.com
 .pudhr.paulinafitness.com
 .puepeiplcgdus.online
+.pufmmoklscsmo.site
 .pukwcxrezjpww.space
 .puldal.petflow.com
 .pulsaredit.com
@@ -5668,6 +5666,7 @@
 .pulse.universalpallets.com
 .pulse.xtremefitness.com.au
 .pupspu.com
+.purdahtawery.com
 .purple.fitchconnect.com
 .purrr.tigerpurrr.com
 .pv.xcar.com.cn
@@ -5714,6 +5713,7 @@
 .qmdjs.gooliart.com
 .qmmscfin.smiletrainindia.org
 .qmtmzhkwieuwi.website
+.qngi4le5l43ro7j.cfd
 .qohlsl.drawer.fr
 .qorcqh.job.mynavi.jp
 .qouxkn.natuurhuisje.nl
@@ -6066,11 +6066,9 @@
 .scdata.51job.com
 .scfhwp.ski-express.com
 .schavstandan.click
-.schizosarecuna.click
 .sciencevault.net
 .scintillatingscissors.com
 .sconnectstats.mckesson.com
-.scotersbelock.com
 .scout.data.funkedigital.de
 .scowmenbemoans.cfd
 .scranchtald.rest
@@ -6428,7 +6426,6 @@
 .servidor.biologicosnadermatologia.com.br
 .servr1.com
 .servside.rxrprotect.com
-.sewboldlyavow.com
 .sewdialogueconcealment.com
 .sewinramjets.com
 .sfajfu.boulanger.com
@@ -8275,7 +8272,6 @@
 .target.vwfs.fr
 .target.vwfs.pt
 .target.wedenik.com
-.tasetodhjxdqj.online
 .tasvbbofxofvm.space
 .tatrck.com
 .tatu.doctorspharmacy.com.br
@@ -8324,6 +8320,7 @@
 .tenilstats.turner.com
 .tennistie.com
 .tenxads.com
+.terracereads.com
 .test-applink.batterii.com
 .test.go.provident.bank
 .test.nagasuper1.com
@@ -8862,7 +8859,6 @@
 .tucdj.trollcoclothing.ca
 .tuinbouwcommunicatie-static.reviveservers.com
 .tulipstone.info
-.tunisiadoozies.click
 .turaco.altezzatravel.jp
 .turtlebreeze.mobi
 .tusawd.orto.su
@@ -9011,7 +9007,6 @@
 .vale.valevaleriapottery.com
 .vanishmemory.com
 .vapkrseyeerkk.online
-.variance36.com
 .vastestgigi.com
 .vault.derbymed.eu
 .vault.naturesbest-pferd.de
@@ -9391,6 +9386,7 @@
 .ynpmvvjiwrkbh.space
 .ynqcvtvnmzrtw.site
 .ynsimp.denley.pl
+.yocljobbkffhf.site
 .yoda.villoid.se
 .yodo1.com
 .yoga.janetstoneyoga.com

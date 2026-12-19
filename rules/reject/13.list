@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-18T21:07:51.765Z
-# Size: 151900
+# Last Updated: 2026-12-19T20:14:34.753Z
+# Size: 151993
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:Ta1cuJbfGWRHINiwwfyc5UL4afE3m0fPUEyh1gCJDqg$
+# $content-hash-v1$:P4BlDbvGtlNS4V72qVoc6Jcs2zeC0bIqQEhwbMI0pTA$
 # 
 # EOF ##################
 .0.myikas.com
@@ -914,7 +914,6 @@
 .bb.lekumo.jp
 .bbcwebhosting.com
 .bbhxhvmihnwyo.space
-.bbm-ad-stack-production.up.railway.app
 .bcaeurope.eu
 .bcemgn.lectus24.pl
 .bckbhadz.com
@@ -947,6 +946,7 @@
 .beratung.oberbergkliniken.de
 .best.bertsdecorating.co.uk
 .bestangle.pro
+.bestcaradvice.com
 .bestcontentindustry.top
 .bestshoesboot.com
 .bestzebra.mobi
@@ -1088,6 +1088,7 @@
 .buddycanvas.com
 .buildsstate.com
 .bumblebee.joe-nimble.com
+.bunniacoshes.com
 .bunyan.blueoxmusicfestival.com
 .buoypinger-app.sapsailing.com
 .buqpacewtgrle.site
@@ -1456,7 +1457,6 @@
 .crmpt.livejasmin.com
 .crochetdivas.com
 .crow.gim.technology
-.crusdezalgozq.space
 .crzohw.intersport.gr
 .cs.analytics.lego.com
 .cs0008sbeda.moromi-koso-c.com
@@ -1521,6 +1521,7 @@
 .cwgwgo.ecanta.com.tr
 .cwlnrlnmalwof.site
 .cwxb.luganotranslations.com
+.cxetkdherlgqu.online
 .cxfcp.weatherman.com
 .cxrjl.jeffreycampbellshoes.com
 .cygqc.farmgirlflowers.com
@@ -2021,6 +2022,7 @@
 .ddhhbh.alfaromeo.fr
 .ddioce.wolverine.com
 .ddjpc.lg.com
+.ddkaaxqwcjwvr.space
 .ddzqjccz.com
 .de5zarwna0j2q.cloudfront.net
 .decennale.franceassurance.fr
@@ -2170,8 +2172,6 @@
 .dsilbm.com
 .dsitik.click
 .dsjotm.click
-.dsoooz.com
-.dssyoq.com
 .dt.ameli-zurich.com
 .dt.babysonly.nl
 .dt.blezi.com
@@ -2394,6 +2394,7 @@
 .eshsm.amazethreads.com
 .essmnx.edreams.ch
 .estore.biscoind.com
+.estuantstanze.rest
 .esywhf.everbags.com.br
 .et.backwinkel.de
 .et.bagira.one
@@ -2720,7 +2721,6 @@
 .gkxaay.tontarellishop.com
 .glamhawk.com
 .glass.prnpower.com
-.glauracerb.cfd
 .glcsrv.com
 .glcyaewq.chinabusinessimmersion.com.br
 .gleamingtrade.com
@@ -3322,7 +3322,6 @@
 .hits.zdnet.co.kr
 .hizph.bogeybros.co
 .hjbsg.motosport.com
-.hjbszlkwnobeg.site
 .hjjwxb.icu
 .hjnzt.skechers.com
 .hjprq.larroude.com
@@ -3358,6 +3357,7 @@
 .hq.ussportshq.com.au
 .hqhvvaymh.com
 .hqrixc.dorocy.co.kr
+.hqtkxbyxwitkr.site
 .hqzrswhulbiue.site
 .hrqek.origoshoes.com
 .hrvev.swimsuitsforall.com
@@ -3611,8 +3611,10 @@
 .irvzya.weekly-monthly.net
 .is-log.furunavi.jp
 .isl.caminos.click
+.isomeryfainly.rest
 .istatistik.artapa.com
 .istatistik.mehmetfirat.com
+.isvatuhojykze.space
 .iswm.schulte.fr
 .itfkmn.terez.com
 .itkdlu.equideow.com
@@ -3757,7 +3759,6 @@
 .kbwztg.rockport.jp
 .kbzcg.ryzesuperfoods.com
 .kce.kursyszkolenia.online
-.kcsyawoxclttg.space
 .kctkctag.overnayt.com
 .kcvvld.koiravaruste.fi
 .kdbxhi.cartouchemania.com
@@ -3796,9 +3797,9 @@
 .kkfkao.bagstay.co.kr
 .kkgyqe.worldwine.com.br
 .klcpof.lojasbecker.com
+.klimkzuhp38rccme9h9we.rest
 .kllpelaa.net
 .kmtkdw.anesishome.gr
-.knisshbszwxry.online
 .knnfl.muddymats.com
 .knopnf.asambeauty.com
 .knowacaliforniafarmer.com
@@ -4309,7 +4310,6 @@
 .lxbqknmo.com
 .lxovrggqvtgxs.com
 .lxztgb.musee-pla.com
-.lyeryfabula.rest
 .lytics.fileditch.com
 .lzp.plus
 .m.badenova.de
@@ -4344,6 +4344,7 @@
 .mailers.fusioncharts.com
 .mailin.rottne.com
 .main.boosteducation.co.uk
+.maintainablespellfinal.com
 .mairuan.com
 .majestic-oven.com
 .make-a-difference.worldvision.dev.cjmadobe.com
@@ -4642,6 +4643,7 @@
 .mbidpsh.com
 .mbljpu9.com
 .mbox3.offermatica.com
+.mbreviewer.com
 .mccntp.raen.com
 .mccylg.rutlandcycling.com
 .mchfp.pillarscientific.com
@@ -5078,6 +5080,7 @@
 .mytrd.orion.at
 .mywaymedia.co
 .myxuak.mir-kubikov.ru
+.mzb60mu3z7.com
 .mzulv.ironman.com
 .mzybyxpi.drdhanyarajkumar.com
 .n.accessmylibrary.com
@@ -5166,6 +5169,7 @@
 .nmcdxf.ma-serre-de-jardin.com
 .nmnthm.partypieces.co.uk
 .nmujzbfh.qogita.com
+.nmwswvjqgyjzi.online
 .nnqip.bestcanvas.ca
 .nnvnahyfjlbwt.website
 .nobleavenue.biz
@@ -5206,7 +5210,6 @@
 .num.freitag.de
 .num.irp.gg
 .numbers.monthlyphotos.com
-.nunchproagon.rest
 .nvgst8gvjy.com
 .nwr.chnapartments.com
 .nwr.uptown550.com
@@ -5377,6 +5380,7 @@
 .pa.skipass-pralognan.com
 .pa.valdisere.ski
 .padsims.com
+.pagazqoxgn.de
 .page-kit.io
 .page.e.silverfernfarms.com
 .page1monk.com
@@ -5484,6 +5488,7 @@
 .pgugfm.bevilles.com.au
 .ph.wasteadollar.co
 .phasqwoicmiwv.site
+.phidiacpodetia.com
 .phnoksehibgmq.site
 .phoenix.thexlife.co
 .photonssike.cyou
@@ -5605,7 +5610,6 @@
 .protawe.com
 .protechts.net
 .protrafficinspector.com
-.proudradish.com
 .providedwell.com
 .provisodiaminsqueans.cyou
 .provize.snubni-prsten.cz
@@ -5837,6 +5841,7 @@
 .rhinoceros.valeriaborgese.it
 .rhmpc.drmartens.com
 .rhryzalobfgjf.website
+.rhxwdlaeydtfu.space
 .rickersklate.com
 .rickeyswolvishcinched.cfd
 .rightfulfall.com
@@ -5916,6 +5921,7 @@
 .rum.corewebvitals.io
 .rumplydiaster.rest
 .rvbqze.albamoda.de
+.rvkqlhcsmsuqo.online
 .rvtwqp.winparts.se
 .rweesp.loberon.at
 .rwryla.theblockshop.com.au
@@ -5996,6 +6002,7 @@
 .s2.karmagloves.com
 .s2.ominimo.nl
 .s2.plazmaveszprem.hu
+.s2dln6sdu.com
 .s4.parkeren-haarlem.nl
 .s5network1.com
 .s7jkxkm72.com
@@ -6041,7 +6048,6 @@
 .sbcmt.curlmix.com
 .sbeqti.koaj.co
 .sbgrle.etagi.com
-.sblitlemryhbv.site
 .sc.babytula.com
 .sc.healthspan.co.uk
 .sc.hm.com
@@ -6052,6 +6058,7 @@
 .sc.wa.gto.db.com
 .scakuvap.com
 .scfmfurls.shop
+.scirpusacequia.com
 .scmarketing.colliers.com
 .scnd.landsend.com
 .scnt.rambler.ru
@@ -7996,7 +8003,6 @@
 .supportwaves.com
 .survey.coniferhealth.com
 .suspectplainrevulsion.com
-.suxncbhfkrqvv.space
 .sv.angellicet.com
 .sv.digitale.com.br
 .svd-cdn.com
@@ -9108,7 +9114,6 @@
 .warliketruck.com
 .warlowhoyswiners.cyou
 .warlowwrittenevang.cfd
-.warslerufology.cyou
 .was.stubhub.com
 .was.vodafone.de
 .was.vodafone.nl
@@ -9254,6 +9259,7 @@
 .wvjqwcwtnydm.com
 .wwc8h2sv.demiselbijoux.com
 .wweakefn.com
+.wwkvhmseadbdo.site
 .wwlicbnnjxhao.space
 .www-104.aig.com
 .www-106.aig.com
@@ -9279,6 +9285,7 @@
 .x8fjjueq11tp2tooeci.cfd
 .xavgsejayhyfr.site
 .xbaxfy.minrevi.jp
+.xbijakfkmqoil.site
 .xchhxn.kitchenaid.com.br
 .xcmsuwqtmkner.site
 .xczqyvmlpkrg.cartalo.de
@@ -9293,6 +9300,7 @@
 .xhydzoav.in
 .xihqafom.in
 .xiiuidxhkferx.site
+.xj4ig2qrxvcg2p7wou6b.cfd
 .xjkugh.waterdropfilter.com
 .xkynyirscgbqu.online
 .xmjobxxemh.com
@@ -9399,6 +9407,7 @@
 .zipthelake.com
 .ziqwby.miansai.com
 .ziuggw.archon.pl
+.zjdzkzkt.com
 .zjozr.underwearexpert.com
 .zjxuuk.goldpang.com
 .zjyyhv.mydesigndrops.com

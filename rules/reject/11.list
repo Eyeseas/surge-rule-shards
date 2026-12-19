@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-18T21:07:51.765Z
-# Size: 151900
+# Last Updated: 2026-12-19T20:14:34.753Z
+# Size: 151993
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:Ta1cuJbfGWRHINiwwfyc5UL4afE3m0fPUEyh1gCJDqg$
+# $content-hash-v1$:P4BlDbvGtlNS4V72qVoc6Jcs2zeC0bIqQEhwbMI0pTA$
 # 
 # EOF ##################
 .094kk.com
@@ -79,6 +79,7 @@
 .365key.com
 .3fcu1sqox2.com
 .3nbf4.com
+.3pf2kwmc3g.com
 .3wfg9k87.atradius.si
 .402.americansunday.be
 .48475dse.varme-expressen.dk
@@ -118,7 +119,6 @@
 .8lmggang9.com
 .8m.pcpcg47ycvwxzyuq8fkwu.cfd
 .8z1eg6o2j.com
-.9490517299.com
 .98158.com
 .9831tb.com
 .9a4v0clpi.com
@@ -773,7 +773,6 @@
 .ar.zatube.com
 .aran9midi.com
 .archetype32.top
-.arcticsdargue.rest
 .arega.petalsgummies.com
 .arenouskaraism.com
 .argos.citruserve.com
@@ -813,7 +812,6 @@
 .at.prestigehomestudioaz.com
 .atad.learntastic.com
 .ataiyalstrays.com
-.atazirarock.com
 .ati.allwynfts.cz
 .atl0g02nj.com
 .atpns.nuwavenow.com
@@ -834,6 +832,7 @@
 .avqnzl.aktivshop.de
 .awmplus.com
 .awowwo.forever21.com
+.axdzmrruiattf.website
 .axkcmb.mosigra.ru
 .axlikepotwaretapism.cyou
 .axonix.com
@@ -861,7 +860,6 @@
 .b2binfo.canon-europe.com
 .bach.meisterkonzerte-bremen.de
 .badb5refl.com
-.baganimellowy.click
 .bahamashello.com
 .balijaintube.cfd
 .balloonbelieve.com
@@ -893,6 +891,7 @@
 .beandelight.com
 .beduncestrakesbirths.cfd
 .believemefly.com
+.belogeuafwfxt.website
 .belovedset.com
 .ben.crxmouse.com
 .benefits.aon.com
@@ -1040,6 +1039,7 @@
 .bubblynest.mobi
 .bubblyrabbit.pro
 .bucketcsr11.net.jumia.com.gh
+.buffalospruce.com
 .bugdsm.buffalo-boots.com
 .bugly.qq.com
 .buildnaq91.site
@@ -1057,7 +1057,6 @@
 .bvmcdn.net
 .bvucmtgroclku.online
 .bvvgl.thepaystubs.com
-.bvxwlvzmmgnsb.space
 .bwgtqwn7m2fknhkx1nx8zl2nm555.cfd
 .bwqthaikvydet.space
 .bwzett.icu
@@ -1331,6 +1330,7 @@
 .colorfulalmond.com
 .colossalcry.com
 .comanicilikeiste.com
+.combofabraea.com
 .common.duapps.com
 .communicate.cision.ca
 .communicate.prweb.com
@@ -2067,6 +2067,7 @@
 .depureplowers.cyou
 .desaltssakers.com
 .detailedgovernment.com
+.detailmgr.com
 .dev-link.myoptimity.com
 .dev.devred.com
 .dev.personalizovanimeda.com
@@ -2186,7 +2187,6 @@
 .ds.dieholzwarenfabrik.de
 .ds1.kaijia.com
 .dsa.wsfunded.com
-.dseohc.com
 .dsj4qf77pyncykf2dki6isfcuy0orwhc.lambda-url.eu-west-1.on.aws
 .dsm.cursodescomplicandosites.com.br
 .dsoehalj.inokim.shop
@@ -2234,7 +2234,6 @@
 .dwzhvtvgknfjty.com
 .dx.mountain.com
 .dxeldq.madeindesign.com
-.dxgyfgrglgzjq.online
 .dyecloud.com
 .dynspt.com
 .dypxrhnopyxuu.com
@@ -2649,6 +2648,7 @@
 .fmrqbi.volkswagengroupfirenze.it
 .fmuzu.nextlevelnails.pro
 .fnabd.hotelcollection.fr
+.fnhsrjzaemzhi.online
 .fnnusx.gefro.de
 .fnvma.milanuncios.com
 .fnvoi.shapermint.com
@@ -2729,7 +2729,6 @@
 .fvaniklwgxqmb.online
 .fvcwqkkqmuv.com
 .fw-csr11.net.abomix.de
-.fwgoogxackrqd.online
 .fwkwtw.amorossa.com
 .fwlusc.evolutioncycles.co.nz
 .fworfmqc.flonalcookware.it
@@ -2798,7 +2797,6 @@
 .gds.sngruppen.se
 .geckad.com
 .geesfgyf.specialistiparodontite.com
-.gefdnapkoycth.online
 .gemorganic.com
 .genieedmp.com
 .genpceirrentw.website
@@ -2851,6 +2849,7 @@
 .girini.ligadivanov.ru
 .github.gpuzelenograd.cloudns.be
 .githubhelp.com
+.givingsol.com
 .gjkha.beautyandtheboutique.com
 .gjmovc.epapoutsia.gr
 .gkfdkf.jdsports.co.uk
@@ -2860,7 +2859,6 @@
 .glas.spiegelau.com
 .glassguide-au.autovistagroup.com
 .glitterpumps.com
-.glkompsqfeuoj.online
 .globalorders.net
 .glookup.info
 .gloriousberry.info
@@ -3867,7 +3865,6 @@
 .juryprefacereproach.com
 .justicejudo.com
 .justwowjars.com
-.jvaxsufsyldqj.space
 .jvzjb.theflirtblueprint.com
 .jwlcj.marketviewliquor.com
 .jwwajs.novasol.nl
@@ -3923,6 +3920,7 @@
 .kkznoe.autouncle.fi
 .kkznoe.autouncle.pl
 .klipzt.tokyostyle.co.jp
+.kliwidqzknbyy.online
 .kmamziabfo.in
 .knfssst.knifestock.sk
 .knightface.com
@@ -4477,7 +4475,6 @@
 .madsone.com
 .magento-recs-sdk.adobe.net
 .magiceyes.igealasanitaria.it
-.magnawrightbouk.cfd
 .mahyxp.saottini.it
 .mail.information.maileva.com
 .mailer.mistersafetyshoes.com
@@ -5152,6 +5149,7 @@
 .monitor.deskolonia.de
 .monsterofnews.com
 .monthly-assistance.pro
+.monumental-equipment.com
 .more.citygames-wien.at
 .mortgage.equifax.com
 .moshiur.1xgadget.com
@@ -5390,7 +5388,6 @@
 .oeiosenc.miral-ksa.com
 .oeoieswlfwvlz.space
 .oeuvreswetbirdcynism.cfd
-.ofdigrnikzqvp.space
 .offerstrack.net
 .offpytbxvzqhq.site
 .ogcmwh.alinda.cz
@@ -5401,6 +5398,7 @@
 .ohdaqtkuvnt.in
 .oipiiyeigycmo.online
 .oj2q8.montecarlosbm.book-secure.com
+.okeacrawlbefancy.cyou
 .okto1.spsglobal.com
 .olarodwood.com
 .oleqk.owlcrate.com
@@ -5555,6 +5553,7 @@
 .partner.lascero.cz
 .partner.legalni-konopi.cz
 .partner.listy-profily.sk
+.partner.loveplanet.ru
 .partner.malujpodlecisel.cz
 .partner.medela.cz
 .partner.mhsexshop.com
@@ -5770,7 +5769,6 @@
 .pulse.wavebidata.com
 .punosy.best
 .puppilyendhand.rest
-.pursuedduvetyn.click
 .push-sense.com
 .pushdomains.biz
 .putphc.zuhre.com.tr
@@ -5993,7 +5991,6 @@
 .rooster.ohqcloud.com
 .rosenberg.appmetrica.webvisor.com
 .rosssulidae.com
-.rotondaetherin.com
 .routebug.com
 .routhssortly.com
 .rover.iqrevealed.com
@@ -6229,7 +6226,6 @@
 .sedge.aeropostale.com
 .seekremote.com
 .seifst.seifenstars.de
-.seityaquilon.com
 .selectjeeps.acutx.org
 .sellglass-lab.online
 .send.hollandcasino.nl
@@ -7145,7 +7141,6 @@
 .ssl.o.medscapelive.org
 .ssl.searchautoparts.com
 .sslanalytics.sixt.com
-.sslyqxezmsehc.website
 .ssn.eyalliance.org.uk
 .sspt.ifevet.com
 .ssr.mobilelline.com
@@ -7863,7 +7858,6 @@
 .static.fidgiantback.com
 .static.fortuneclock1.cz
 .static.internationalanimalrescue.org
-.static.srvglc.com
 .static.terratraf.io
 .static.trakit18.com
 .statis.greentonic.cz
@@ -9012,6 +9006,7 @@
 .uvkocm.frey-a.jp
 .uvtact.citiesocial.com
 .uwi34.rvs-products.nl
+.uwmyfhgfkrofz.online
 .uwxusmmb.honoriza.app
 .uxawyas.com
 .uyjnwzflrktiy.website
@@ -9271,6 +9266,7 @@
 .wvykoqi.kobocandles.com
 .ww.bookyourvisitnow.com
 .ww2.businessgrouphealth.org
+.wwmhteyjlmzun.space
 .wwnscv.myspringfield.com
 .wwpxck.lovelymine.dk
 .wwtotu.reifendirekt.ch
@@ -9347,6 +9343,7 @@
 .xxytrj.superdown.com
 .xy57frxz1q.4qimooivie9re8.cyou
 .xycqtidq.greenunicornfarms.com
+.xyloylhic.rest
 .xyz0k4gfs.xyz
 .xzwcng.vans.com.au
 .yagoqv.smartbuyglasses.ca
@@ -9419,6 +9416,8 @@
 .yynglwtt.cookieinformation.com
 .yyqzpz.ugf-industrie.fr
 .yysjea.stepstone.nl
+.yytebuhqzmkag.space
+.yzsknvbeggwza.com
 .z.barkertime.com
 .z.bindbee.dev
 .z.repackify.com

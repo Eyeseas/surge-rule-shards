@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-18T21:07:51.765Z
-# Size: 151900
+# Last Updated: 2026-12-19T20:14:34.753Z
+# Size: 151993
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:Ta1cuJbfGWRHINiwwfyc5UL4afE3m0fPUEyh1gCJDqg$
+# $content-hash-v1$:P4BlDbvGtlNS4V72qVoc6Jcs2zeC0bIqQEhwbMI0pTA$
 # 
 # EOF ##################
 .00c8741ed3.com
@@ -404,6 +404,7 @@
 .akq.akquinet.com
 .aksudsjz.troldtekt.dk
 .akwiqx.jdsports.be
+.akxqidhfo.in
 .al.andyell2.com
 .al.clear-store.com
 .al.japan-ballpark.com
@@ -906,6 +907,7 @@
 .baevzfhd.com
 .baidu1.codejie.net
 .baizhi.cloud
+.banditsdiallel.rest
 .bannerwall.herewetest.com
 .banteryisuret.cyou
 .base.pikkuna.fi
@@ -1033,6 +1035,7 @@
 .bmslgi.bodylab24.ch
 .bmtzm.ds18.com
 .bmyudk.clarins.de
+.bmyvaqzisqu.de
 .bnhrsd.urbanitae.com
 .bnjrdn.newporthome.no
 .bo2.bordee.qc.ca
@@ -1519,7 +1522,6 @@
 .csst.aavn.edu.vn
 .csst.horizontownsquare.com
 .csst.sais.edu.hk
-.cstqwzdchkjvn.site
 .csuhhkjxvlaub.space
 .ct.beslist.nl
 .ct.inkkari.net
@@ -2250,6 +2252,7 @@
 .eckesutzwko.com
 .eclipticgtm.atlasobscura.com
 .economysoil.com
+.ecpjknx5ukywjt89y4zhv.cfd
 .ed.emp-online.fr
 .ed.emp-shop.sk
 .ed1.newtekone.com
@@ -2869,6 +2872,7 @@
 .grxokm.kirstein.de
 .gserver.metodop4.com.br
 .gsfdsg.thunderbike.de
+.gsgjouugzxt.com
 .gsitrix.com
 .gslattqqawnow.site
 .gspqch.cake.jp
@@ -3301,9 +3305,7 @@
 .has-reinwardt.ahk.nl
 .has-ticket.thegardensofbabylon.com
 .has.sidewalk.sa
-.hassletorbited.cyou
 .haval.admc-me.com
-.havefiliate.com
 .havenclick.com
 .hazmatworkshop.com
 .hbbtv-extern-fe01.sim-technik.de
@@ -3399,7 +3401,6 @@
 .hospitableposition.com
 .hotjar.com
 .hotsoz.com
-.hovnsktlnluky.space
 .hovxns.dehen1920.com
 .hoysfrfmhnuhb.space
 .hqexgcsgndrbcb.com
@@ -3683,7 +3684,6 @@
 .ipm-provider.ff.avast.com
 .ipxx.pro
 .iqjwrk.crocodile.co.jp
-.iqlytcmnfnkag.site
 .iqmnk.hausofinteriors.uk
 .iqvhap.globalrose.com
 .iqxwrpgefakdi.online
@@ -5004,6 +5004,7 @@
 .mitpm.everdries.com
 .mitself.net
 .miui.security.xiaomi.com
+.mjcnps2nd.com
 .mjurz.springandmulberry.com
 .mk.convera.com
 .mkt.consultdss.com
@@ -5025,6 +5026,7 @@
 .mobile.hippovideo.io
 .mobileconfig.sascdn.com
 .mobiletracking.ru
+.mochicapanted.click
 .module.sarclisa.com
 .moduleanalysis.aliexpress.com
 .mojoz.amishtables.com
@@ -5091,7 +5093,6 @@
 .mvgt.madeleine.com
 .mvjkbj.2-carat.net
 .mwplppzrcxiqk.online
-.mwulwdmrqwvtz.com
 .mx-a.rottne.com
 .mx.happ.social
 .mx1.rottne.com
@@ -5209,7 +5210,6 @@
 .nmipf.habits365.com
 .nn.ganatetuauto1.com
 .nneuvn.reruju.com
-.nngtoklcnfrix.space
 .nnhxjd.zielonalazienka.pl
 .nntcp.wearesassyscents.com
 .nntgna.dmm.com
@@ -5325,12 +5325,14 @@
 .ok.carepayout.com
 .ok.healthpayouts.com
 .okamiboss.com
+.okdzdqooiknmb.space
 .oknjv.nucific.com
 .okoumegastful.com
 .oktagv.immobilienscout24.at
 .olclm.halloweencostumes.com
 .old.piwikpro.fr
 .olfdr.dxl.com
+.olpqpifkyv.in
 .om.escapehomes.com
 .om.haniverse.pk
 .om.hoteis.com
@@ -5455,7 +5457,6 @@
 .p.youku.com
 .p.zol-img.com.cn
 .p1oo54kz6d.com
-.p2c8gbckn32qw5.cfd
 .p6jz26hyq9m6wr466w4961.cfd
 .p6umbefr9cvmuzv2f59jhxilm2mnolrwh7t8gu.cfd
 .p78vz5tcho.com
@@ -5588,6 +5589,7 @@
 .playgap.b-cdn.net
 .plazabots.com
 .plbcsd.vidaxl.se
+.plinthsgoitral.click
 .plqwjx.topgarden.de
 .plt.whirlpool-center.de
 .plum.tripmap.fr
@@ -5604,7 +5606,6 @@
 .podname.com
 .podsnarcist.click
 .podurankodaked.click
-.poemaround.cyou
 .polaris.zijieapi.com
 .polentacamacan.cyou
 .politicalporter.com
@@ -5744,7 +5745,6 @@
 .qeutai.99streetshop.com
 .qeynos.weshape.at
 .qeynos.weshape.pl
-.qezjexedpmofu.space
 .qfc8iw6zn.com
 .qfiafigmdphes.com
 .qfkmyf.clarins.com
@@ -6139,7 +6139,6 @@
 .secureforms.flightglobal.com
 .securemoropus.com
 .sedgwickpooling.sedgwick.com
-.seembey.rest
 .sefg.praxis-naveed.de
 .segment-api.goodrx.com
 .sellingafaced.com
@@ -8311,6 +8310,7 @@
 .tcdn.marathonsports.com
 .tcigczjovzwep.site
 .tck.femmah.com
+.tcq8w7nlwrjwrnji88b8lie7i686m2m.rest
 .td.delish.com
 .td.milkjamcreamery.com
 .tda.brenoperrucho.com
@@ -8325,6 +8325,7 @@
 .te.imwalking.de
 .te.mirapodo.de
 .te.yomonda.de
+.teaboyrunneljoy.cfd
 .teachscape.vo.llnwd.net
 .teads.tv
 .teal.openbank.de
@@ -8344,6 +8345,7 @@
 .temptation.ad.nl
 .tend-new.com
 .tenfashions.com
+.tennucuisine.com
 .tentpick.com
 .teralakism.com
 .teraverseapp.com
@@ -8398,7 +8400,6 @@
 .tips.vovici.com
 .tiq.monash.edu
 .titherbemuck.cfd
-.titmenmachzor.com
 .tiynpc.footway.dk
 .tja-expiration.pa-cd-dev.com
 .tjinit-global-register.babybus.com
@@ -8991,6 +8992,7 @@
 .uvzflx.prosportsae.com
 .uwi34.rvsedelstahl.de
 .uwkzjf.forgesboutique.fr
+.uwrvsjuziqpji.website
 .uxcexdmi.lecubeclothing.com
 .uxkxoi.pflege.de
 .uxnhqowcr75.yu8uorfqxc4y2f1.cyou
@@ -9244,6 +9246,7 @@
 .ws.wenshenxiu.com
 .ws3.smartp.com
 .wsapi-global.master.live
+.wshsqfvdoplsl.website
 .wsknow.net
 .wslog-global-dual.coolccloud.com
 .wsmcdn.audioeye.com
@@ -9453,7 +9456,6 @@
 .znbxym.hifiklubben.no
 .zncnwv.qa.apartmentguide.com
 .zodxgk.lecoqsportif.com
-.zofexiivopqiv.online
 .zombieslayer.kano.link
 .zooplus.fr
 .zotdqyanon.icu
