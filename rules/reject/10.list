@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-19T20:14:34.753Z
-# Size: 151993
+# Last Updated: 2026-12-20T20:34:07.021Z
+# Size: 152189
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:P4BlDbvGtlNS4V72qVoc6Jcs2zeC0bIqQEhwbMI0pTA$
+# $content-hash-v1$:cGlaUiKjNrOYf1lFDUVxQoHFSLPv3cK7iQeWufh5GB0$
 # 
 # EOF ##################
 .039858f297.com
@@ -66,6 +66,7 @@
 .1nu.5q15vxl9i3fbyokl.cyou
 .1ny5gaksj8.com
 .1okxxe67d.com
+.1ujz59h62z.com
 .1z8xkl.2fryr8nr12bqbllf.cyou
 .2.amssurveys.co.uk
 .2.haoxue360.com
@@ -344,6 +345,7 @@
 .adw9.com
 .adzilla.meme
 .aebvay.mesinspirationsculinaires.com
+.aeffxhdjlttth.online
 .aehqk.tushbaby.com
 .aem-target.allianz.be
 .aeoniststance.com
@@ -766,7 +768,6 @@
 .aptimesi.cmsfly.com
 .aptoide-mmp.aptoide.com
 .aqmzbk.avectoi.kr
-.aqsoxbwa.in
 .arabs.alarbda.com
 .arabs.pornarabi.net
 .arctiumplunger.com
@@ -1144,7 +1145,6 @@
 .catfish.phuclh.com
 .catpq.vitalitymedical.com
 .cavemoss.me
-.caxtongeneric.rest
 .cbayjvkbxwmki.site
 .cbfij.outoftheblue.ai
 .cc.conforama.es
@@ -1182,6 +1182,7 @@
 .cedecancontemporary.com
 .cejor.sonandbear.com
 .celtra.com
+.centinelanalytica.com
 .cerineas.com
 .cf.chargeflow.io
 .cf.helix-law.co.uk
@@ -1189,7 +1190,6 @@
 .cgc.oralsincgcentro.com.br
 .cgczs.murfreesborodogtraining.com
 .chalazataverns.com
-.chaletsheens.com
 .channelsignals.quierosermiembro.com
 .charlotte-content.cresa.com
 .cheerfulanimal.com
@@ -2027,7 +2027,6 @@
 .dn34cbtcv9mef.cloudfront.net
 .dn6rwwtxa647p.cloudfront.net
 .dnecea.vacances-lagrange.com
-.dnminullwq.com
 .dnpjzf.fashionette.co.uk
 .dogedomzemeism.com
 .dogo.intel.fr
@@ -2149,6 +2148,7 @@
 .easyjet.elasticcom.tpe.net.easyjet.com
 .eatmgo.stylenoriter.co.kr
 .eatmycookies.mockingbirdcinema.com
+.ebczllkrcslad.website
 .ebis.macchialabel.com
 .ebis.seibu-k.co.jp
 .ebiscname.yazuya.tw
@@ -2269,6 +2269,7 @@
 .endlesshandbaglinked.com
 .endljp.dariknews.bg
 .endowmentoverhangutmost.com
+.eneughneuromaprob.cfd
 .eng.danosseasoning.com
 .engage.3mdeutschland.de
 .engage.3mfrance.fr
@@ -2414,6 +2415,7 @@
 .fbu8.hotelhermitagemontecarlo.com
 .fbu8.montecarlosbm.com
 .fbwbtkrc.club.messcut.com
+.fbwemhxruwmkf.space
 .fc.facecardmedspa.com
 .fcapi.rupmahal.com
 .fcapi.splinterpark.com
@@ -2545,7 +2547,6 @@
 .fscareers.epoise.com
 .fsst.miniature.dk
 .fst.flytteregistret.no
-.ftkpawufdzwvy.online
 .ftp.happ.social
 .ftqmv.midtownumbrellas.com
 .fudezz.bolasport.com
@@ -2563,6 +2564,7 @@
 .futureproof.kasparov-esg.nl
 .futureproof.maunt.com
 .fvfxpkmo.icu
+.fvgmmeirdtuim.website
 .fvigwvrlbzlds.online
 .fxa.fuchsschmitt.com
 .fxkrcuqdwsnfdm.com
@@ -2682,7 +2684,6 @@
 .glebaekerria.com
 .glgpx.dermelect.com
 .glowinghoney.mobi
-.glusidesneezes.rest
 .glwdce.thewinecollective.com.au
 .gmcrxnkdru.com
 .gmetrics.getbeamer.com
@@ -3272,6 +3273,7 @@
 .hpomp.pepperpong.com
 .hpxsci.miista.com
 .hqjuww.kolesa-darom.ru
+.hrjoxchikplny.space
 .hrmt.harmontblaine.com
 .hrnhcu.kapiva.in
 .hrprwf.proteinocean.com
@@ -3539,6 +3541,7 @@
 .jetplnvlivoku.site
 .jfaazyci.6dsportsnutrition.com
 .jfdfvprfq.vino-store.it
+.jfiorqwpim.de
 .jfjle4g5l.com
 .jgdjhq.shoemixx.nl
 .jgilfdtgcefgx.online
@@ -3593,13 +3596,13 @@
 .js1lw9n6w.com
 .jstms.watersedgemedicalclinic.com
 .jsy.joinsy.com.br
+.jsykshyj.com
 .jsyxwdsjazhyr.site
 .jubilantlagoon.com
 .juicebard.com
 .jujrwt.kasseler-jobanzeiger.de
 .juliettcorylet.com
 .jumptap.com
-.junkiebeepconfusion.com
 .junqk.rockemsocks.com
 .just.playvici.com
 .juxpfowuga.in
@@ -4181,10 +4184,10 @@
 .lpuaztdw.in
 .lpxieleqyrahbd.com
 .lpzxed.em.com.br
-.lqyefzjryxsfa.site
 .lrfctq.wordans.co.uk
 .lrqho.gldn.com
 .lrzlpnigfupflg.com
+.lspukcllqwazhc.com
 .lspvo.weldernation.com
 .lt51ysm6y7.com
 .lto.lottu.bet.br
@@ -4381,7 +4384,6 @@
 .marketingcloud.eloquademos.com
 .marketresearch.jacksonhealthcare.com
 .marphezis.com
-.mashlamchyack.click
 .masondown.com
 .mass1soma.com
 .matomo-prod.cgorod.pw
@@ -4841,6 +4843,7 @@
 .mf.militairefaction.com
 .mfcyy.revelationhealth.com
 .mfgufp.menkyolive.net
+.mfjdkpezhsft.com
 .mgclyt.costacruceros.es
 .mhlls.lasteamclean.com
 .mhpy9etjz1tziwrznzmv.rest
@@ -4853,6 +4856,7 @@
 .milvinepsalter.com
 .miqompwhaaxl.in
 .mis.maisonsoksi.com
+.mishapshuddle.cyou
 .mistrysurgedcocomat.cyou
 .mixadvert.com
 .mjmhsbnuiengm.com
@@ -4919,6 +4923,7 @@
 .mqrshsbvchks.com
 .mqsicr.smiggle.co.uk
 .mqvhpi.fruties.pl
+.mrcdoisjdgmjk.site
 .msboul.gruenwelt.de
 .msgose.com
 .msrvt.net
@@ -5050,6 +5055,7 @@
 .nimblebird.co
 .nimiq.watch
 .ninja.onap.io
+.niotameng.rest
 .nis.euvou.events
 .nishanbro.yourchoice.com.bd
 .nisnassoakingsaltary.cyou
@@ -5359,7 +5365,6 @@
 .perfectmeten.doublelucky7game.de
 .perfsight.wetest.net
 .perfumedsecret.com
-.perpentiatric.cfd
 .perseus-productanalytics.deliveryhero.net
 .petals.calyxflowers.com
 .peusb.tuintegelstotaal.nl
@@ -5605,6 +5610,7 @@
 .qoqh.com
 .qoqzf.astridandmiyu.com
 .qpc4.visilab.ch
+.qppasefsabcoc.space
 .qrjsbn.flinndal.nl
 .qrlpo.davines.com
 .qsahny.smartbuyglasses.dk
@@ -8141,7 +8147,6 @@
 .target.southernglazers.com
 .target.sunlife.ca
 .targetlr.adobe.com
-.tarriedotertwelve.cyou
 .tasselapp.com
 .tatu.advatx.com.br
 .tatu.ceisc.com.br
@@ -8241,6 +8246,7 @@
 .thripsyeguita.cfd
 .throbexhaust.com
 .throughlnk.com
+.thummindtd.cyou
 .tick.weg.plus
 .tigershark.integratecolumbus.org
 .tipuh.themillionroses.com
@@ -8736,6 +8742,7 @@
 .turaco.altezzatravel.com.ar
 .turaco.altezzatravel.pk
 .turnstilesocially.com
+.tuvhcsraolwpa.site
 .tvapp.hpplay.cn
 .tvsji.adameve.com
 .tvtd.douglas.de
@@ -8848,10 +8855,11 @@
 .vacuumintendedinhale.com
 .vafysu.ecco-verde.ch
 .vagaryeburinnidary.cfd
-.valianttossczar.com
 .valtkadd.bramblebayco.com
 .vampyrejibmen.com
 .vanqrf.pcrichard.com
+.vapourkvinterretests.cfd
+.vapvllaajrhhzc.com
 .vaquerogarvey.rest
 .vasstycom.com
 .vastuspotleg.com
@@ -8863,7 +8871,6 @@
 .vdhzt.bigassluxuries.com
 .vdkluo.duffer.jp
 .ve.velocityclinical.com
-.veduisfaust.cfd
 .veersantrealestate.dubaii.me
 .vehicleblawspreknow.cfd
 .vembti.whites.net
@@ -8879,7 +8886,6 @@
 .vgs-collect-keeper.apps.verygood.systems
 .vhesnshk.zasadzivot.cz
 .vhgrd.mykitsch.com
-.vhk1icmps.com
 .vhrhkpvgygoegn.com
 .vhtyed.emerige.com
 .vic4.j35z5fbut6n8ykuuvk251q6cwj.cyou
@@ -8926,6 +8932,7 @@
 .vndviemwqblst.site
 .voice.thewealthadvisor.com
 .vpdcp.com
+.vpfzjbnjoipog.website
 .vpgcil.notino.si
 .vpgpzk.welcomesbdirect.co.kr
 .vps.temblit.com
@@ -9053,7 +9060,6 @@
 .wirebarutees.com
 .wiredforcoffee.com
 .wismuthtishiyasoudans.cfd
-.witty-survey.pro
 .wittyshack.com
 .wivo2gaza.com
 .wjabavmlt.com
