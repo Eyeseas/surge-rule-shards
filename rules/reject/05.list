@@ -3,8 +3,8 @@
 # Generated losslessly; upstream notices follow.
 # 
 # Sukka's Ruleset - Reject Base
-# Last Updated: 2026-12-21T23:33:25.806Z
-# Size: 152351
+# Last Updated: 2026-12-22T21:55:56.063Z
+# Size: 152430
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -21,7 +21,7 @@
 # - https://raw.githubusercontent.com/easylist/easylist/gh-pages/easyprivacy.txt
 # - https://ublockorigin.pages.dev/filters/unbreak.min.txt
 # 
-# $content-hash-v1$:sh_qbtdNZAtC1C7Njsx67uoTx1HNjtHAtUJOptgN728$
+# $content-hash-v1$:R1yaiwZpi0zC5hOF5N9QOKPbXtNjCBO4xNAohq7AhzE$
 # 
 # EOF ##################
 .0.net.easyjet.com
@@ -99,6 +99,8 @@
 .3f6e7oacgi.com
 .3jbexoee2j874ghlm76nme2vg.cfd
 .3qtdjf4830.com
+.3rbonwt34v2w793f5.thzkhgy16zfo5fkom5g.cfd
+.3t6835qfbqzkvf.cfd
 .402.autoclassiqa.nl
 .402.worldofstreetgasm.com
 .42tio.xck5bp32ue7lk4rn.cyou
@@ -146,7 +148,6 @@
 .8944ubqk.pzyhj9e1p8mvz22cytih.cyou
 .8csgiuclxz.com
 .8ftw3tdxgs.com
-.8h7j79qxm.com
 .8icep0mqi.com
 .8nbp.1rprtcftjvhb8oo3gf7.cyou
 .92r37jllx6zzmr2b.cfd
@@ -411,7 +412,6 @@
 .alenchavel.com
 .alexandria.marfeelcdn.com
 .aline.institutoalinepinho.com
-.aljbusvenybfw.website
 .alkhwvzuifbeu.website
 .allergodil.cz
 .allergodil.ua
@@ -998,6 +998,7 @@
 .beats.churchdesk.com
 .beautylulu.com
 .beavgngapuihb.website
+.bebont.xyz
 .bedcaseflexohusheen.cfd
 .bedmz.mercimamanboutique.com
 .beer2s.millerbrewing.com
@@ -1083,6 +1084,7 @@
 .bobztdbqdxrdng.com
 .boilingmadsoup.com
 .bolt.aztroenergy.com
+.bondsmsink.cyou
 .bonksjuba.com
 .booiuz.lineahjemme.no
 .bookroadtest.com
@@ -1270,6 +1272,7 @@
 .cbpog.gruntstyle.com
 .cbro.win
 .cca-lite.coinbase.com
+.ccgxfqikplife.site
 .cckox7m1v.fj99jg7cn11be1.cyou
 .ccnsad.com
 .ccteax.sunglasswarehouse.com
@@ -1336,6 +1339,7 @@
 .cijfers.bastdeplantgigant.nl
 .circlelevel.com
 .cissoiddownset.com
+.cjmrkbbc1i.com
 .cjodg.regalitos.com
 .ckin.nananacademy.com
 .clean.gg
@@ -1371,7 +1375,6 @@
 .cloverkeys.com
 .clrovzqeocsxxt.com
 .club.skilletsrestaurants.com
-.clyssuswinkersbargeer.cfd
 .clysterpisote.click
 .cm-sg.americanexpress.com
 .cmap.alibaba.com
@@ -1527,7 +1530,6 @@
 .cs.budgetwellnessguard.com
 .cs02-pps-drcn.dbankcdn.com
 .cscvsajonmfhs.website
-.csegfocgjhjon.space
 .csvt006.harrischecking.com
 .cszfsb.uniquefabric.ru
 .ct.cariitti.fi
@@ -1675,6 +1677,7 @@
 .dan4irc1i.com
 .dane.quadrata.pl
 .dangenaling.com
+.dangsbearded.rest
 .dangstapen.com
 .danubehounded.com
 .dapper.net
@@ -2074,7 +2077,6 @@
 .delivery.securlab.it
 .demandingoverdriveunthread.com
 .denpne.modelones.com
-.densitymacaws.cfd
 .designdew.com
 .desuscripcion.phg.palladiumhotelgroup.com
 .desvendado.bsoft.com.br
@@ -2132,6 +2134,7 @@
 .divorcehelp.marcysegal.com
 .dixrow.pamono.de
 .diypxh.tillys.com
+.djnqlcvrnadpu.website
 .djsalcbhew47.lol
 .djzooj.planetahuerto.es
 .dk-psa.com.newkey.net.easyjet.com
@@ -2294,7 +2297,6 @@
 .easy0bark.com
 .easyjet.com.edgekey-grafana.net.easyjet.com
 .easyjet.com.fra-paymentapi-v1.net.easyjet.com
-.ebbmoqui.click
 .ebis.ce-parfait.com
 .ebis.jinzai-business.com
 .ebis.jobcan.ne.jp
@@ -2591,6 +2593,7 @@
 .fcmuzyreagfpt.website
 .fculcz.joann.com
 .fd.jgfloraldesign.com
+.fddjjtmhcnwsi.space
 .fdxtbs.meeters.org
 .fearlessfeast.com
 .febcyv.joshi-spa.jp
@@ -2690,6 +2693,7 @@
 .forwardslashetc.com
 .foxpush.io
 .foxtbkmussqnq.online
+.foxuljhpvcbic.online
 .fp.ergomotion.com
 .fp.next-hub.com
 .fp.nphire.com
@@ -2850,6 +2854,7 @@
 .gia.jd.com
 .giftedbelt.com
 .gigeo.eniva.com
+.ginvoaydvqbtd.space
 .giyvkmoydyeez.space
 .gizoz.snorestop.com
 .gjepayfbmonry.site
@@ -2866,6 +2871,7 @@
 .gloramd-ss.dealshoppera.com
 .gloriousalder.com
 .glxsos.site
+.glycansanticuspappies.cfd
 .gmamwoopqacq.in
 .gmljko.ie-erabi.net
 .gmt.modema.com.br
@@ -2979,6 +2985,7 @@
 .gss.skatepro.com
 .gsst.weisses-ross.de
 .gt.werkkleding.nl
+.gt55nezlr3up554n.cfd
 .gtg.sectoralarm.it
 .gtg.sectoralarm.pt
 .gtm-educ.nanymotacursos.com.br
@@ -3409,6 +3416,7 @@
 .heap.drop.com
 .heavenly-holiday.com
 .heawjbzlhomoc.site
+.hecwgmokvc.com
 .heimat.polarise.eu
 .hello.idigital.co.nz
 .hello.oberwerth.com
@@ -3436,7 +3444,6 @@
 .hlkhxw.ashampoo.com
 .hmakpa.saksoff5th.com
 .hmfpe.serengetifashions.com
-.hmmagmmfcrld.com
 .hnfajyphfcvqq.site
 .hocusseech.com
 .hokuspokus.tarnkappe.info
@@ -3459,6 +3466,7 @@
 .hpiup.littlesleepies.com
 .hpxyxa.marcdarcy.co.uk
 .hqfthz.betterlifeuae.com
+.hqoobutlpmuai.com
 .hqskztqgpazzm.online
 .hr.adp.ca
 .hrbwrg.costakreuzfahrten.at
@@ -3488,6 +3496,7 @@
 .hvher.murdycreative.co
 .hvteqk.snowleader.com
 .hxiabp.colins.com.tr
+.hxonmcbpujifw.site
 .hy.huangye88.net
 .hyena.m1guelpf.blog
 .hypnotizesqueegeetricolor.com
@@ -3522,6 +3531,7 @@
 .ihqhl.hammitt.com
 .ihrspezialist.bdae.com
 .iiceq.intuit.com
+.ijgbpndidaebl.site
 .ijnll.irrigreen.com
 .ikevxbvgyaued.site
 .ikluiuqwbajcv.website
@@ -3592,6 +3602,7 @@
 .impactradius-event.com
 .impallatwist.com
 .impdsp.meituan.com
+.imsitbzjkmrvw.space
 .in-page-push.net
 .in.invitd.us
 .in.vertaz.com.br
@@ -3742,7 +3753,6 @@
 .ivoxnf.wikioutlet.co.kr
 .ivudxb.geostar.pt
 .iwhdxopdaqowh.online
-.iwkmyftxsvqyf.online
 .iwp5zv6wzp2z27w9n66u7y.cfd
 .ixa9ill0f7bg.grundbuch.zentraler-antragsservice.com
 .ixmcambcvsain.website
@@ -3752,6 +3762,7 @@
 .izzyaa.week9.kr
 .j.baminw.cn
 .jailbulb.com
+.jamesamas.com
 .jaqueline.anunciojuridico.com.br
 .jbsy20riz9.com
 .jbvmn.whitehouseblackmarket.com
@@ -3875,7 +3886,6 @@
 .kitabisa.berkah100.asia
 .kitchen.letshibachi.com
 .kite.devin.website
-.kjctsxcqsevth.online
 .kjdgirbgkrwqg.space
 .kjqkjp.arnewstyle.com
 .kjrmq.dreamlandbabyco.com
@@ -3913,6 +3923,7 @@
 .ktkjmp.com
 .kufrrdscym.com
 .kurctdlxrfcdx.site
+.kvbfrnrmuedyt.site
 .kxbqbq.amicafarmacia.com
 .kxmrwu.ibarakinews.jp
 .ky595images.com
@@ -4094,7 +4105,6 @@
 .lmavci.eloquii.com
 .lmbmr7zw3.com
 .lmnqof.littletoncoin.com
-.lmqduqzuqzjbs.space
 .lnnsjkcx.kvartal10.bg
 .lnwnqevf.weddingweekender.com
 .load.6wk.gymmembersnow.co
@@ -4997,6 +5007,7 @@
 .mimilcnf.pro
 .miniye.xjts.cn
 .mirthconfidence.com
+.mishnahparoler.com
 .mistypechirred.com
 .misweenownself.com
 .mit.dws.com
@@ -5056,6 +5067,7 @@
 .mornaytarpan.com
 .mos.sanaslank.nl
 .moth.artsmia.org
+.moulviinvents.rest
 .mountainwillow.pro
 .mp.theepochtimes.com
 .mp1sy1nri8.com
@@ -5068,6 +5080,7 @@
 .mqs.ioam.de
 .mr-in.com
 .mrfkog.craighill.co
+.mrj6nrqwz.com
 .mrmag.ubmfashion.com
 .mrmnd.com
 .mropd.lussocloud.com
@@ -5144,7 +5157,6 @@
 .nddubgyefstjo.space
 .ndeooc.bubbleroom.no
 .ndsosf.rent2ownusa.com
-.neatcosmos.com
 .nebula.roole.fr
 .necsii.ivet.pl
 .neoss.baratico.store
@@ -5283,6 +5295,7 @@
 .o1lvz.poopy.co
 .o1ych4jb.com
 .o3gxzoewxl1x.cp.zomro.com
+.o4sfphas9l.com
 .oabn.sollyazar.com
 .oajkd.youngla.com
 .oasahmsuflqwh.space
@@ -5306,7 +5319,6 @@
 .officialplenty.com
 .offspringthisscarcely.com
 .oftlwkbgxibrg.online
-.oftoggsfu.in
 .ogffa.net
 .oghqvffmnt.com
 .ogjdslumrsqnm.site
@@ -5570,6 +5582,7 @@
 .pixel.wp.com
 .pixelpluses.com
 .pizzleskloof.rest
+.pjcfrlznnsuht.space
 .pjqyqyeznfwof.online
 .pjskq.kendrascott.com
 .pkdzd.kafibody.com
@@ -5741,6 +5754,7 @@
 .qmyizg.pdftool.io
 .qmywsmlwutwcx.online
 .qmzwzz.headout.com
+.qnaylddcjptcd.space
 .qnmdejhbr.com
 .qnrtf.paparazziaccessories.com
 .qnuzwe.nomanwalksalone.com
@@ -5762,6 +5776,7 @@
 .qugbmp.petitfee.com
 .quillkick.com
 .quiltruler.com
+.quinasmarm.click
 .quixova.com
 .quiz.mayamedici.com
 .quotasyoicks.com
@@ -5773,6 +5788,7 @@
 .qwmxfx.taiyo-co.jp
 .qwpsjg.creasmall.co.kr
 .qwuwfbfoqkihk.site
+.qwykrrxdaqfuz.site
 .qxjfpz.hoop-mall.co.kr
 .qxrumyki.puretoneaesthetics.com
 .qxwoiv.com
@@ -5789,6 +5805,7 @@
 .raintwig.com
 .raiqbhsc.www.alloywheelnutsandbolts.co.uk
 .raju.halalebazaar.com
+.rakmcqewjybug.site
 .ralishswarmer.com
 .ramauqacxzxbd.online
 .ranchsatin.com
@@ -5809,7 +5826,6 @@
 .rd.t1.smartbenefitshome.com
 .rddiqs.partyhallen.se
 .rdgck4jo4.com
-.rdjhnucipcrbr.site
 .rdkro.beistravel.com
 .rdsgb.petplate.com
 .readthisweb.com
@@ -6663,6 +6679,7 @@
 .shticksnorse.cfd
 .shyspiritual.com
 .sicilywring.com
+.sicvaalbdvphp.online
 .side.kula-tactical.com
 .side.lolloneri.com
 .side.testadimonaconaturalbeach.it
@@ -8437,7 +8454,6 @@
 .tmg.inspiringvacations.com
 .tmr.nilen.com.br
 .tmssgm.gruppomade.com
-.tmttmisflltyd.space
 .tmx.bestbuy.com
 .tnc3-aliec1.toutiaoapi.com
 .tnm9.tnm.qc.ca
@@ -8953,11 +8969,11 @@
 .txyqik.jjshouse.fr
 .tykkwkgnamuxr.site
 .tzbcv.airvidachambers.com
+.tzhxkckbzkmjy.site
 .tzngxxrcjym1pxll.rest
 .u.audi-pureprotection.com
 .u.ddswd.de
 .u.simplecalm.ai
-.u1099.com
 .u1n.top
 .u22088.com
 .u927.sfgate.com
@@ -8984,6 +9000,7 @@
 .ufengjnskl.com
 .ufzvgx.stylepit.se
 .ugcsmk.aeschbach-chaussures.ch
+.uhbsealczmjxf.online
 .uhhtr.secend.ch
 .uhmpda.sunlocation.com
 .uhvimfaemjhzk.site
@@ -9162,16 +9179,17 @@
 .vrdgm.theproteinworks.com
 .vrjus.gamefacegrooming.com
 .vrsvcn.cartucho.es
-.vrvofaksxlcnt.space
 .vry9.destinia.com
 .vs.asianave.com
 .vs.visual-note.com
 .vsqyaz.sweetwater.com
 .vstat.borderlessbd.com
 .vtd.deritrade.com
+.vtgebrkxpfdvo.website
 .vtsebd.atomicgolf.jp
 .vttlyb.danjohn.it
 .vuainhlanqxll.website
+.vuh7cm4t6g1xt7eyx4k87ru6f.rest
 .vuzkbh.jshealthvitamins.com
 .vvgxvczfx.com
 .vvszccbu.rhinox-group.com
@@ -9289,6 +9307,7 @@
 .wendelstein-1b.com
 .weznennuied.com
 .wfwadedzk.com
+.wfzcrpfocbbzi.space
 .wgdjti.sos-kinderdorf.de
 .wgfydy.vacationoutlet.com
 .wgjvigkxbqlimu.com
@@ -9329,7 +9348,6 @@
 .wodbhyemduizu.space
 .wolf-327b.com
 .wolve.pro
-.wolversmistful.rest
 .wombat.modinfinity.com
 .woowjy.desa.com.tr
 .work.officegear.co.za
@@ -9353,7 +9371,6 @@
 .wukbuj.jazeerapaints.com
 .wungeemoodle.rest
 .wurflcloud.com
-.wvnlevictrlzd.site
 .wvrukp.globalcyclingnetwork.com
 .www-171.aig.com
 .www-ebis.384.co.jp
@@ -9542,7 +9559,6 @@
 .zhppox.mantory.com
 .zhvxqaqnhtiow.site
 .zhzzx.com
-.ziaensqwaxzpu.online
 .zibmif.mes-bijoux.fr
 .zidulq.lesjouetsenbois.com
 .zincatelienee.com
